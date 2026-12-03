@@ -1,24 +1,26 @@
 :root {
-  --paper: #e9dbbd;
-  --paper-2: #f8eed7;
-  --paper-light: #fff7e5;
+  --paper: #e9dfc9;
+  --paper-2: #f7eedc;
+  --paper-light: #fff8e9;
   --ink: #2d271a;
   --ink-soft: #433b2b;
   --muted: #5e513a;
   --line: #cdb78e;
   --teal: #3c5738;
   --teal-soft: #e7e9d2;
-  --forest: #30442e;
-  --forest-dark: #1b281d;
+  --forest: #263f32;
+  --forest-dark: #10201a;
   --amber: #764a20;
   --amber-bg: #efe0be;
   --gilt: #a68043;
-  --gilt-light: #e5c587;
-  --radius: 5px;
+  --gilt-light: #e8ca89;
+  --gold-line: #79663e;
+  --radius: 3px;
   --shadow: 0 4px 12px rgba(63, 43, 19, 0.11);
   --font-heading: "Noto Serif SC", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
   --font-en: Georgia, Cambria, "Times New Roman", serif;
   --font-ui: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
   --measure: 42rem;
   --page-max: 1440px;
   --page-gutter: clamp(1rem, 3vw, 2.5rem);
@@ -41,8 +43,8 @@ body {
   line-height: 1.8;
   color: var(--ink);
   background:
-    radial-gradient(ellipse at top, #f6ecd5, transparent 54rem),
-    repeating-linear-gradient(38deg, #78552709 0 1px, transparent 1px 5px),
+    radial-gradient(ellipse at top, #f7efdf, transparent 60rem),
+    repeating-linear-gradient(38deg, #78552706 0 1px, transparent 1px 5px),
     var(--paper);
 }
 
@@ -64,8 +66,8 @@ body {
 
 .site-header {
   color: var(--paper-light);
-  background: linear-gradient(100deg, var(--forest-dark), var(--forest));
-  border-bottom: 3px double var(--gilt);
+  background: #0e1a16;
+  border-bottom: 1px solid var(--gold-line);
   position: sticky;
   top: 0;
   z-index: 10;
@@ -83,7 +85,7 @@ body {
 
 .brand {
   position: relative;
-  padding-inline-start: 2.2rem;
+  padding-inline-start: 3.35rem;
   text-decoration: none;
   color: inherit;
 }
@@ -92,12 +94,11 @@ body {
   content: "";
   position: absolute;
   inset-block-start: 50%;
-  inset-inline-start: 0.25rem;
-  width: 1.15rem;
-  height: 1.15rem;
-  border: 1px solid var(--gilt-light);
-  box-shadow: inset 0 0 0 3px var(--forest-dark), inset 0 0 0 4px var(--gilt);
-  transform: translateY(-50%) rotate(45deg);
+  inset-inline-start: 0;
+  width: 2.6rem;
+  height: 2.6rem;
+  background: url("../images/eldar.svg") center / contain no-repeat;
+  transform: translateY(-50%);
 }
 
 .brand-title {
@@ -113,6 +114,13 @@ body {
   color: #e2d5b5;
 }
 
+.brand-sub:lang(en) {
+  font-family: var(--font-display);
+  font-variant: small-caps;
+  font-size: 0.87rem;
+  letter-spacing: 0.08em;
+}
+
 .page-wrap {
   max-width: var(--page-max);
   margin: 0 auto;
@@ -121,19 +129,27 @@ body {
 }
 
 /* —— Home —— */
+.home {
+  color: var(--paper-light);
+  background: radial-gradient(ellipse at top, #20362c, #101d18 55rem);
+}
+
+.page-home {
+  max-width: 1360px;
+}
+
 .home-intro {
   position: relative;
-  color: var(--paper-light);
+  display: flex;
+  align-items: center;
+  min-height: 31rem;
   background:
-    radial-gradient(ellipse at top, #46573b, transparent 68%),
-    radial-gradient(ellipse at left, transparent 29%, #d3ac6340 29.5% 30%, transparent 30.5% 49%, #d3ac6333 49.5% 50%, transparent 50.5% 67%, #d3ac6326 67.5% 68%, transparent 68.5%) left / 24% 100% no-repeat,
-    radial-gradient(ellipse at right, transparent 29%, #d3ac6340 29.5% 30%, transparent 30.5% 49%, #d3ac6333 49.5% 50%, transparent 50.5% 67%, #d3ac6326 67.5% 68%, transparent 68.5%) right / 24% 100% no-repeat,
-    var(--forest-dark);
-  border: 3px double var(--gilt);
-  border-radius: var(--radius);
-  padding: clamp(1.8rem, 4vw, 3rem) clamp(1.2rem, 4vw, 3rem);
-  box-shadow: var(--shadow);
-  text-align: center;
+    linear-gradient(90deg, #101e19 10%, #101e19f5 25%, #101e19a6 46%, transparent 76%),
+    url("../images/imladris.jpg") right 48% / max(82%, 47rem) auto no-repeat,
+    #101e19;
+  border: 1px solid var(--gold-line);
+  padding: clamp(2rem, 5vw, 4.5rem);
+  box-shadow: 0 1rem 2.5rem #080f0b52;
 }
 
 .home-intro::before,
@@ -141,47 +157,96 @@ body {
 .site-hero::before {
   content: "";
   position: absolute;
-  inset: 0.4rem;
-  border: 1px solid var(--gilt);
+  inset: 0.48rem;
+  border: 1px solid #bd9c606b;
   pointer-events: none;
 }
 
 .home-intro::after {
   content: "";
   position: absolute;
-  inset-block-start: 0.11rem;
-  inset-inline-start: 50%;
-  width: 0.6rem;
-  height: 0.6rem;
-  background: var(--gilt-light);
-  border: 2px solid var(--forest-dark);
-  outline: 1px solid var(--gilt);
-  transform: translateX(-50%) rotate(45deg);
+  inset: 0;
+  background:
+    radial-gradient(circle at 0.49rem 0.49rem, var(--gilt-light) 0 2px, transparent 3px),
+    radial-gradient(circle at calc(100% - 0.49rem) 0.49rem, var(--gilt-light) 0 2px, transparent 3px),
+    radial-gradient(circle at 0.49rem calc(100% - 0.49rem), var(--gilt-light) 0 2px, transparent 3px),
+    radial-gradient(circle at calc(100% - 0.49rem) calc(100% - 0.49rem), var(--gilt-light) 0 2px, transparent 3px);
   pointer-events: none;
 }
 
-.home-intro h1 {
-  font-size: clamp(1.8rem, 4vw, 3.3rem);
-  line-height: 1.25;
-  margin: 0 0 0.85rem;
+.home-intro-copy {
+  position: relative;
+  max-width: 29rem;
+}
+
+.home-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 0.75rem;
   color: var(--gilt-light);
-  letter-spacing: 0.025em;
-  text-wrap: balance;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
 }
 
-.home-intro p {
-  color: #f3e7cb;
-  max-width: 45rem;
-  margin: 0 auto 0.65rem;
+.home-kicker::before {
+  content: "";
+  width: 1.9rem;
+  height: 1px;
+  background: currentColor;
 }
 
-.home-meta {
-  font-size: 0.92rem;
+.home-intro h1 {
+  margin: 0 0 1.15rem;
+  color: var(--gilt-light);
+  line-height: 1;
 }
 
-.home-intro .home-meta {
-  color: #e4d5b3;
-  margin-top: 0.8rem;
+.home-intro h1 :lang(en) {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 8vw, 7.5rem);
+  font-variant: small-caps;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.home-intro h1 :lang(zh-CN) {
+  display: block;
+  margin-top: 0.55rem;
+  font-size: clamp(1.45rem, 2.75vw, 2.1rem);
+  letter-spacing: 0.12em;
+  color: var(--paper-light);
+}
+
+.home-lead {
+  max-width: 27rem;
+  margin: 0 0 1.65rem;
+  color: #e7dfca;
+  font-size: 1rem;
+}
+
+.home-start {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.3rem;
+  min-height: 46px;
+  padding: 0.45rem 1rem;
+  background: #e1c282;
+  border: 1px solid #f3dba2;
+  box-shadow: inset 0 0 0 3px #a78147;
+  color: #201d13;
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-start:hover {
+  background: #f0d69d;
+}
+
+.home :focus-visible {
+  outline-color: var(--gilt-light);
 }
 
 .progress-bar {
@@ -205,7 +270,33 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
   gap: 1.1rem;
-  margin-top: 1.5rem;
+  margin-top: 1rem;
+}
+
+.home-catalog {
+  margin-top: clamp(1.75rem, 4vw, 3.35rem);
+}
+
+.catalog-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.25rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--gold-line);
+}
+
+.catalog-heading h2 {
+  margin: 0;
+  font: 600 clamp(1.45rem, 3vw, 1.9rem) / 1.4 var(--font-heading);
+  letter-spacing: 0.05em;
+  color: var(--gilt-light);
+}
+
+.catalog-heading p {
+  margin: 0;
+  color: #cfcaaf;
+  font-size: 0.88rem;
 }
 
 @media (min-width: 1200px) {
@@ -317,20 +408,18 @@ body {
 .lesson-card {
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
-  padding: 1.15rem 1.25rem;
-  background: linear-gradient(155deg, var(--paper-light), var(--paper-2));
-  border: 1px solid var(--line);
+  gap: 0.5rem;
+  padding: 1rem 1.1rem;
+  background: linear-gradient(155deg, #25392d, #182820);
+  border: 1px solid var(--gold-line);
   border-radius: var(--radius);
   text-decoration: none;
   color: inherit;
-  box-shadow: var(--shadow);
-  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+  transition: border-color 0.15s, transform 0.15s;
 }
 
-.lesson-card:hover {
-  border-color: var(--gilt);
-  box-shadow: 0 7px 17px rgba(63, 43, 19, 0.15);
+a.lesson-card:hover {
+  border-color: var(--gilt-light);
   transform: translateY(-2px);
 }
 
@@ -341,84 +430,90 @@ body {
 }
 
 .lesson-card-n {
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--amber);
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 0.45rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.13em;
+  color: var(--gilt-light);
+  border-bottom: 1px solid #78663e83;
+  padding-bottom: 0.4rem;
 }
 
 .lesson-card-title {
   font-size: 1.2rem;
   line-height: 1.45;
-  color: var(--forest);
+  color: var(--paper-light);
 }
 
 .lesson-card-en {
   font-family: var(--font-en);
   font-size: 0.88rem;
-  color: var(--muted);
+  color: #d4cdb4;
   font-style: italic;
   line-height: 1.45;
 }
 
 .lesson-card-cta {
   margin-top: auto;
-  padding-top: 0.5rem;
-  font-size: 0.85rem;
-  color: var(--teal);
-  font-weight: 600;
+  align-self: flex-end;
+  line-height: 1;
+  font-size: 1.08rem;
+  color: var(--gilt-light);
 }
 
 .lesson-card-muted {
   font-size: 0.85rem;
-  color: var(--muted);
+  color: #d4cdb4;
 }
 
 /* —— Lesson hero —— */
 .lesson-hero,
 .site-hero {
   position: relative;
-  padding: clamp(1.15rem, 3vw, 2rem);
+  padding: clamp(1.3rem, 3.2vw, 2.55rem);
   margin-bottom: 1.5rem;
+  color: var(--paper-light);
   background:
-    radial-gradient(ellipse at top left, var(--paper-light), transparent 75%),
-    repeating-linear-gradient(38deg, #78552709 0 1px, transparent 1px 5px),
-    var(--amber-bg);
-  border: 1px solid var(--gilt);
+    linear-gradient(105deg, #10201a, #2b4536);
+  border: 1px solid var(--gold-line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+}
+
+.lesson-hero {
+  background:
+    linear-gradient(90deg, #10201a 34%, #10201ae8 59%, #10201a73 100%),
+    url("../images/imladris.jpg") right 49% / cover no-repeat,
+    var(--forest-dark);
 }
 
 .lesson-eyebrow {
   font-size: 0.86rem;
   font-weight: 600;
   letter-spacing: 0.06em;
-  color: var(--amber);
+  color: var(--gilt-light);
   margin: 0 0 0.35rem;
 }
 
-.lesson-hero h1 {
+.lesson-hero h1,
+.site-hero h1 {
   font-size: clamp(1.75rem, 3.7vw, 2.75rem);
   margin: 0 0 0.35rem;
   line-height: 1.3;
-  color: var(--forest);
+  color: var(--paper-light);
 }
 
 .lesson-subtitle-en {
   font-family: var(--font-en);
   font-style: italic;
-  color: var(--muted);
+  color: #e5dac0;
   margin: 0 0 0.75rem;
 }
 
 .lesson-note {
   max-width: var(--measure);
   font-size: 0.92rem;
-  color: var(--ink-soft);
+  color: #efe5cd;
   padding: 0.65rem 0.9rem;
-  background: var(--paper-light);
+  background: #0c1915bf;
   border-radius: var(--radius);
   border-left: 3px solid var(--gilt);
   margin: 0;
@@ -1072,72 +1167,93 @@ span.quenya {
 
 .site-nav-link:hover,
 .site-nav-link.is-active {
-  background: #e5c58724;
-  border-color: var(--gilt);
+  background: #e5c58714;
+  border-bottom-color: var(--gilt-light);
   color: var(--gilt-light);
 }
 
-.refined-badge,
-.card-badge {
+.refined-badge {
   display: inline-block;
   font-family: var(--font-ui);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0;
-  color: var(--amber);
-  background: var(--amber-bg);
-  border: 1px solid var(--line);
+  color: var(--paper-light);
+  background: #14271ff2;
+  border: 1px solid var(--gold-line);
   border-radius: 3px;
   padding: 0.1rem 0.5rem;
   margin-left: 0.4rem;
   vertical-align: middle;
 }
 
-.lesson-card.is-refined {
-  border-top: 3px double var(--gilt);
-}
-
-.lesson-card-n {
-  display: block;
-}
-
-.progress-bar--refined span {
-  background: var(--gilt-light);
-}
-
 .home-resources {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
   gap: 1.1rem;
-  margin-top: 1.5rem;
+  margin-top: 1.1rem;
 }
 
 .resource-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  padding: 1rem 1.2rem;
-  background: var(--amber-bg);
-  border: 1px solid var(--line);
-  border-inline-start: 3px double var(--gilt);
+  display: grid;
+  grid-template-columns: 2.9rem minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 0.85rem;
+  padding: 0.9rem 1.05rem;
+  background: #1d3026;
+  border: 1px solid var(--gold-line);
   border-radius: var(--radius);
   text-decoration: none;
-  color: var(--ink);
+  color: var(--paper-light);
 }
 
 .resource-card:hover {
-  background: var(--paper-light);
-  border-color: var(--gilt);
+  background: #293d30;
+  border-color: var(--gilt-light);
+}
+
+.resource-card--vocabulary,
+.site-hero--vocabulary {
+  --section-icon: url("../images/lexicon.svg");
+}
+
+.resource-card--appendix,
+.site-hero--appendix {
+  --section-icon: url("../images/waystone.svg");
+}
+
+.resource-card--keys,
+.site-hero--keys {
+  --section-icon: url("../images/quill.svg");
+}
+
+.resource-card::before {
+  content: "";
+  grid-area: 1 / 1 / span 2;
+  aspect-ratio: 1;
+  background: var(--section-icon) center / 72% no-repeat, #14231b;
+  border: 1px solid #7b6842;
+}
+
+.resource-card::after {
+  content: "";
+  grid-area: 1 / 3 / span 2;
+  width: 0.45rem;
+  height: 0.45rem;
+  border: solid var(--gilt-light);
+  border-width: 1px 1px 0 0;
+  transform: rotate(45deg);
 }
 
 .resource-card strong {
   font-size: 1.05rem;
-  color: var(--teal);
+  color: var(--gilt-light);
 }
 
 .resource-card span {
+  grid-column: 2;
   font-size: 0.86rem;
-  color: var(--ink-soft);
+  color: #d4cdb4;
 }
 
 /* —— 本章总览 v2 —— */
@@ -1664,14 +1780,20 @@ span.quenya {
 }
 
 /* —— 全站资料页 —— */
-.site-hero h1 {
-  font-size: clamp(1.7rem, 4vw, 2.6rem);
-  margin: 0 0 0.4rem;
-  color: var(--forest);
+.site-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0.75rem clamp(1rem, 5vw, 4.75rem) 0.75rem auto;
+  width: min(20%, 8rem);
+  background: var(--section-icon) center / contain no-repeat;
+  opacity: 0.55;
+  pointer-events: none;
 }
 
 .site-lead {
-  color: var(--muted);
+  position: relative;
+  z-index: 1;
+  color: #e5dac0;
   margin: 0;
   font-size: 0.98rem;
 }
@@ -1949,6 +2071,39 @@ tr.is-hidden {
     font-size: 0.9375rem;
   }
 
+  .home-intro {
+    display: block;
+    min-height: auto;
+    padding: clamp(8.5rem, 41vw, 17rem) 1.4rem 1.6rem;
+    background:
+      linear-gradient(180deg, transparent 1.4rem, #101e194d 5rem, #101e19 clamp(13rem, 53vw, 24rem)),
+      url("../images/imladris.jpg") 82% top / max(100%, 27rem) auto no-repeat,
+      #101e19;
+  }
+
+  .home-intro h1 :lang(en) {
+    font-size: clamp(3.6rem, 12.5vw, 5rem);
+  }
+
+  .home-lead {
+    margin-bottom: 1.2rem;
+  }
+
+  .home-resources {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .lesson-hero {
+    background-image:
+      linear-gradient(90deg, #10201afa 28%, #10201ada 100%),
+      url("../images/imladris.jpg");
+  }
+
+  .site-hero::after {
+    opacity: 0.24;
+  }
+
   .filter-bar {
     top: 0.5rem;
   }
@@ -2005,7 +2160,7 @@ tr.is-hidden {
     transition: none;
   }
 
-  .lesson-card:hover {
+  a.lesson-card:hover {
     transform: none;
   }
 }

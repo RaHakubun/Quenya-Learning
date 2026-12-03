@@ -1194,8 +1194,10 @@ def site_nav(prefix: str = "", active: str = "") -> str:
         ("appendix", "附录"),
         ("keys", "练习答案"),
     ]
+    current = 'aria-current="page" '
     links = "".join(
         f'<a class="site-nav-link{" is-active" if key == active else ""}" '
+        f'{current if key == active else ""}'
         f'href="{prefix}{key}.html">{_esc(label)}</a>'
         for key, label in items
     )
@@ -1261,6 +1263,7 @@ def render_lesson_page(
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>第 {n} 课 · {_esc(title_zh)} · 昆雅语课程</title>
+  <link rel="icon" href="../assets/images/eldar.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../assets/css/main.css?v={ASSET_V}" />
 </head>
 <body>
@@ -1297,11 +1300,11 @@ def render_index(catalog: list, refined: set[int] | None = None) -> str:
         entry = next(c for c in catalog if c["number"] == n)
         if n <= RELEASED_LESSON_MAX:
             cards.append(
-                f'<a class="lesson-card{" is-refined" if n in refined else ""}" href="lessons/lesson-{n:02d}.html">'
-                f'<span class="lesson-card-n">第 {n} 课</span>'
+                f'<a class="lesson-card" href="lessons/lesson-{n:02d}.html">'
+                f'<span class="lesson-card-n">第 {n:02d} 课</span>'
                 f'<span class="lesson-card-title">{_esc(entry["titleZh"])}</span>'
                 f'<span class="lesson-card-en">{_esc(entry["subtitleEn"])}</span>'
-                f'<span class="lesson-card-cta">开始本课 →</span></a>'
+                '<span class="lesson-card-cta" aria-hidden="true">→</span></a>'
             )
         else:
             cards.append(
@@ -1316,29 +1319,39 @@ def render_index(catalog: list, refined: set[int] | None = None) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>昆雅语课程</title>
+  <link rel="icon" href="assets/images/eldar.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/main.css?v={ASSET_V}" />
 </head>
-<body>
+<body class="home">
   <header class="site-header">
     <div class="site-header-inner">
       <div class="brand"><span class="brand-title">昆雅语课程</span>
-      <span class="brand-sub">Helge K. Fauskanger 原著 · 中文讲解</span></div>
+      <span class="brand-sub" lang="en">Quenya Course</span></div>
       {site_nav("", "index")}
     </div>
   </header>
-  <div class="page-wrap page-home">
+  <main class="page-wrap page-home">
     <header class="home-intro">
-      <h1>昆雅语二十课</h1>
-      <p>从发音与重音讲到系词「是」。每课按原著段落顺序展开：先立规则，再给例句与精读，最后进练习；英文原文完整保留，与中文逐段对照。</p>
-      <p class="home-meta">共二十课 · 中文讲解与英文原文逐段对照</p>
+      <div class="home-intro-copy">
+        <p class="home-kicker">托尔金的精灵语言</p>
+        <h1><span lang="en">Quenya</span> <span lang="zh-CN">昆雅语课程</span></h1>
+        <p class="home-lead">从发音到语法，循着中文精讲与中英对照，阅读 Helge K. Fauskanger 的完整课程，并用词汇与练习巩固所学。</p>
+        <a class="home-start" href="#courses">浏览课程目录 <span aria-hidden="true">↓</span></a>
+      </div>
     </header>
     <section class="home-resources" aria-label="全站资料">
-      <a class="resource-card" href="vocabulary.html"><strong>总词汇表</strong><span>昆雅→英语、英语→昆雅双列，可直接搜索</span></a>
-      <a class="resource-card" href="appendix.html"><strong>附录</strong><span>六个专题，中文导读与英文全文</span></a>
-      <a class="resource-card" href="keys.html"><strong>练习答案</strong><span>作者说明与二十课答案</span></a>
+      <a class="resource-card resource-card--vocabulary" href="vocabulary.html"><strong>总词汇表</strong><span>昆雅语与英语双向检索</span></a>
+      <a class="resource-card resource-card--appendix" href="appendix.html"><strong>课程附录</strong><span>6 个专题，中文导读与英文全文</span></a>
+      <a class="resource-card resource-card--keys" href="keys.html"><strong>练习答案</strong><span>{RELEASED_LESSON_MAX} 课答案索引与作者说明</span></a>
     </section>
-    <section class="lesson-grid" aria-label="课程目录">{nav}</section>
-  </div>
+    <section class="home-catalog" id="courses" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <h2 id="catalog-title">课程目录</h2>
+        <p>{RELEASED_LESSON_MAX} 课原著全文 · {len(refined)} 课逐段对照 · 支持离线阅读</p>
+      </div>
+      <div class="lesson-grid">{nav}</div>
+    </section>
+  </main>
 </body>
 </html>"""
 
@@ -1411,6 +1424,7 @@ def render_site_page(title: str, body: str, active: str, extra_head: str = "") -
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{_esc(title)} · 昆雅语课程</title>
+  <link rel="icon" href="assets/images/eldar.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/main.css?v={ASSET_V}" />{extra_head}
 </head>
 <body>
@@ -1453,7 +1467,7 @@ def render_vocabulary_page(vocab: dict) -> str:
     qe = vocab.get("quenyaEnglish", [])
     eq = vocab.get("englishQuenya", [])
     body = (
-        '<header class="site-hero">'
+        '<header class="site-hero site-hero--vocabulary">'
         '<h1>全课程总词汇表</h1>'
         '<p class="site-lead">第 2–20 课练习用词 · 昆雅→英语、英语→昆雅双列，可直接搜索</p></header>'
         '<section class="site-intro"><h2>这张表怎么用</h2>'
@@ -1499,7 +1513,7 @@ def render_appendix_page(sections: list[dict]) -> str:
             + "</section>"
         )
     body = (
-        '<header class="site-hero">'
+        '<header class="site-hero site-hero--appendix">'
         '<h1>课程附录</h1>'
         '<p class="site-lead">六个专题 · 中文导读与英文原文</p></header>'
         '<section class="site-intro"><h2>附录在课程里的位置</h2>'
@@ -1532,7 +1546,7 @@ def render_keys_page(keys: dict) -> str:
         if str(n) in keys
     )
     body = (
-        '<header class="site-hero">'
+        '<header class="site-hero site-hero--keys">'
         '<h1>练习答案与作者说明</h1>'
         '<p class="site-lead">作者说明 · 二十课答案</p></header>'
         '<section class="site-intro"><h2>使用前必读（作者说明）</h2>'
