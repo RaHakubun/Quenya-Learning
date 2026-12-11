@@ -134,7 +134,7 @@
    "sectionId": "ea-vs-na"
   },
   {
-   "labelZh": "作者的理论：ëa＝exists",
+   "labelZh": "一种解释：ëa＝exists",
    "noteZh": "证据",
    "sectionId": "ea-exist"
   },
@@ -388,7 +388,7 @@
   },
   {
    "step": 25,
-   "labelZh": "作者的理论：ëa＝exists",
+   "labelZh": "一种解释：ëa＝exists",
    "sectionId": "ea-exist"
   },
   {
@@ -522,7 +522,7 @@
    "sectionId": "pre-intro",
    "sourceSectionId": "_preamble",
    "titleZh": "00 · 最后一课",
-   "leadZh": "作者开篇即声明：本课已进入「语言晦暗之处的暮光带」。读完这一课，昆雅语法里「确定」的部分就基本用尽了。",
+   "leadZh": "本课涉及的形式证据较少，需区分可证用法与推测。读完这一课，昆雅语法里「确定」的部分就基本用尽了。",
    "objectives": [
     "知道本课的性质",
     "对「事实」保持谨慎"
@@ -538,7 +538,7 @@
     {
      "id": "r-pre2",
      "headZh": "连事实也要存疑",
-     "bodyZh": "正如作者一直试图说明的，许多「事实」也必须视为暂定的推断。",
+     "bodyZh": "许多看似明确的规则仍是暂定推断。",
      "en": "must be considered tentative deductions",
      "zh": "必须视为暂定的推断。"
     },
@@ -554,13 +554,13 @@
     {
      "wrong": "把本课的形式当定论背下来",
      "right": "本课多数形式是「最佳推测」",
-     "whyZh": "作者开篇就把整课定位为 tentative deductions。"
+     "whyZh": "本课的相关结论属于暂定推断。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "读法建议",
-     "bodyZh": "本课要区分三种可信度：可证（ná、nar、nalyë、engë）、有强旁证（né）、纯外推（?anaië、naccë、ma 作助词）。作者对每一处都做了标注，读时留意这些标记。"
+     "bodyZh": "本课要区分三种可信度：可证（ná、nar、nalyë、engë）、有强旁证（né）、纯外推（?anaië、naccë、ma 作助词）。看例句时，留意标出的适用范围。"
     }
    ],
    "recapZh": "最后一课；事实稀少，多为推断。",
@@ -600,7 +600,7 @@
     {
      "wrong": "以为 ëa 只是 ná 的变体",
      "right": "ëa 是另一个动词，意义有别",
-     "whyZh": "作者为它单列附注，后文更用整节说明它与 ná 的分工。"
+     "whyZh": "下文会具体比较这个形式和 ná 的分工。"
     }
    ],
    "closeReadingZh": [
@@ -670,7 +670,7 @@
     {
      "wrong": "以为 nar 是独立词根",
      "right": "它是 ná 接复数主语的短形式",
-     "whyZh": "原文说草稿把 copula 与复数主语 combined，resulting in nar。"
+     "whyZh": "草稿把系词与复数主语搭配，得到 nar。"
     }
    ],
    "closeReadingZh": [
@@ -821,7 +821,7 @@
     {
      "wrong": "写 ✗ nályë 作为唯一正确形式",
      "right": "加词尾用 nalyë；nályë 只是可能的变体",
-     "whyZh": "nalyë 是可证形式；作者在下文说 nályë 与 nalyë 或许能并存，但练习一律用短 na-。"
+     "whyZh": "nalyë 是可证形式；nályë 与 nalyë 或许并存，本课练习统一采用短形式 na-。"
     }
    ],
    "closeReadingZh": [
@@ -873,9 +873,9 @@
     {
      "id": "r-be18",
      "headZh": "无法确定",
-     "bodyZh": "由于这首诗没有托尔金本人直接给出的译文，我们无法完全确定它的意思。",
+     "bodyZh": "由于这首诗没有托尔金本人直接给出的译文，无法完全确定它的意思。",
      "en": "we cannot be entirely certain what it means",
-     "zh": "我们无法完全确定它的意思。"
+     "zh": "无法完全确定它的意思。"
     },
     {
      "id": "r-be19",
@@ -887,7 +887,7 @@
     {
      "id": "r-be20",
      "headZh": "-re",
-     "bodyZh": "第三人称标记 -re（或写作 -rë）在托尔金后来的昆雅里或许也存在，只是后期我们可能期待它意为「she」而非「it」——见第 15 课。",
+     "bodyZh": "第三人称标记 -re（或写作 -rë）在托尔金后来的昆雅里或许也存在，只是后期期待它意为「she」而非「it」——见第 15 课。",
      "en": "A 3rd person marker -re",
      "zh": "第三人称标记 -re。"
     }
@@ -896,13 +896,13 @@
     {
      "wrong": "用 náre 表示「it is」",
      "right": "它是早期形式，后期用 nas 或省略系词",
-     "whyZh": "原文说 corpus may not be wholly consistent，并指出后期 -re 可能意为 she。"
+     "whyZh": "不同材料未必一致，后期 -re 可能表示 she。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "如何处理反例",
-     "bodyZh": "作者没有隐藏 náre，而是说明它属于哪个阶段、为何不能与后期形式混用。这是本课反复出现的处理方式：先给证据，再给年代。"
+     "bodyZh": "náre 属于较早阶段，不宜与后期形式混用。这是本课反复出现的处理方式：先给证据，再给年代。"
     }
    ],
    "recapZh": "náre＝早期「it is」；-re 为第三人称标记。",
@@ -924,9 +924,9 @@
    "sectionId": "be-pattern",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "06 · 转折句：从 nalyë 外推",
-   "leadZh": "作者在此明确选择立场：宁可从《魔戒》之后的 nalyë 外推，于是有了下面一张变位表。",
+   "leadZh": "下面的变位表以《魔戒》之后的有据形式 nalyë 为基础类推。",
    "objectives": [
-    "知道作者的方法论",
+    "能区分文献实证和类推",
     "准备读变位表"
    ],
    "rules": [
@@ -1026,7 +1026,7 @@
    "closeReadingZh": [
     {
      "headZh": "表里的问号",
-     "bodyZh": "naccë、natyë、?naryë 都带问号甚至三个问号。作者用标点直接标注可信度：单问号＝推测，三问号＝几乎没把握。"
+     "bodyZh": "naccë、natyë、?naryë 都带问号甚至三个问号。单问号标示推测，三问号标示高度不确定。"
     }
    ],
    "recapZh": "nan／nanyë、nat、nal／nalyë、nas。",
@@ -1107,7 +1107,7 @@
    "sectionId": "be-old",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "09 · 旧方案：nályë 与 nalyë 可以并存",
-   "leadZh": "作者旧版假定「辅音＋y」的词尾不能缩短前面的元音，故得 nályë。他现在仍不觉得这不可能——因为 ná 单独出现时也能作 na。",
+   "leadZh": "初版曾假定「辅音＋y」的词尾不能缩短前面的元音，故得 nályë。他现在仍不觉得这不可能——因为 ná 单独出现时也能作 na。",
    "objectives": [
     "知道旧方案为何不同",
     "知道两版或可并存"
@@ -1116,7 +1116,7 @@
     {
      "id": "r-be29",
      "headZh": "旧版",
-     "bodyZh": "在本课最初的版本里（当时 nalyë 尚未出现），作者提出过一套相似但不完全相同的系统。",
+     "bodyZh": "在本课最初的版本里（当时 nalyë 尚未出现），曾有一套相似但不完全相同的分析方案。",
      "en": "I suggested a similar but not wholly identical system",
      "zh": "提出过一套相似但不完全相同的系统。"
     },
@@ -1130,7 +1130,7 @@
     {
      "id": "r-be31",
      "headZh": "旧版的假设",
-     "bodyZh": "作者假定带「辅音＋y」的词尾（-nyë、-lyë，加上外推的 ?-tyë、?-ryë）没有能力缩短前面的元音。",
+     "bodyZh": "可以假定带「辅音＋y」的词尾（-nyë、-lyë，加上外推的 ?-tyë、?-ryë）没有能力缩短前面的元音。",
      "en": "would not have the power to shorten a preceding vowel",
      "zh": "没有能力缩短前面的元音。"
     },
@@ -1151,7 +1151,7 @@
     },
     {
      "id": "r-be34",
-     "headZh": "作者的判断",
+     "headZh": "结论",
      "bodyZh": "他至今仍不觉得这完全不可能：系词 ná 即使单独出现也可作短形式 na（VT43:26），故 nályë 与 nalyë 大概能在同一版昆雅里并存。",
      "en": "variants like nályë and nalyë could probably coexist",
      "zh": "nályë 与 nalyë 大概能并存。"
@@ -1167,14 +1167,14 @@
    "pitfalls": [
     {
      "wrong": "以为旧方案已被证伪",
-     "right": "作者只说它不如 nalyë 有据，并未证伪",
+     "right": "它的证据较 nalyë 弱，但未被证伪",
      "whyZh": "原文：I still don't think this is entirely implausible。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "máryat 这条类比",
-     "bodyZh": "作者用「长元音在 -rya 前不变短」来支持 nályë。这条类比本身成立，只是托尔金实际写的 nalyë 表明系词另有规则。旧方案因此不是错，而是被更强的证据取代。"
+     "bodyZh": "-rya 前可保留长元音，可据此类推 nályë。这条类比本身成立，只是托尔金实际写的 nalyë 表明系词另有规则。旧方案因此不是错，而是被更强的证据取代。"
     }
    ],
    "recapZh": "旧版 nályë；新版 nalyë；二者或可并存，练习用短的。",
@@ -1222,7 +1222,7 @@
     {
      "wrong": "把 nauva 也短化成 ✗ nauva- → na-",
      "right": "nauva 保持原形加词尾",
-     "whyZh": "原文说 with no modifications，与 ná 的短化形成对照。"
+     "whyZh": "nauva 加词尾时保持原形，ná 则用短形式。"
     }
    ],
    "closeReadingZh": [
@@ -1382,7 +1382,7 @@
    "sectionId": "be-past",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "13 · 过去时「was」：从 ?nánë 到 né",
-   "leadZh": "我们没有「was」的确定证据。给 NÂ 加 -në 得 ?nánë，但太别扭；托尔金很可能设想过不规则形式 né，长期传闻见于未刊手稿。",
+   "leadZh": "表示「was」的形式缺少确定的证据。给 NÂ 加 -në 得 ?nánë，但太别扭；托尔金很可能设想过不规则形式 né，长期传闻见于未刊手稿。",
    "objectives": [
     "知道 ?nánë 不可信",
     "知道 né 的来源是传闻＋Gilson"
@@ -1391,9 +1391,9 @@
     {
      "id": "r-be44",
      "headZh": "缺口",
-     "bodyZh": "但我们并不总能不用「to be」，另一个问题与过去时「was」有关；我们没有它的确定证据。",
+     "bodyZh": "有时需要用到「to be」，另一个问题与过去时「was」有关；目前缺少确定的证据。",
      "en": "We have no certain attestations of it",
-     "zh": "我们没有它的确定证据。"
+     "zh": "目前缺少确定的证据。"
     },
     {
      "id": "r-be45",
@@ -1430,7 +1430,7 @@
     {
      "wrong": "写 ✗ nánë 表示「was」",
      "right": "用 né（ner 用于复数）",
-     "whyZh": "原文说 ?nánë seems most improbable，且全课一律用 né。"
+     "whyZh": "?nánë 不大可能成立，本课统一采用 né。"
     }
    ],
    "closeReadingZh": [
@@ -1504,8 +1504,8 @@
    "pitfalls": [
     {
      "wrong": "把这段当已证结论",
-     "right": "它是 Gilson 的论证，作者转述并接受其结论",
-     "whyZh": "引文本身用 It is possible that，作者随后才说可以「当作几乎可证」。"
+     "right": "这里采用 Gilson 的论证及其结论",
+     "whyZh": "It is possible that 表示推测。其他证据使这一形式接近可证。"
     }
    ],
    "closeReadingZh": [
@@ -1533,9 +1533,9 @@
    "sectionId": "be-ne",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "15 · né：当作「几乎可证」",
-   "leadZh": "作者的推理颇有趣：Gilson 能接触几乎全部手稿，却只说「推断」，大概是版权所限。故可把 né＝was 当作 as-good-as-attested。",
+   "leadZh": "Gilson 能查阅大部分手稿，但公开论证只称「推断」，可能受版权限制。故可把 né＝was 当作 as-good-as-attested。",
    "objectives": [
-    "知道作者的推理",
+    "理解这项推断的依据",
     "知道 né 的可信度等级"
    ],
    "rules": [
@@ -1571,13 +1571,13 @@
    "closeReadingZh": [
     {
      "headZh": "学术共同体的证据",
-     "bodyZh": "这一段不是语法，而是「如何评价证据」。作者把版权限制、编者表态、材料可达性都纳入推理——这是本书方法论最坦率的一处。"
+     "bodyZh": "这一段不是语法，而是「如何评价证据」。评估这项推断时，要考虑版权限制、编辑说明，以及手稿是否可查阅。"
     }
    ],
    "recapZh": "né 为 as-good-as-attested。",
    "selfCheckZh": [
     {
-     "qZh": "作者为何相信 Gilson 知道答案？",
+     "qZh": "Gilson 的推断可能依据哪些材料？",
      "aZh": "他能接触几乎全部手稿。"
     }
    ],
@@ -1623,7 +1623,7 @@
     {
      "id": "r-be60",
      "headZh": "现实需要",
-     "bodyZh": "写作者几乎离不开「was」一词，目前我们没有比 né 更好的选择。",
+     "bodyZh": "写昆雅语时往往需要「was」一词，目前 né 是证据相对较强的选择。",
      "en": "we have no better alternative than né",
      "zh": "没有比 né 更好的选择。"
     },
@@ -1646,7 +1646,7 @@
    "closeReadingZh": [
     {
      "headZh": "一条「存留论证」",
-     "bodyZh": "作者用「-në 没被放弃」来支持「né 没被放弃」。这是间接论证：词尾存活不等于词干存活，但比纯猜测有力。"
+     "bodyZh": "-në 的保留提供了 né 也可能延续使用的间接依据。这是间接论证：词尾存活不等于词干存活，但比纯猜测有力。"
     }
    ],
    "recapZh": "né（单）／ner（复，外推）。",
@@ -1707,7 +1707,7 @@
     {
      "id": "r-be66",
      "headZh": "例外",
-     "bodyZh": "不过作者怀疑将来时系词 nauva 很少这样省略。",
+     "bodyZh": "不过将来时系词 nauva 大概很少这样省略。",
      "en": "would rarely be omitted like this",
      "zh": "很少这样省略。"
     }
@@ -1716,7 +1716,7 @@
     {
      "wrong": "以为 Elyë vanya 一定指现在",
      "right": "时态靠上下文定",
-     "whyZh": "原文明说 according to context，两种读法都成立。"
+     "whyZh": "两种读法都可成立，取决于语境。"
     }
    ],
    "closeReadingZh": [
@@ -1791,7 +1791,7 @@
     {
      "id": "r-be72",
      "headZh": "仍不理想",
-     "bodyZh": "然而 ?anaië 仍不像是特别可能的形式，只能推荐给真正走投无路的写作者。",
+     "bodyZh": "然而 ?anaië 仍不像是特别可能的形式，只能推荐给真正走投无路的书写者。",
      "en": "does not strike me as a particularly likely form",
      "zh": "不像是特别可能的形式。"
     },
@@ -1807,7 +1807,7 @@
     {
      "wrong": "用 ?anaië 当「has been」的标准译法",
      "right": "这是空白，尽量绕开",
-     "whyZh": "原文说 could recommend it to really desperate writers only。"
+     "whyZh": "这一形式证据很弱，只在没有其他写法可用时考虑。"
     }
    ],
    "closeReadingZh": [
@@ -1835,7 +1835,7 @@
    "sectionId": "be-imper",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "19 · 命令式「be!」：á na／na／nai",
-   "leadZh": "「be!」也不确定。作者自造 ána；但《主祷文》里托尔金用 na（na airë esselya），且 na 可作表愿望的助词。nai 或许就是 na-i。",
+   "leadZh": "「be!」也不确定。ána 是构拟形式；但《主祷文》里托尔金用 na（na airë esselya），且 na 可作表愿望的助词。nai 或许就是 na-i。",
    "objectives": [
     "能写 na airë esselya",
     "知道 nai 的可能来源"
@@ -1851,7 +1851,7 @@
     {
      "id": "r-be74",
      "headZh": "自造形式",
-     "bodyZh": "作者有时用自造形式 ána，把 ná（-na）与命令助词 á 的前置变体结合。",
+     "bodyZh": "构拟形式 ána，把 ná（-na）与命令助词 á 的前置变体结合。",
      "en": "the invented form ána",
      "zh": "自造形式 ána。",
      "exampleZh": "ána"
@@ -1897,7 +1897,7 @@
     {
      "id": "r-be80",
      "headZh": "保留",
-     "bodyZh": "就目前看来 na 似乎是「be!」的最佳选择，但作者不会据此设计练习。",
+     "bodyZh": "就目前看来 na 似乎是「be!」的最佳选择，本课练习暂不采用这个形式。",
      "en": "na seems the best option",
      "zh": "na 似乎是最佳选择。"
     }
@@ -1905,14 +1905,14 @@
    "pitfalls": [
     {
      "wrong": "以为 ána 是标准形式",
-     "right": "它是作者自造；托尔金写的是 na",
+     "right": "这是构拟形式；托尔金写的是 na",
      "whyZh": "原文用 the invented form ána，而托尔金文本用 na airë esselya。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "一个词的三种身份",
-     "bodyZh": "na 在昆雅里至少三用：命令式「be!」、表愿望的助词「let it be」、以及 nai 的前半。三者可能同源，这正是作者提出 nai＝na-i 的理由。"
+     "bodyZh": "na 在昆雅里至少三用：命令式「be!」、表愿望的助词「let it be」、以及 nai 的前半。三者可能同源，因此 nai 或可分析为 na-i。"
     }
    ],
    "recapZh": "na airë esselya；na carë indómelya；nai 或＝na-i。",
@@ -1937,7 +1937,7 @@
    "leadZh": "《Fíriel 之歌》有 ye「is」、yéva「will be」，也可作词尾 -ië、-iéva（márië、hostainiéva）。但托尔金似乎放弃了。",
    "objectives": [
     "知道 ye／yéva 这套",
-    "知道作者建议不用"
+    "知道建议不用"
    ],
    "rules": [
     {
@@ -1980,7 +1980,7 @@
     {
      "id": "r-be86",
      "headZh": "建议",
-     "bodyZh": "少数写作者用过 -ië「is」，但作者的建议是让《Fíriel 之歌》的这些构造安息。",
+     "bodyZh": "少数书写者用过 -ië「is」，但练习暂不采用《Fíriel 之歌》的这些旧式构形。",
      "en": "my advice would be to let these formations",
      "zh": "建议让这些构造安息。"
     }
@@ -1989,7 +1989,7 @@
     {
      "wrong": "用 márië 表示「is good」",
      "right": "用 ná mára",
-     "whyZh": "原文说这类形式已被放弃，建议 rest in peace。"
+     "whyZh": "这类形式已被弃用，仿写时宜避开。"
     }
    ],
    "closeReadingZh": [
@@ -2047,7 +2047,7 @@
     {
      "id": "r-ea4",
      "headZh": "名字",
-     "bodyZh": "我们说的是动词 ëa（大写作 Eä）。",
+     "bodyZh": "这里讨论动词 ëa（大写作 Eä）。",
      "en": "ëa",
      "zh": "存在／是。",
      "exampleZh": "ëa／Eä"
@@ -2057,7 +2057,7 @@
     {
      "wrong": "把 ëa 当 ná 的同义替代",
      "right": "二者意义有别，ëa 更偏「存在」",
-     "whyZh": "原文说 probably expresses a somewhat different shade of meaning，下一节展开。"
+     "whyZh": "ëa 和 ná 可能有细微差别，下一节具体比较。"
     }
    ],
    "closeReadingZh": [
@@ -2212,14 +2212,14 @@
    "pitfalls": [
     {
      "wrong": "把这套「此刻／恒常」当定论",
-     "right": "作者随即押注另一理论",
+     "right": "另一种解释也有可能",
      "whyZh": "原文用 It has been suggested，下一段开头即 but I would put my money on another theory。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "ser 与 estar",
-     "bodyZh": "作者暗指西班牙语的 ser／estar 之别。这是理解本段最省力的类比：一个说「本质如此」，一个说「此刻如此」。但他并不采纳这个解释。"
+     "bodyZh": "可对照西班牙语 ser 与 estar 的不同用法。这是理解本段最省力的类比：一个说「本质如此」，一个说「此刻如此」。但他并不采纳这个解释。"
     }
    ],
    "recapZh": "ëa＝is／let it be；「此刻 vs 恒常」只是假说。",
@@ -2240,7 +2240,7 @@
   {
    "sectionId": "ea-exist",
    "sourceSectionId": "the-verb-quot-to-be-quot",
-   "titleZh": "24 · 作者的理论：ëa＝exists",
+   "titleZh": "24 · 一种解释：ëa＝exists",
    "leadZh": "托尔金也把 ëa 译作「exists」。故 ëa 比 ná 更绝对：ná 是系词（接名词／形容词／介词短语），ëa 指坚实独立的存在。",
    "objectives": [
     "能区分 ná 与 ëa 的用法",
@@ -2312,7 +2312,7 @@
     {
      "wrong": "用 ná 说「山里有金子」",
      "right": "用 ëa：Eä malta i orontissen",
-     "whyZh": "原文说 ëa 用于存在／在场／位置，ná 只作系词。"
+     "whyZh": "ëa 表示存在、在场或位置，ná 用作系词。"
     }
    ],
    "closeReadingZh": [
@@ -2340,7 +2340,7 @@
    "sectionId": "ea-cirion",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "25 · 托尔金造的 ëa：Cirion 的誓言",
-   "leadZh": "作者自造的例句之外，真实例句见于 Cirion 的誓言：i Eru i or ilyë mahalmar ëa tennoio。另有《主祷文》的 i ëa han ëa。",
+   "leadZh": "有文献例证的用法见于 Cirion 的誓言：i Eru i or ilyë mahalmar ëa tennoio。另有《主祷文》的 i ëa han ëa。",
    "objectives": [
     "能引 Cirion 誓言",
     "知道 i ëa han ëa 的争议"
@@ -2349,9 +2349,9 @@
     {
      "id": "r-ea24",
      "headZh": "坦白",
-     "bodyZh": "然而上一段所有句子都是作者造的。",
+     "bodyZh": "上一段的句子都是构拟例句。",
      "en": "were constructed by me",
-     "zh": "是作者造的。"
+     "zh": "是构拟形式。"
     },
     {
      "id": "r-ea25",
@@ -2402,7 +2402,7 @@
     {
      "wrong": "把 i ëa han ëa 直译成「在天上的」",
      "right": "它字面是「在 Eä 之外的」",
-     "whyZh": "原文说 it is not a direct translation of the traditional wording，并给出 beyond Eä 的理论。"
+     "whyZh": "这一句与传统措辞不完全对应，可能指 beyond Eä。"
     }
    ],
    "closeReadingZh": [
@@ -2528,7 +2528,7 @@
     {
      "id": "r-ea38",
      "headZh": "过去时的两种可能",
-     "bodyZh": "过去时在作者初版时尚不确定，但如他所论，只能是 ëanë 或 engë。",
+     "bodyZh": "初版尚无法确定过去时，可暂拟为 ëanë 或 engë。",
      "en": "it had to be either ëanë or engë",
      "zh": "只能是 ëanë 或 engë。",
      "exampleZh": "ëanë／engë"
@@ -2552,7 +2552,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个「预言成真」的例子",
-     "bodyZh": "作者最初只能推断「ëanë 或 engë」，后来材料证实是 engë。这段值得注意：它说明严谨的推断可以被新证据验证。"
+     "bodyZh": "早期可推测为 ëanë 或 engë。后来的材料证实了 engë。这段值得注意：它说明严谨的推断可以被新证据验证。"
     }
    ],
    "recapZh": "现在时 ëa；将来 euva；过去 engë。",
@@ -2629,7 +2629,7 @@
     {
      "wrong": "以为 engë 是不规则怪形",
      "right": "它有音变依据",
-     "whyZh": "原文说 it is historically justified，并给出 eññ- → ng 的路径。"
+     "whyZh": "这一拼写可由 eññ- → ng 的历史音变解释。"
     }
    ],
    "closeReadingZh": [
@@ -2729,7 +2729,7 @@
     {
      "wrong": "以为 ma 已被确认为助词",
      "right": "标题带问号，全节都在评估证据",
-     "whyZh": "标题的问号本身就是作者的立场标记。"
+     "whyZh": "标题中的问号标明这一结论尚未确定。"
     }
    ],
    "closeReadingZh": [
@@ -2863,7 +2863,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么讲英语",
-     "bodyZh": "作者用英语的复杂性作衬托：如果一门语言只需塞一个助词就能问「是否」，那比英语省力得多——这正是他接下来要推荐的方案。"
+     "bodyZh": "用疑问助词可直接构成是非问句，无须像英语那样借助倒装或助动词。"
     }
    ],
    "recapZh": "英语：动词前移 或 do ＋不定式。",
@@ -2901,7 +2901,7 @@
     {
      "id": "r-ma10",
      "headZh": "现实语言",
-     "bodyZh": "我们这个世界上的许多语言确实用这类助词（如波兰语 czy）。",
+     "bodyZh": "现实世界中的许多语言确实用这类助词（如波兰语 czy）。",
      "en": "e.g. Polish czy",
      "zh": "如波兰语 czy。",
      "exampleZh": "czy"
@@ -2986,7 +2986,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个例句贯穿全节",
-     "bodyZh": "tences i parma 会在下面反复出现：先作陈述，再加 ma 变疑问。作者用同一句演示，便于读者只看变化的部分。"
+     "bodyZh": "tences i parma 会在下面反复出现：先作陈述，再加 ma 变疑问。对照同一句的两个版本，观察发生变化的部分。"
     }
    ],
    "recapZh": "tences i parma＝他写了那本书。",
@@ -3024,7 +3024,7 @@
     {
      "id": "r-ma16",
      "headZh": "问题",
-     "bodyZh": "man 是昆雅的「who」，但最短的「疑问元素」ma 能否作疑问助词？有些写作者作了这个假设。",
+     "bodyZh": "man 是昆雅的「who」，但最短的「疑问元素」ma 能否作疑问助词？有些书写者作了这个假设。",
      "en": "function as an interrogative particle",
      "zh": "作疑问助词。"
     },
@@ -3076,7 +3076,7 @@
    "sectionId": "ma-ms",
    "sourceSectionId": "the-verb-quot-to-be-quot",
    "titleZh": "36 · 手稿：确有把 ma 称作助词的记载",
-   "leadZh": "作者得知有一份手稿确实把 ma 称作疑问助词。若它相当于 czy／chu，则句首加 ma 即可成问——但无可证例句。",
+   "leadZh": "一份手稿确实把 ma 称作疑问助词。若它相当于 czy／chu，则句首加 ma 即可成问——但无可证例句。",
    "objectives": [
     "知道这条手稿证据",
     "知道例句都是自造"
@@ -3085,7 +3085,7 @@
     {
      "id": "r-ma19",
      "headZh": "证据",
-     "bodyZh": "作者得知有一份托尔金手稿确实把 ma 称作疑问助词。",
+     "bodyZh": "一份托尔金手稿确实把 ma 称作疑问助词。",
      "en": "there is a Tolkien manuscript which does refer to ma as an interrogative particle",
      "zh": "有一份手稿确实把 ma 称作疑问助词。"
     },
@@ -3107,14 +3107,14 @@
    "pitfalls": [
     {
      "wrong": "把下面的例句当托尔金原文",
-     "right": "它们全是作者按方案自造",
+     "right": "这些形式均按同一方案构拟",
      "whyZh": "原文在此就标明 no attested examples。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "证据的层级",
-     "bodyZh": "「手稿提到 ma 是助词」是一级证据，「ma 能这样造句」是二级推论。作者分开说，读者才不会被例句的整齐误导。"
+     "bodyZh": "「手稿提到 ma 是助词」是一级证据，「ma 能这样造句」是二级推论。例句形式虽整齐，仍需分辨哪些有据、哪些是类推。"
     }
    ],
    "recapZh": "手稿提及 ma 为助词；例句自造。",
@@ -3179,7 +3179,7 @@
     {
      "wrong": "把 ma 放在动词后",
      "right": "放句首",
-     "whyZh": "原文说 most likely at the beginning of the sentence，四例皆如此。"
+     "whyZh": "四个构拟例句都把助词放在句首，这个位置较可能成立。"
     }
    ],
    "closeReadingZh": [
@@ -3281,13 +3281,13 @@
    "leadZh": "《魔戒》之后的材料里有个意义完全不同的 ma，作不定代词「something, a thing」（VT42:34）。两个 ma 能否共存，是品味问题。",
    "objectives": [
     "知道 ma 的双重身份",
-    "知道作者的最终建议"
+    "能选择证据较充分的形式"
    ],
    "rules": [
     {
      "id": "r-ma30",
      "headZh": "假设",
-     "bodyZh": "即便假定作者构造例句时所预设的系统确实对应托尔金某一阶段的想法，他后来也很可能定了别的方案。",
+     "bodyZh": "即便假定构拟例句所依据的系统确实对应托尔金某一阶段的想法，他后来也很可能定了别的方案。",
      "en": "he may very well have decided upon something else later",
      "zh": "他后来也很可能定了别的方案。"
     },
@@ -3317,20 +3317,20 @@
      "headZh": "结论",
      "bodyZh": "目前，上面勾画的系统大概是我们在昆雅里构造是非问句所能做到的最好方案。",
      "en": "probably the best we can do",
-     "zh": "大概是我们所能做到的最好方案。"
+     "zh": "目前较稳妥的方案。"
     }
    ],
    "pitfalls": [
     {
      "wrong": "在同一段文字里既用 ma 作助词又作「某物」",
      "right": "择一，避免混淆",
-     "whyZh": "原文说两个 ma 能否共存 is a matter of taste，暗示会有歧义。"
+     "whyZh": "两个 ma 同时使用可能有歧义，可按语境取舍。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "本课的收尾语气",
-     "bodyZh": "「大概是我们所能做到的最好方案」——不是「这就是规则」。全课以这种诚实的限度感收束，与开篇的 twilight zone 呼应。"
+     "bodyZh": "「目前较稳妥的方案」——不是「这就是规则」。全课以这种诚实的限度感收束，与开篇的 twilight zone 呼应。"
     }
    ],
    "recapZh": "ma 亦作不定代词「某物」；是非问方案为最佳推测。",
@@ -3352,7 +3352,7 @@
    "sectionId": "sa-intro",
    "sourceSectionId": "sa-introducing-nominal-clauses",
    "titleZh": "40 · 第三种 that",
-   "leadZh": "我们已见过 ta（代词）与 enta、tana（指示词）。但还有第三种「that」——引出名词性从句的助词。",
+   "leadZh": "已见过 ta（代词）与 enta、tana（指示词）。但还有第三种「that」——引出名词性从句的助词。",
    "objectives": [
     "知道三种 that",
     "知道本节讲第三种"
@@ -3361,7 +3361,7 @@
     {
      "id": "r-sa1",
      "headZh": "已有的 that",
-     "bodyZh": "我们已介绍过几个可译作「that」的词：代词 ta，以及指示词 enta 与 tana（tanya）。",
+     "bodyZh": "已介绍过几个可译作「that」的词：代词 ta，以及指示词 enta 与 tana（tanya）。",
      "en": "the pronoun ta",
      "zh": "代词 ta。",
      "exampleZh": "ta／enta／tana"
@@ -3376,7 +3376,7 @@
     {
      "id": "r-sa3",
      "headZh": "定义",
-     "bodyZh": "我们说的是作助词、引出所谓名词性从句的「that」。",
+     "bodyZh": "这里讨论作助词、引出所谓名词性从句的「that」。",
      "en": "introducing so-called nominal clauses",
      "zh": "引出所谓名词性从句。"
     }
@@ -3475,7 +3475,7 @@
    "closeReadingZh": [
     {
      "headZh": "虚主语 it",
-     "bodyZh": "英语说「It is good that you are here」，it 只是占位。作者特意指出这一点，因为昆雅不需要这种占位词（见下文）。"
+     "bodyZh": "英语说「It is good that you are here」，it 只是占位。这一点，因为昆雅不需要这种占位词（见下文）。"
     }
    ],
    "recapZh": "sa 从句＝把整句当名词，可作主语或宾语。",
@@ -3590,13 +3590,13 @@
     {
      "wrong": "把 meriu 当正确形式",
      "right": "应是 merin",
-     "whyZh": "原文说 Meriu would be a quite meaningless form。"
+     "whyZh": "Meriu 这一构形无法表达该意义。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "为什么这句话重要",
-     "bodyZh": "它是 sa 唯一的用例，而昆雅极缺连词。整节的语法都建在这一句上，所以作者紧接着就要审查它的可信度。"
+     "bodyZh": "它是 sa 唯一的用例，而昆雅极缺连词。后面讨论的规则依赖这个例句，需先核查它的证据强度。"
     }
    ],
    "recapZh": "merin sa haryalyë alassë；sa 引出从句。",
@@ -3662,14 +3662,14 @@
     {
      "id": "r-sa21",
      "headZh": "年代",
-     "bodyZh": "但即便 sa 真是托尔金所作，也无从说它属于哪个阶段；作者猜它相当早，因为词汇与《词源》吻合（注意 harya- 仅见于《词源》）。",
+     "bodyZh": "但即便 sa 真是托尔金所作，也无从说它属于哪个阶段；这一形式可能相当早，因为词汇与《词源》吻合（注意 harya- 仅见于《词源》）。",
      "en": "probably quite early",
      "zh": "大概相当早。"
     },
     {
      "id": "r-sa22",
      "headZh": "可能被放弃",
-     "bodyZh": "故 sa 很可能在托尔金出版《魔戒》时已被放弃；但写作者几乎离不开这个词，目前 sa 是唯一选择。",
+     "bodyZh": "故 sa 很可能在托尔金出版《魔戒》时已被放弃；但写昆雅语时往往需要这个词，目前 sa 是唯一选择。",
      "en": "sa is our sole alternative",
      "zh": "sa 是我们唯一的选择。"
     }
@@ -3678,12 +3678,12 @@
     {
      "wrong": "把 sa 当《魔戒》风格的确定词",
      "right": "它可能属早期，晚期无证",
-     "whyZh": "原文说 may well have been abandoned by the time Tolkien published LotR。"
+     "whyZh": "这一形式到《魔戒》出版时可能已被弃用。"
     }
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者如何处理可疑证据",
+     "headZh": "可疑材料的证据强度",
      "bodyZh": "三步：列出疑点、给出支持、再判定年代。结论不是「信」或「不信」，而是「用它，但知道它的分量」。这是全书方法论的缩影。"
     }
    ],
@@ -3746,7 +3746,7 @@
     {
      "id": "r-sa27",
      "headZh": "无虚主语",
-     "bodyZh": "昆雅几乎不需要英语句里 it 那样的虚主语，故作者不期待见到 nas、nás 之类。",
+     "bodyZh": "昆雅几乎不需要英语句里 it 那样的虚主语，因而 nas、nás 一类形式未必常见。",
      "en": "would hardly need a dummy-subject",
      "zh": "几乎不需要虚主语。"
     }
@@ -3813,9 +3813,9 @@
     {
      "id": "r-sa31",
      "headZh": "未知",
-     "bodyZh": "昆雅的 sa 从句能否这样用，值得知道；若不能，我们就真不知道这个意思在昆雅里怎么表达。",
+     "bodyZh": "昆雅的 sa 从句能否这样用，值得知道；若这个分析不成立，该意义在昆雅语中的表达方式仍不明确。",
      "en": "we do not really know how to express this meaning",
-     "zh": "我们真不知道这个意思怎么表达。"
+     "zh": "这一意思在昆雅语中的表达方式尚不明确。"
     }
    ],
    "pitfalls": [
@@ -3828,7 +3828,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么用古英语例",
-     "bodyZh": "因为现代英语已改用 so that。托尔金的文风偏古，作者用这个例子说明「that 表意图」在托尔金笔下仍然活着——但这不能证明昆雅也如此。"
+     "bodyZh": "因为现代英语已改用 so that。托尔金偏古的英语文体中仍可用 that 表示意图。这个例子无法证明昆雅语有同样的用法。"
     }
    ],
    "recapZh": "sa 表意图＝未决。",
@@ -4079,9 +4079,9 @@
     {
      "id": "r-v20-9",
      "headZh": "but 的诸多说法",
-     "bodyZh": "《词源》NDAN 条有 ná／nán，《Fíriel 之歌》用 nan；《主祷文》诸稿有 anat、onë、ono，晚期又有 nó。作者选歧义最少的 mal。",
+     "bodyZh": "《词源》NDAN 条有 ná／nán，《Fíriel 之歌》用 nan；《主祷文》诸稿有 anat、onë、ono，晚期又有 nó。本课采用歧义最少的 mal。",
      "en": "mal strikes me as the least ambiguous",
-     "zh": "mal 在我看来歧义最少。"
+     "zh": "mal 的歧义最少。"
     }
    ],
    "pitfalls": [
@@ -4093,7 +4093,7 @@
     {
      "wrong": "用 nan 表「but」",
      "right": "用 mal",
-     "whyZh": "nan 与「I am」可能混淆，作者选 mal 因其歧义最少。"
+     "whyZh": "nan 与「I am」可能混淆，因此练习选用歧义较少的 mal。"
     }
    ],
    "closeReadingZh": [

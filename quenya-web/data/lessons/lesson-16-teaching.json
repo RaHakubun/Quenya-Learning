@@ -189,7 +189,7 @@
    "sectionId": "imp-particle"
   },
   {
-   "labelZh": "á 还是 a？作者的取舍",
+   "labelZh": "á 还是 a？本课的做法",
    "noteZh": "一种解释",
    "sectionId": "imp-long"
   },
@@ -443,7 +443,7 @@
   },
   {
    "step": 36,
-   "labelZh": "á 还是 a？作者的取舍",
+   "labelZh": "á 还是 a？本课的做法",
    "sectionId": "imp-long"
   },
   {
@@ -522,11 +522,11 @@
    "sectionId": "ins-mystery",
    "sourceSectionId": "_preamble",
    "titleZh": "01 · 最后一个未讲的格：-s／-is",
-   "leadZh": "Plotz 信件里还剩两个格。第一个连名字都没有，作者只把它当位格的短形式，且不为它设练习。",
+   "leadZh": "Plotz 信件里还剩两个格。第一个形式没有单独的格名，可视为位格的短形式。本课练习不考。",
    "objectives": [
     "知道神秘格的形式 -s／-is",
     "知道 coas／coais 与 coassë／coassen 的关系",
-    "知道作者为何不为它设练习"
+    "理解这一形式为何暂不纳入练习"
    ],
    "rules": [
     {
@@ -547,7 +547,7 @@
     {
      "id": "r-in-m3",
      "headZh": "不设练习",
-     "bodyZh": "因为功能无法确定，作者明言不为这个格设计任何练习。",
+     "bodyZh": "因为功能无法确定，本课练习暂不涉及这个格。",
      "en": "I will not construct any exercises involving it",
      "zh": "我不会为它设计任何涉及它的练习。"
     }
@@ -562,7 +562,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么先讲这个「不算格」的格",
-     "bodyZh": "作者用一段把它交代掉，是为了让昆雅的格清单完整。它在本课不承担教学任务，只承担「交代清楚」的任务。"
+     "bodyZh": "这个形式也列入格词尾表，方便与其他格对照。它在本课不承担教学任务，只承担「交代清楚」的任务。"
     }
    ],
    "recapZh": "-s／-is 是位格的短式，功能不明，不用。",
@@ -601,7 +601,7 @@
     {
      "id": "r-in-f2",
      "headZh": "为什么这样设计",
-     "bodyZh": "这不是历史语言学结论，而是作者为教学方便给的捷径：先学一套与格，工具格就几乎不用另记。",
+     "bodyZh": "记忆工具格时，可先记与格，再按对应词尾推记。这是记忆方法。",
      "en": "for pedagogical purposes",
      "zh": "为了教学目的。"
     }
@@ -638,7 +638,7 @@
    "sectionId": "ins-nr",
    "sourceSectionId": "the-instrumental-case",
    "titleZh": "03 · 以 -n、-r 结尾的名词",
-   "leadZh": "-nen 可直接加在 -n、-r 后：elennen、Anarnen。词干带 -m- 的作 -mnen：talamnen。再往后作者就开始打问号。",
+   "leadZh": "-nen 可直接加在 -n、-r 后：elennen、Anarnen。词干带 -m- 的作 -mnen：talamnen。后续形式用问号标记，表示推测。",
    "objectives": [
     "能写 elennen、Anarnen、olornen、talamnen",
     "知道 nat、nís 的形式只是推测"
@@ -670,7 +670,7 @@
     {
      "id": "r-in-n4",
      "headZh": "-t 结尾最难",
-     "bodyZh": "nat「东西」不能作 natnen；可能经 tn > nt 换位成 ?nanten，也可能插 -e- 成 natenen。作者不给答案。",
+     "bodyZh": "nat「东西」不能作 natnen；可能经 tn > nt 换位成 ?nanten，也可能插 -e- 成 natenen。两种形式都缺乏足够证据。",
      "en": "**natnen is not a possible Quenya form",
      "zh": "natnen 不是可能的昆雅形式。"
     },
@@ -692,7 +692,7 @@
    "closeReadingZh": [
     {
      "headZh": "问号也是知识点",
-     "bodyZh": "这一段里作者连续给出 ?estelden、?nanten、natenen、nissenen。带问号的形式在考试里不该当答案，但在阅读原文时要知道：这正是「材料不足」的地方，不是作者偷懒。"
+     "bodyZh": "可比较以下构拟形式： ?estelden、?nanten、natenen、nissenen。问号标明证据不足，这些形式不作为练习答案。"
     }
    ],
    "recapZh": "elennen、Anarnen、olornen、talamnen；nat／nís 只有推测形式。",
@@ -839,7 +839,7 @@
    "sectionId": "ins-dual",
    "sourceSectionId": "the-instrumental-case",
    "titleZh": "06 · 双数 -nten 与 Aldunen",
-   "leadZh": "双数工具格按 Plotz 作 -nten，但作者认为这只是 -t 侵入 -nen。主格双数为 -u 的名词大概只加 -nen：Aldunen。",
+   "leadZh": "Plotz 信的双数工具格为 -nten，其中的 -t 可能是插入 -nen 的双数标记。主格双数为 -u 的名词大概只加 -nen：Aldunen。",
    "objectives": [
     "知道 -nten 的构成",
     "知道 Aldunen 与 ?Aldunten 之争"
@@ -932,7 +932,7 @@
    "closeReadingZh": [
     {
      "headZh": "本课的边界感",
-     "bodyZh": "作者在这两段里反复设限：工具格不等于英语的 with。这种「先说清对应条件、再讲反例」的写法，是全书处理格词尾的一贯做法，也是避免误用的关键。"
+     "bodyZh": "英语 with 只有表示手段时才可能对应工具格。这种「先说清对应条件、再讲反例」的写法，是全书处理格词尾的一贯做法，也是避免误用的关键。"
     }
    ],
    "recapZh": "工具格＝手段；只对应 using 义的 with。",
@@ -993,7 +993,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个玩笑，一条规则",
-     "bodyZh": "作者用「望远镜」的玩笑说明界线：工具必须真的是手段。这句话同时也承认了昆雅词汇的缺口——托尔金没给「望远镜」这个词。"
+     "bodyZh": "工具格所指的事物必须是完成动作的手段。这句话同时也承认了昆雅词汇的缺口——托尔金没给「望远镜」这个词。"
     }
    ],
    "recapZh": "工具格＝手段；伴随用 as。",
@@ -1047,7 +1047,7 @@
     {
      "id": "r-in-k4",
      "headZh": "不要混",
-     "bodyZh": "作者借 MacTane 的话收尾：两者是「两种好味道，绝不该混淆」。",
+     "bodyZh": "用 MacTane 的比喻来说，两者是「两种好味道，绝不该混淆」。",
      "en": "two great tastes that should never be confused",
      "zh": "两种好味道，绝不该混淆。"
     }
@@ -1175,7 +1175,7 @@
    "closeReadingZh": [
     {
      "headZh": "第三种译法",
-     "bodyZh": "到这里工具格已出现三种英译：with（ómainen）、in（súrinen、lestanen）、by（ambartanen）。同一个词尾，三种介词——这正是作者反复提醒「别按英译判断格」的原因。"
+     "bodyZh": "到这里工具格已出现三种英译：with（ómainen）、in（súrinen、lestanen）、by（ambartanen）。同一词尾可对应三个介词。判断格时应看昆雅语的功能。"
     }
    ],
    "recapZh": "lestanen＝按分量、以某种尺度。",
@@ -1238,7 +1238,7 @@
    "closeReadingZh": [
     {
      "headZh": "从诗到练习",
-     "bodyZh": "作者先引诗，再自己造一个朴素例句，最后给一个双数版。这个「诗例 → 平实例 → 变体」的三步，是本课程把语料转成练习的标准做法。"
+     "bodyZh": "对照诗中的实际用例、较简单的构拟例句和双数形式。这个「诗例 → 平实例 → 变体」的三步，是本课程把语料转成练习的标准做法。"
     }
    ],
    "recapZh": "rámainen（复数）／rámanten（双数）。",
@@ -1298,8 +1298,8 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者的态度",
-     "bodyZh": "面对矛盾，作者不强行调和，而是给出可能解释并收在「我们必须有信心：也许托尔金在某份未刊笔记里解释了这些矛盾」。这种写法在本课出现多次，是阅读原文时必须习惯的语气。"
+     "headZh": "证据的限度",
+     "bodyZh": "现有材料有矛盾。下面的解释仍待更多手稿印证。这种写法在本课出现多次，是阅读原文时必须习惯的语气。"
     }
    ],
    "recapZh": "turún' ambartanen；ambar「命运」／umbar；ambar「世界」。",
@@ -1344,7 +1344,7 @@
     {
      "id": "r-in-t3",
      "headZh": "如何处理",
-     "bodyZh": "作者判断它可能属于托尔金演变中某个被放弃的实验，并提醒：身后刊布的材料不能一律当作定论。",
+     "bodyZh": "这一形式可能属于后来放弃的构想。判断身后刊布的材料时，要考虑手稿所处的阶段。",
      "en": "an experiment later abandoned",
      "zh": "一个后来被放弃的实验。"
     }
@@ -1421,7 +1421,7 @@
    "closeReadingZh": [
     {
      "headZh": "从一个孤例里挖规则",
-     "bodyZh": "上一段说 turún[a] 形式可疑，这一段却从同一句里挖出一条可靠规则。作者的判断标准很清楚：形式可疑，句法可用。"
+     "bodyZh": "上一段说 turún[a] 形式可疑，这一段却从同一句里挖出一条可靠规则。结论标准很清楚：形式可疑，句法可用。"
     }
    ],
    "recapZh": "被动分词＋工具格＝施事（或工具）。",
@@ -1586,7 +1586,7 @@
     {
      "wrong": "把 tiriénen 的重音放在 ti-",
      "right": "重音在 -é-",
-     "whyZh": "原文说 ?tirienen 会「have to be accented on the second i」，正是要避免的。"
+     "whyZh": "?tirienen 会把重音落在第二个 i 上，而这一形式正是要避免的。"
     }
    ],
    "closeReadingZh": [
@@ -1638,7 +1638,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么放在这里",
-     "bodyZh": "上一段讲 tiriénen 时提到「为避免累赘重音型而拉长元音」，作者顺势把同一个音系动因带进动词领域。结构上是过渡，不是硬接。"
+     "bodyZh": "上一段讲 tiriénen 时提到「为避免累赘重音型而拉长元音」，动词也可能受同样的音系倾向影响。结构上是过渡，不是硬接。"
     }
    ],
    "recapZh": "本节：-ta 前元音不带重音的动词。",
@@ -1677,7 +1677,7 @@
    "pitfalls": [
     {
      "wrong": "以为昆雅动词分类已经完备",
-     "right": "作者明说知识极有限",
+     "right": "知识极有限",
      "whyZh": "原文：our knowledge is very limited since ... we have so few examples。"
     }
    ],
@@ -1706,7 +1706,7 @@
    "sectionId": "ins-caus",
    "sourceSectionId": "the-instrumental-case",
    "titleZh": "21 · car- ＋形容词：一个英语习语？",
-   "leadZh": "作者承认自己把 car- 与形容词搭配是英语式用法，托尔金没有这样的例子。昆雅更可能用使役动词。",
+   "leadZh": "car- 与形容词的这种搭配来自英语类推，托尔金的文本暂无例证。昆雅更可能用使役动词。",
    "objectives": [
     "知道 car- ＋形容词属自造",
     "知道昆雅有专门的使役动词"
@@ -1715,7 +1715,7 @@
     {
      "id": "r-in-c1",
      "headZh": "自认",
-     "bodyZh": "Hiritaryas carnë lierya alya 这类搭配没有托尔金的例子，作者承认可能是在把英语习语强加给昆雅。",
+     "bodyZh": "Hiritaryas carnë lierya alya 可能是从英语习语类推的搭配，托尔金的文本中未见直接例证。",
      "en": "Hiritaryas carnë lierya alya",
      "zh": "他发现它使他的族人富有。",
      "exampleZh": "carnë ... alya"
@@ -1738,7 +1738,7 @@
    "closeReadingZh": [
     {
      "headZh": "诚实的分寸",
-     "bodyZh": "作者对自己造的例句标注得很清楚。读这本书时要留意这种自我标注，它决定了哪些形式可以放心使用、哪些只能看懂。"
+     "bodyZh": "这些构拟例句有明确标记。读这本书时要留意这种自我标注，它决定了哪些形式可以放心使用、哪些只能看懂。"
     }
    ],
    "recapZh": "car- ＋形容词是自造；昆雅本有使役动词。",
@@ -1855,13 +1855,13 @@
     {
      "wrong": "写成 airitanë",
      "right": "过去时作 airitánë（长 á）",
-     "whyZh": "原文说 **Airitanë 的重音会落在 -rit-，正是要避免的。"
+     "whyZh": "**Airitanë 会把重音落在 -rit- 上，而这一形式正是要避免的。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "一段学术八卦",
-     "bodyZh": "作者在这里忍不住抱怨「十年、十二期 VT 之后仍在等这份文献」。这类插话不影响语法，但说明 airitánë 的证据链有多薄——它是转引，不是原文刊布。"
+     "bodyZh": "相关文献在当时仍未刊出。这类插话不影响语法，但说明 airitánë 的证据链有多薄——它是转引，不是原文刊布。"
     }
    ],
    "recapZh": "airitánë（长 á）；出处 VT#32 转引。",
@@ -2000,7 +2000,7 @@
    "sectionId": "ins-part",
    "sourceSectionId": "the-instrumental-case",
    "titleZh": "26 · 转折：被动分词怎么构成",
-   "leadZh": "这类动词的被动分词证据散在各处。作者用一句过渡把话题从过去时转到分词。",
+   "leadZh": "这类动词的被动分词证据散在各处。接下来学习分词。",
    "objectives": [
     "知道本节转向分词",
     "知道证据分散"
@@ -2017,7 +2017,7 @@
    "pitfalls": [
     {
      "wrong": "以为分词形式已经确定",
-     "right": "原文说证据 widely scattered",
+     "right": "例证分散在不同材料中",
      "whyZh": "紧接的三段分别来自《王者归来》与 MR，正是「散」的体现。"
     }
    ],
@@ -2133,7 +2133,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么强调「同一文本」",
-     "bodyZh": "若两种分词出自不同时期的文本，人们可以说其中一种是旧版。作者特意指出二者同在 MR:405，正是为了堵住这个退路——这是很讲究的证据意识。"
+     "bodyZh": "若两种分词出自不同时期的文本，人们可以说其中一种是旧版。二者同在 MR:405，正是为了堵住这个退路——这是很讲究的证据意识。"
     }
    ],
    "recapZh": "envinyanta（鼻音插入）；对照 hastaina。",
@@ -2196,14 +2196,14 @@
    "pitfalls": [
     {
      "wrong": "把 airinta 当唯一可能",
-     "right": "作者说 ?airitaina 也许也可接受",
+     "right": " ?airitaina 也许也可接受",
      "whyZh": "原文括注：rather than ?airitaina, though perhaps this form would also be acceptable。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "类推的边界",
-     "bodyZh": "三个形式全部由 envinyanta 推出，没有一个直接可证。作者用 may plausibly assume／probably 标明把握程度——读的时候要把这些词圈出来。"
+     "bodyZh": "三个形式全部由 envinyanta 推出，没有一个直接可证。may plausibly assume 和 probably 标明这些形式仍是推测。"
     }
    ],
    "recapZh": "airinta、envinyatánë、ninquinta。",
@@ -2279,7 +2279,7 @@
    "sectionId": "ins-derive",
    "sourceSectionId": "the-instrumental-case",
    "titleZh": "31 · 该不该自己造词：alyatánë 与一场争论",
-   "leadZh": "作者示范把 alya「富」变成 alyata-「使富」，随即提出一个更大的问题：后人到底有多大自由造昆雅词？",
+   "leadZh": "按构词规则可从 alya「富」类推 alyata-「使富」。新造词应与文献中实际可证的形式区分。",
    "objectives": [
     "能写 alyatánë、alyanta",
     "能复述两种立场的分歧"
@@ -2302,7 +2302,7 @@
     },
     {
      "id": "r-in-t28",
-     "headZh": "作者的态度",
+     "headZh": "证据的限度",
      "bodyZh": "他承认没有容易的答案：要把昆雅发展成堪用的语言，创造不可避免，但界线难划。",
      "en": "there are no easy answers here",
      "zh": "这里没有容易的答案。"
@@ -2318,7 +2318,7 @@
    "closeReadingZh": [
     {
      "headZh": "全书的元问题",
-     "bodyZh": "这一段的重量超出语法：它问的是「学一门死语言，能走多远」。作者没有给答案，只把两种代价摆出来。读到这里，前面的所有「?形式」就都能理解了。"
+     "bodyZh": "这一段的重量超出语法：它问的是「学一门死语言，能走多远」。两种分析均有局限，尚无确定答案。读到这里，前面的所有「?形式」就都能理解了。"
     }
    ],
    "recapZh": "alyata-／alyatánë／alyanta；造词自由是个开放问题。",
@@ -2558,7 +2558,7 @@
    "closeReadingZh": [
     {
      "headZh": "两条并存的路",
-     "bodyZh": "后置成 -a（tira!）与前置成 á（á lelya!）都成立。作者在后面建议一律用前置式，理由是 -a 型可能只是化石。"
+     "bodyZh": "后置成 -a（tira!）与前置成 á（á lelya!）都成立。仿写时宜用前置式，-a 型可能只是保留下来的旧式构形。"
     }
    ],
    "recapZh": "a laita te；á vala Manwë!；主语可后置。",
@@ -2579,8 +2579,8 @@
   {
    "sectionId": "imp-long",
    "sourceSectionId": "the-imperative",
-   "titleZh": "36 · á 还是 a？作者的取舍",
-   "leadZh": "有人猜 á 在长音节前缩短为 a（a laita），但无法确证。作者宁用长形式 á，以免与称呼小品词 a 混淆。",
+   "titleZh": "36 · á 还是 a？本课的做法",
+   "leadZh": "有人猜 á 在长音节前缩短为 a（a laita），但无法确证。优先使用长形式 á，以免与称呼小品词 a 混淆。",
    "objectives": [
     "知道 á／a 的争论",
     "知道 a vanimar 是称呼语"
@@ -2595,8 +2595,8 @@
     },
     {
      "id": "r-imp13",
-     "headZh": "作者的取舍",
-     "bodyZh": "作者通常宁用长形式 á，以免与称呼小品词 a（如英语 o）混淆。",
+     "headZh": "本课的做法",
+     "bodyZh": "通常优先使用长形式 á，以免与称呼小品词 a（如英语 o）混淆。",
      "en": "I would normally prefer the long form á",
      "zh": "我通常宁用长形式 á。"
     },
@@ -2613,12 +2613,12 @@
     {
      "wrong": "把 a vanimar 的 a 当命令小品词",
      "right": "那是称呼语，相当于英语 o",
-     "whyZh": "原文明确指出这是 particle of address，并说混淆正是要避免的。"
+     "whyZh": "这是称呼助词，注意与命令助词 á 区分。"
     }
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者的建议",
+     "headZh": "建议",
      "bodyZh": "这是一条可直接照做的建议：写昆雅命令句时用 á，别用 a。它不解决学术争论，但解决了使用问题。"
     }
    ],
@@ -2788,7 +2788,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者为何保留旧译",
+     "headZh": "旧译的适用范围",
      "bodyZh": "他推测这里有「概念演变」——托尔金改变了对已发表文本的看法。这类情形在全书里被如实记录，而不是抹平。"
     }
    ],
@@ -2843,7 +2843,7 @@
    "closeReadingZh": [
     {
      "headZh": "两例互证",
-     "bodyZh": "《Namárië》与《Cirion 的誓言》都作「nai ＋ 将来时」。两例一致，才让作者敢说 nai 配将来时是常规。"
+     "bodyZh": "《Namárië》与《Cirion 的誓言》都作「nai ＋ 将来时」。两个例句都用 nai 加将来时，支持将这一搭配视为常规用法。"
     }
    ],
    "recapZh": "Nai tiruvantes＝愿他们守护它。",
@@ -2936,7 +2936,7 @@
     {
      "wrong": "以为 nai 会把动词变成虚拟式",
      "right": "动词仍是将来时，只加祝愿语气",
-     "whyZh": "原文说 nai 只是 turning a simple statement about the future into a wish，动词形式未变。"
+     "whyZh": "nai 把将来陈述变为愿望，动词形式保持不变。"
     }
    ],
    "closeReadingZh": [
@@ -3083,7 +3083,7 @@
    "closeReadingZh": [
     {
      "headZh": "细节",
-     "bodyZh": "作者三条示范里唯一用小写的一处，正好提醒读者：原文的排版不总是严格，判断要看形式与位置。"
+     "bodyZh": "这三条示范的大小写不完全一致。判断时以形式和出现位置为准。"
     }
    ],
    "recapZh": "nai caruvantes!",
@@ -3131,13 +3131,13 @@
     {
      "wrong": "把停顿当成句读",
      "right": "nai 之后整段都是被祝愿的内容",
-     "whyZh": "原文明确指出这是 single sentence。"
+     "whyZh": "这句话是目前唯一的例证。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "影视语料的地位",
-     "bodyZh": "这是全书少数引用电影的地方。作者用它，不是因为电影有权威，而是因为它提供了一个自然语境下的 nai 实例。"
+     "bodyZh": "这是全书少数引用电影的地方。电影台词展示了 nai 在连贯语境中的一种用法。"
     }
    ],
    "recapZh": "Nai ... taltuva ...：一个句子。",
@@ -3159,7 +3159,7 @@
    "sectionId": "nai-tense",
    "sourceSectionId": "the-nai-formula",
    "titleZh": "47 · nai 能否配别的时态？",
-   "leadZh": "可证三例全是将来时，但这不排除 nai 也能配现在、过去、完成时。作者给出三个推测句，练习里仍只用将来时。",
+   "leadZh": "可证三例全是将来时，但这不排除 nai 也能配现在、过去、完成时。这三个例句是构拟形式。练习仍只用将来时。",
    "objectives": [
     "知道证据只有三例",
     "知道推测句不是可证形式"
@@ -3175,7 +3175,7 @@
     {
      "id": "r-nai17",
      "headZh": "推测句",
-     "bodyZh": "作者试拟 nai tíras「愿他正在看」、nai hirnentes「愿他们找到了」、nai utúlies「愿他来了」。",
+     "bodyZh": "下列形式均为构拟： nai tíras「愿他正在看」、nai hirnentes「愿他们找到了」、nai utúlies「愿他来了」。",
      "en": "nai tíras",
      "zh": "愿他正在看。",
      "exampleZh": "nai tíras／nai hirnentes／nai utúlies"
@@ -3198,7 +3198,7 @@
    "closeReadingZh": [
     {
      "headZh": "推测与可证的界线",
-     "bodyZh": "作者给推测句，是为了展示可能性；把练习限定在可证范围，是为了不让学习者背错。这条界线在全书反复出现，值得记住。"
+     "bodyZh": "这些例句只示范可能的构形；把练习限定在可证范围，是为了不让学习者背错。这条界线在全书反复出现，值得记住。"
     }
    ],
    "recapZh": "可证三例皆将来时；其余为推测。",

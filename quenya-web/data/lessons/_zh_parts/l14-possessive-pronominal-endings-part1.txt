@@ -1,6 +1,6 @@
 领属代词尾
 
-我们已讨论多种可缀于动词、作主语代词的首人称等词尾：-nyë（常缩 -n）「我」、-lyë「你」、-ntë「他们」、-lvë 与 -lmë「我们」（包括式与排除式——尚有 -mmë、-ngwë，其在托尔金晚期情景中用途不甚明朗）。亦已说明：昆雅代词多以词尾出现，不像英语那样常用独立词。
+已讨论多种可缀于动词、作主语代词的首人称等词尾：-nyë（常缩 -n）「我」、-lyë「你」、-ntë「他们」、-lvë 与 -lmë「我们」（包括式与排除式——尚有 -mmë、-ngwë，其在托尔金晚期情景中用途不甚明朗）。亦已说明：昆雅代词多以词尾出现，不像英语那样常用独立词。
 
 代词亦可表占有、所属。英语有 my/mine、your(s)、our(s)、their(s)，昆雅亦有相应尾，但逻辑上加在名词上而非动词。例：「我的」为 -nya，coanya「我的房子」，nórenya「我的土地」。重音落在代词尾前一音节：co-A-nya、nó-RE-nya。诸领属尾皆以辅音丛起首，按常则，倒数第二音节元音后为辅音丛时重音在其上。
 
@@ -15,7 +15,7 @@
 
 NOTE：包括式与排除式「我们的」之別，与上一课 we 的 including/exclusive 对应。若受话人亦属房主，用 coalva；若谈话对象不在「我们」内，用 coalma。
 
-合理推测 -ntë「他们」有 -nta「他们的」，虽无刊例。-nta 或与双数向格 -nta「向一对……」同形，语境可辨；（如 ciryanta 是「向一对船」还是「他们的船」。尚可想 ciryantanta「向他们那对船」！本课不设 -nta 练习，但建议作者可采用。
+合理推测 -ntë「他们」有 -nta「他们的」，虽无刊例。-nta 或与双数向格 -nta「向一对……」同形，语境可辨；（如 ciryanta 是「向一对船」还是「他们的船」。尚可想 ciryantanta「向他们那对船」！本课不考 -nta，仿写时可采用。
 
 将领属代词尾与格、数词尾合用，名词可能形式数目骤增，看似数百种，然仅为有限词尾之组合，记忆负担仍可控。
 
@@ -43,6 +43,6 @@ NOTE：Elendil 宣言有 sinomë maruvan, ar hildinyar「在此地将我驻足�
 
 昆雅双数曲折与人涉及之人数有关；托尔金评凡人常误。本作称「米纳斯提利斯》（Thain's Book）抄本为 omentielvo，而弗罗多『原件』（佚）或为 omentielmo；语境中 omentielvo 正确。
 
-整件事晦暗，欲知 Carpenter 依据。弗罗多稿何错？为何语境定 omentielvo？据此，涉及「双数曲折」。课程初版解为：弗罗多对 Gildor 说此话，应 dual our（仅二人）；他却用 plural our。然「我们会晤」或可指霍比特人群遇精灵群，人数远超二，plural 亦合理。仍能自 Carpenter 扑朔注读出：omentielvo =「我俩会晤的」，omentielmo =「我们会晤的」；笔者曾试图把 -lv- 与双数 -u 联，以为 -lv-  pronoun 表「你我」双数 we。
+整件事晦暗，欲知 Carpenter 依据。弗罗多稿何错？为何语境定 omentielvo？据此，涉及「双数曲折」。课程初版解为：弗罗多对 Gildor 说此话，应 dual our（仅二人）；他却用 plural our。然「我们会晤」或可指霍比特人群遇精灵群，人数远超二，plural 亦合理。仍能自 Carpenter 扑朔注读出：omentielvo =「我俩会晤的」，omentielmo =「我们会晤的」；若将 -lv- 与双数 -u 联系起来，可以推测 -lv-  pronoun 表「你我」双数 we。
 
 嗣后出现另一解——后经缮写本更正的弗罗多笔误。Dick Plotz（Introduction to Elvish, Jim Allan 编, p.20）自述致 Ballantine 的错误「更正」：

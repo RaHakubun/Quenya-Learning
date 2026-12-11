@@ -24,7 +24,7 @@
     },
     {
       "labelZh": "词干接词尾（hend-、talam-、oront-）",
-      "ruleRef": "rule-stem-fuller",
+      "ruleRef": "rule-stem-shortened",
       "noteZh": "A、F、G、H、P"
     },
     {
@@ -151,7 +151,7 @@
           "sar「石头」的词干是 sard-，复数 sardi。",
           "sardi 是复数，所以 i 译「那些」。"
         ],
-        "ruleRef": "rule-stem-fuller",
+        "ruleRef": "rule-stem-final-consonant",
         "ruleLabelZh": "回到规则：词干接词尾（sard- + -i）",
         "answerKey": "The stones.",
         "answerKeyZh": "那些石头。",
@@ -252,7 +252,7 @@
       {
         "id": "K",
         "prompt": "Arms (the two arms of one person)",
-        "pointZh": "成对器官用 -u；ranco → rancu（作者推测）",
+        "pointZh": "成对器官用 -u；ranco → rancu（推测）",
         "hintsZh": [
           "「一个人的两条手臂」是天然的一对。",
           "ranco 中既无 t 也无 d，但成对器官倾向用 -u。",
@@ -267,7 +267,7 @@
           "Rancu",
           "rancu."
         ],
-        "answerZh": "keys 说明：若 peu「一对嘴唇」这条成立，成对的身体部位一律用 -u，即使词中没有 d / t。故为 rancu（作者标注为 best guess，无传世例证）。"
+        "answerZh": "keys 说明：若 peu「一对嘴唇」这条成立，成对的身体部位一律用 -u，即使词中没有 d / t。故为 rancu（尚属推测，无传世例证）。"
       },
       {
         "id": "L",
@@ -358,7 +358,7 @@
           "nís「女人」词干 niss-，复数 nissi（双写 S 保留）。",
           "用 ar 连接两个复数。"
         ],
-        "ruleRef": "rule-stem-fuller",
+        "ruleRef": "rule-stem-shortened",
         "ruleLabelZh": "回到规则：词干接词尾（ner-、niss-）",
         "answerKey": "Neri ar nissi.",
         "answerKeyZh": "男人们和女人们。",

@@ -457,7 +457,7 @@
     {
      "wrong": "把 -o 格叫「所有格」",
      "right": "-o 是属格；-va 才是所有格",
-     "whyZh": "原文明确指出 -o(n) 不是 possessive，托尔金另称其为 partitive-derivative genitive。"
+     "whyZh": "托尔金把 -o(n) 称为 partitive-derivative genitive，即部分性派生属格。单纯的拥有用所有格表达。"
     }
    ],
    "closeReadingZh": [
@@ -619,7 +619,7 @@
    "closeReadingZh": [
     {
      "headZh": "「Plotz 没列」不等于「没有」",
-     "bodyZh": "作者对复数也用了同样推理：Plotz 信没列复数，但其他材料证明复数存在。所以他把 Plotz 信看作「样本」而非「全集」。这条态度在本课后面反复出现。"
+     "bodyZh": "复数也可以用同样的方法判断：Plotz 信没列复数，但其他材料证明复数存在。所以他把 Plotz 信看作「样本」而非「全集」。这条态度在本课后面反复出现。"
     }
    ],
    "recapZh": "双数所有格：Alduva（-u）、ciryatwa（-t）。",
@@ -666,7 +666,7 @@
    "closeReadingZh": [
     {
      "headZh": "-iva 是「创新」的意义",
-     "bodyZh": "作者说 -iva 不是从较早精灵语继承的，而是昆雅自己的创新。这解释了为什么它看起来与 -va 的加法不完全规则：它是后起的类推形式，而不是古老词尾的直接延续。"
+     "bodyZh": " -iva 不是从较早精灵语继承的，而是昆雅自己的创新。这解释了为什么它看起来与 -va 的加法不完全规则：它是后起的类推形式，而不是古老词尾的直接延续。"
     }
    ],
    "recapZh": "所有格复数 -iva：Eldaiva、lambë Eldaiva。",
@@ -719,13 +719,13 @@
     {
      "wrong": "把 lassë 的复数所有格写成 lasseiva",
      "right": "lassíva",
-     "whyZh": "原文说 ei 最终变长 í，并以 lassínen 为旁证。"
+     "whyZh": "ei 最终变为长元音 í，lassínen 可作旁证。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "为什么用工具格作旁证",
-     "bodyZh": "所有格复数没有 Plotz 证据，但同一音变（ei → í）在工具格复数 lassínen 上有据。作者用「同一音变已在别处被证实」来支持 lassíva 的推演——这是本课程常见的论证方式。"
+     "bodyZh": "所有格复数没有 Plotz 证据，但同一音变（ei → í）在工具格复数 lassínen 上有据。lassíva 是依据其他词中已证实的同类音变类推的。"
     }
    ],
    "recapZh": "Eldaiva 重读 ai；lassë → lassíva（ei → í）。",
@@ -766,7 +766,7 @@
     {
      "wrong": "断言 táríva 一定正确",
      "right": "这是未定问题，原文用 ? 标注",
-     "whyZh": "原文说 also possible that a form like táriva has to do duty for both singular and plural。"
+     "whyZh": "táriva 一类形式也可能同时表示单数和复数。"
     }
    ],
    "closeReadingZh": [
@@ -914,13 +914,13 @@
     {
      "wrong": "把 Eldava 放在 coa 前（i Eldava coa）",
      "right": "常态是 coa i Eldava",
-     "whyZh": "原文说前置例目前只有 Eruva lissë 一个，练习一律用后置。"
+     "whyZh": "已知前置例只有 Eruva lissë，本课练习统一采用后置。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "为什么「仍是主人」就用 -va",
-     "bodyZh": "作者补了一句：他们当然也是造它的人。若强调来源，本可用 -o；但既然拥有关系仍在，-va 更合适。这说明两个格不是互斥的真值判断，而是视角选择。"
+     "bodyZh": "精灵也是这一语言的创造者。若强调来源，本可用 -o；但既然拥有关系仍在，-va 更合适。这说明两个格不是互斥的真值判断，而是视角选择。"
     }
    ],
    "recapZh": "Mindon Eldaliéva；所有格通常后置（coa i Eldava）。",
@@ -942,7 +942,7 @@
    "sectionId": "poss-precede",
    "sourceSectionId": "the-possessive",
    "titleZh": "11 · 唯一的例外：Eruva lissë（前置）",
-   "leadZh": "2002 年 VT44:12 的 Amillë Eruva lissëo 里，Eruva lissë 表「神的恩宠」——可能是唯一一个所有格前置的例子。作者在练习里仍用后置。",
+   "leadZh": "2002 年 VT44:12 的 Amillë Eruva lissëo 里，Eruva lissë 表「神的恩宠」——可能是唯一一个所有格前置的例子。本课练习采用后置。",
    "objectives": [
     "能指出这条例外",
     "知道练习采用后置"
@@ -967,7 +967,7 @@
    "closeReadingZh": [
     {
      "headZh": "孤例的处理方式",
-     "bodyZh": "作者没有否认前置合法，只是说后置「常见得多」，并在教学中采用后置。这与上一课 Vardo nu luini tellumar 的处理完全一致：记录孤例，仿写取稳妥。"
+     "bodyZh": "前置有例证，后置更常见。本课练习采用后置。这与上一课 Vardo nu luini tellumar 的处理完全一致：记录孤例，仿写取稳妥。"
     }
    ],
    "recapZh": "Eruva lissë 是前置孤例；写作仍用后置。",
@@ -1239,7 +1239,7 @@
    "closeReadingZh": [
     {
      "headZh": "两个格在此几乎可换",
-     "bodyZh": "作者说 ?Rithil Anamáva 也能用而不改意义。这提醒我们：-va／-o 的选择有时只是侧重不同（特征 vs 来源），不是对错之分。"
+     "bodyZh": " ?Rithil Anamáva 也能用而不改意义。这提醒我们：-va／-o 的选择有时只是侧重不同（特征 vs 来源），不是对错之分。"
     }
    ],
    "recapZh": "抽象特征可用 -va；属格也可（Rithil-Anamo）。",
@@ -1261,7 +1261,7 @@
    "sectionId": "poss-doubt",
    "sourceSectionId": "the-possessive",
    "titleZh": "17 · 拿不准的时候：Noldo-quentasta Ingoldova",
-   "leadZh": "托尔金在「Ingoldo 的 Noldor 史」里用了所有格，虽然 Ingoldo 只是作者。也许因为属格另有「关于」义，用属格会被误解成「关于 Ingoldo 的 Noldor 史」。",
+   "leadZh": "托尔金在「Ingoldo 的 Noldor 史」里用了所有格，尽管这里表示的是 Ingoldo 撰写此书。也许因为属格另有「关于」义，用属格会被误解成「关于 Ingoldo 的 Noldor 史」。",
    "objectives": [
     "能说明这处选择的原因",
     "能理解「避免歧义」的考量"
@@ -1270,7 +1270,7 @@
     {
      "id": "rule-poss-doubt",
      "headZh": "选择格的歧义考量",
-     "bodyZh": "Noldo-quentasta Ingoldova（VT39:16）用所有格，虽然重点不在 Ingoldo 拥有它，而在他是作者。按理该用属格表来源，但属格也表「关于」，故 Noldo-quentasta Ingoldo 易被误解为「关于 Ingoldo 的 Noldor 史」。",
+     "bodyZh": "Noldo-quentasta Ingoldova（VT39:16）用所有格，虽然重点不在 Ingoldo 拥有它，而在史书由 Ingoldo 撰写。按理该用属格表来源，但属格也表「关于」，故 Noldo-quentasta Ingoldo 易被误解为「关于 Ingoldo 的 Noldor 史」。",
      "en": "Noldo-quentasta Ingoldova",
      "zh": "Noldo-quentasta Ingoldova「Ingoldo 的 Noldor 史」。",
      "exampleZh": "Noldo-quentasta Ingoldova"
@@ -1308,10 +1308,10 @@
    "sectionId": "poss-contradiction",
    "sourceSectionId": "the-possessive",
    "titleZh": "18 · 托尔金自相矛盾：lambë Quendion",
-   "leadZh": "《Quendi and Eldar》说该用 lambë Eldaiva，但晚期资料（PM:395）托尔金自己写 lambë Quendion（属格）。作者的解释：晚期有偏爱属格的趋势；拿不准时选属格。",
+   "leadZh": "《Quendi and Eldar》说该用 lambë Eldaiva，但晚期资料（PM:395）托尔金自己写 lambë Quendion（属格）。一种解释是：晚期用法更偏向属格；拿不准时选属格。",
    "objectives": [
     "能复述这处矛盾",
-    "知道作者的实用建议"
+    "知道仿写时如何选用这些形式"
    ],
    "rules": [
     {
@@ -1327,19 +1327,19 @@
     {
      "wrong": "以为托尔金的用法前后完全一致",
      "right": "晚期有偏爱属格的趋势，存在不一致",
-     "whyZh": "原文说 this certainly amounts to an outright contradiction。"
+     "whyZh": "这两条材料相互矛盾。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "实用结论",
-     "bodyZh": "作者给出很直白的建议：拿不准用属格还是所有格时，选属格。这条建议在练习 I–P 里很管用——多数情况下 -o 都不会错，-va 则需要明确理由（拥有、材料、特征）。"
+     "bodyZh": "拿不准用属格还是所有格时，可优先用属格。这条建议在练习 I–P 里很管用——多数情况下 -o 都不会错，-va 则需要明确理由（拥有、材料、特征）。"
     }
    ],
    "recapZh": "lambë Quendion 与 lambë Eldaiva 矛盾；拿不准选属格。",
    "selfCheckZh": [
     {
-     "qZh": "拿不准用属格还是所有格时，作者建议？",
+     "qZh": "拿不准用属格还是所有格时，建议？",
      "aZh": "选属格。"
     }
    ],
@@ -1373,7 +1373,7 @@
     {
      "wrong": "把形态细节与功能混在一起记",
      "right": "先定功能，再查形态",
-     "whyZh": "作者本人就是这样分节的。"
+     "whyZh": "按课程的章节划分学习。"
     }
    ],
    "closeReadingZh": [
@@ -1525,7 +1525,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个未完全解决的音系问题",
-     "bodyZh": "作者坦白这条解释「不令人满意」：ui 明明是双元音，却表现得像两个音节。他只能给经验规则：含 ui 就拉长。这类「规则有了、原因不明」的情况，在昆雅音系里不少见。"
+     "bodyZh": "这条解释仍有疑点：ui 是双元音，却表现得像两个音节。他只能给经验规则：含 ui 就拉长。这类「规则有了、原因不明」的情况，在昆雅音系里不少见。"
     }
    ],
    "recapZh": "huinë → huinéva；cuilë → cuiléva；但 lassë → lasseva。",
@@ -1568,9 +1568,9 @@
     {
      "id": "rule-valieo",
      "headZh": "-ië 结尾：?Valiéo",
-     "bodyZh": "以两个短元音 hiatus 结尾的名词（多为 -ië，如 Valië）加 -o 时，?Valiëo 须重读 i，很别扭。作者怀疑会拉长：Valiéo、Valiéron，但无法确定。",
+     "bodyZh": "以两个短元音 hiatus 结尾的名词（多为 -ië，如 Valië）加 -o 时，?Valiëo 须重读 i，很别扭。Valiéo、Valiéron 可按元音拉长类推，仍缺直接例证。",
      "en": "I strongly suspect that in such a case, the vowel in the syllable before the genitive ending would be lengthened",
-     "zh": "作者强烈怀疑在这种情况下，属格词尾前那个音节的元音会拉长。",
+     "zh": "这种情况下，属格词尾前一音节的元音可能会拉长。",
      "exampleZh": "?Valiéo／?Valiéron"
     }
    ],
@@ -1584,7 +1584,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么 -o 不用拉长",
-     "bodyZh": "-o 是一个短元音词尾，加一个音节后重音位置的变化不如 -va 那么剧烈；而 -va 本身带辅音，结构不同。作者没给音系解释，只给事实对比：Oromëo 对 Oroméva。"
+     "bodyZh": "-o 是一个短元音词尾，加一个音节后重音位置的变化不如 -va 那么剧烈；而 -va 本身带辅音，结构不同。对照可见 Oromëo 与 Oroméva 的元音长短不同，原因尚不明确。"
     }
    ],
    "recapZh": "属格不拉长（Oromëo）；-ië 结尾或拉长（?Valiéo，未定）。",
@@ -1690,7 +1690,7 @@
    "closeReadingZh": [
     {
      "headZh": "「可以忽略」不等于「不存在」",
-     "bodyZh": "作者说这条规则可忽略，是因为它与《魔戒》已刊形式矛盾（下一节）。但阅读托尔金晚期文本时仍会见到 -vë，所以要知道它的来历。"
+     "bodyZh": "这条规则可忽略，是因为它与《魔戒》已刊形式矛盾（下一节）。但阅读托尔金晚期文本时仍会见到 -vë，所以要知道它的来历。"
     }
    ],
    "recapZh": "-va 可随数变 -vë（i arani Eldaivë），但练习不用。",
@@ -1712,10 +1712,10 @@
    "sectionId": "note3-namarie",
    "sourceSectionId": "various-notes",
    "titleZh": "26 · 矛盾：Namárië 的 lisse-miruvóreva",
-   "leadZh": "若 -va 随数变化，yuldar（复数）后的 lisse-miruvóreva 就该作 -vë。作者的解释：托尔金引入新规则时没注意已刊内容；或晚期已放弃数一致。",
+   "leadZh": "若 -va 随数变化，yuldar（复数）后的 lisse-miruvóreva 就该作 -vë。一种解释是：托尔金引入新规则时可能没有考虑已刊内容；或晚期已放弃数一致。",
    "objectives": [
     "能复述这处矛盾",
-    "能说明作者的两种解释"
+    "能说明两种可能的解释"
    ],
    "rules": [
     {
@@ -1737,7 +1737,7 @@
    "closeReadingZh": [
     {
      "headZh": "外部解释与内部解释",
-     "bodyZh": "「外部」指托尔金写作史（忘了、改主意）；「内部」指神话内的语言演变（数一致被放弃）。作者两种都给，并明确练习采用已刊形式（不随数）。这是处理托尔金矛盾的通用方法。"
+     "bodyZh": "「外部」指托尔金写作史（忘了、改主意）；「内部」指神话内的语言演变（数一致被放弃）。两种形式都可比较。本课练习采用已刊的形式，不随数变化。这是处理托尔金矛盾的通用方法。"
     }
    ],
    "recapZh": "Namárië 用 -va 不随数；晚期规则与已刊形式冲突，练习从已刊。",
@@ -2019,7 +2019,7 @@
    "closeReadingZh": [
     {
      "headZh": "Noldolantë 的 -lantë",
-     "bodyZh": "歌名用 lantë 而非 lanta，说明同一动词可有两套名词形式。作者没有给出选择规律，只指出多数抽象名词以 -ë 结尾这一统计倾向。"
+     "bodyZh": "歌名用 lantë 而非 lanta，说明同一动词可有两套名词形式。多数抽象名词以 -ë 结尾，但没有已知规则可以据此选择词尾。"
     }
    ],
    "recapZh": "A 词干可裸用作名词（vanta、lanta／lantë）。",
@@ -2159,7 +2159,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者为什么爱挑刊物名的错",
+     "headZh": "刊物名称中的词尾",
      "bodyZh": "第二课挑过 Parma Eldalamberon（应为 Eldalambion），这里又挑 Tyalië Tyelelliéva。这类「公开纠错」其实是最好的语法练习：每个错都对应一条明确规则。"
     }
    ],

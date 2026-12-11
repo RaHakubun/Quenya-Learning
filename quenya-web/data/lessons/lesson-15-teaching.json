@@ -697,7 +697,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个词尾，两类问题",
-     "bodyZh": "máryat 同时引出双数 -t 与 ry 的性质两个问题。作者正是从这一个词展开后面六段讨论的。"
+     "bodyZh": "máryat 同时引出双数 -t 与 ry 的性质两个问题。后面几段以这个词为例讨论该构形。"
     }
    ],
    "recapZh": "samberya 全套；máryat 双数。",
@@ -797,14 +797,14 @@
      "headZh": "第三课的伏笔",
      "bodyZh": "第三课曾预告：「若某些其他词尾插在双数词尾本身之前，另一个词尾 -t 仍可使用；后面某课会回到这一点。」本课就是那一课。",
      "en": "we will return to this in a later lesson",
-     "zh": "我们将在后面某课回到这一点。"
+     "zh": "这一点将在后续课程展开。"
     }
    ],
    "pitfalls": [
     {
      "wrong": "以为 má 的双数一定是 mau",
      "right": "接代词词尾时双数改用 -t（máryat）",
-     "whyZh": "原文说双数 -u 在接代词后缀时被抑制，改由 -t 表示。"
+     "whyZh": "加代词后缀时省去双数 -u，改由 -t 表示双数。"
     }
    ],
    "closeReadingZh": [
@@ -863,7 +863,7 @@
    "pitfalls": [
     {
      "wrong": "把 taluryat 当已证形式",
-     "right": "它是推测；作者明说缺例证",
+     "right": "它是推测；缺例证",
      "whyZh": "原文：As usual, we lack attested examples。"
     }
    ],
@@ -976,7 +976,7 @@
    "closeReadingZh": [
     {
      "headZh": "矛盾要留住，不要抹平",
-     "bodyZh": "作者没有硬造解释，而是把矛盾原样摆出：「Frankly, I can't think of any obvious explanation.」这种诚实是读原著时最该学的。"
+     "bodyZh": "现有材料彼此矛盾，尚无明显的解释。"
     }
    ],
    "recapZh": "mannar 缩短；máryat 不缩短——矛盾。",
@@ -998,9 +998,9 @@
    "sectionId": "ry-explain",
    "sourceSectionId": "more-about-possessive-pronominal-endings",
    "titleZh": "08 · 没有解释，只有对照：malva／malma",
-   "leadZh": "作者坦承想不出解释。可对照的是：márya、mánya、málya 保留长元音，而 malva、malma 必须缩短。",
+   "leadZh": "目前没有确定的解释。可对照的是：márya、mánya、málya 保留长元音，而 malva、malma 必须缩短。",
    "objectives": [
-    "知道作者承认无解",
+    "知道此处尚无确定解释",
     "能用 malva／malma 作对照"
    ],
    "rules": [
@@ -1036,7 +1036,7 @@
    "closeReadingZh": [
     {
      "headZh": "两个层次的「辅音丛」",
-     "bodyZh": "重音层面 ry 算辅音丛，元音缩短层面它又不像辅音丛。作者的处理是：承认两个层面可能不一致，而不是强行统一。"
+     "bodyZh": "重音层面 ry 算辅音丛，元音缩短层面它又不像辅音丛。本课采用的做法是：承认两个层面可能不一致，而不是强行统一。"
     }
    ],
    "recapZh": "márya／mánya／málya 保留；malva／malma 缩短。",
@@ -1089,7 +1089,7 @@
    "closeReadingZh": [
     {
      "headZh": "范围小，规则才敢细",
-     "bodyZh": "正因为只有五个词，作者才敢把规则讲得这么细。遇到「规则很多」的章节，先看它管多少词——范围越小，越可能是真的。"
+     "bodyZh": "目前只有这五个词可供归纳，规则的适用范围有限。遇到「规则很多」的章节，先看它管多少词——范围越小，越可能是真的。"
     }
    ],
    "recapZh": "má、cú、pé、ré、lú；mályannar。",
@@ -1142,7 +1142,7 @@
    "closeReadingZh": [
     {
      "headZh": "两个证据，一个结论",
-     "bodyZh": "重音证据与分音节证据都指向「辅音丛」，但元音长度证据指向「非辅音丛」。作者的处理是并列，而不是择一。"
+     "bodyZh": "重音证据与分音节证据都指向「辅音丛」，但元音长度证据指向「非辅音丛」。本课采用的做法是并列，而不是择一。"
     }
    ],
    "recapZh": "RGEO:76 分作 fan/yar、il/yë。",
@@ -1164,10 +1164,10 @@
    "sectionId": "ry-pronounce",
    "sourceSectionId": "more-about-possessive-pronominal-endings",
    "titleZh": "11 · 到底怎么念：三个选项",
-   "leadZh": "单腭化辅音、长腭化辅音、单辅音＋独立 y——三种可能都无法排除。作者倾向第三种。",
+   "leadZh": "单腭化辅音、长腭化辅音、单辅音＋独立 y——三种可能都无法排除。较可能的解释是第三种。",
    "objectives": [
     "能说出三种可能读法",
-    "知道作者倾向前者不用"
+    "能说明本课为何避开前一种形式"
    ],
    "rules": [
     {
@@ -1175,11 +1175,11 @@
      "headZh": "三种可能",
      "bodyZh": "是单个统一的腭化辅音、长腭化辅音，还是单辅音后跟独立的 y？根据已刊材料无法定论。",
      "en": "we can't reach any definite answer",
-     "zh": "我们无法得出确定答案。"
+     "zh": "无法得出确定答案。"
     },
     {
      "id": "r-pr2",
-     "headZh": "作者的倾向",
+     "headZh": "较可信的解释",
      "bodyZh": "若带独立的 y，这些组合也许不算常规辅音丛，因为 y 是「半元音」而非完全「正规」的辅音。",
      "en": "y is a \"semi-vowel\" rather than a quite \"proper\" consonant",
      "zh": "y 是半元音，而非完全正规的辅音。"
@@ -1196,7 +1196,7 @@
     {
      "wrong": "断言 ny 一定读作两个音",
      "right": "词首必为单辅音；词中无定论",
-     "whyZh": "原文说词首「must always be pronounced as single, unitary consonants」，词中则无法定论。"
+     "whyZh": "词首读作单一辅音，词中的读法尚未确定。"
     }
    ],
    "closeReadingZh": [
@@ -1205,7 +1205,7 @@
      "bodyZh": "这一段没有结论，但它把选项列清楚了。知道「有哪几种可能、各自代价是什么」，比记住一个武断答案更有用。"
     }
    ],
-   "recapZh": "三种读法并存；作者倾向带独立 y。",
+   "recapZh": "三种读法并存；较可能的解释是带独立 y。",
    "selfCheckZh": [
     {
      "qZh": "词首的 ny 怎么读？",
@@ -1688,7 +1688,7 @@
    "sectionId": "loc-cons",
    "sourceSectionId": "the-locative-case",
    "titleZh": "20 · 辅音结尾：旧版的推测",
-   "leadZh": "辅音结尾不能直接加 -ssë。作者原版推测：单数插 -e-、复数插 -i-，方位词掉 -n。",
+   "leadZh": "辅音结尾不能直接加 -ssë。初版推测：单数插 -e-、复数插 -i-，方位词掉 -n。",
    "objectives": [
     "知道旧版的三条推测",
     "能举 elenessë、Formessë"
@@ -1854,7 +1854,7 @@
    "closeReadingZh": [
     {
      "headZh": "三种都行的场合",
-     "bodyZh": "作者允许写作者自选，但给出偏好：后两种较好。这类「多解并存、择一推荐」的段落，要记推荐项而非全部。"
+     "bodyZh": "几种形式均可尝试，后两种较稳妥。这类「多解并存、择一推荐」的段落，要记推荐项而非全部。"
     }
    ],
    "recapZh": "elessë／elenessë／elendë；Ambaressë。",
@@ -1876,10 +1876,10 @@
    "sectionId": "loc-dual-u",
    "sourceSectionId": "the-locative-case",
    "titleZh": "23 · Aldu 的位格：Aldussë？",
-   "leadZh": "双数 -u 名词的位格该用 -ssë、-tsë 还是双重标记？作者倾向 Aldussë，但希望见到例证。",
+   "leadZh": "双数 -u 名词的位格该用 -ssë、-tsë 还是双重标记？Aldussë 可作为暂拟形式，但希望见到例证。",
    "objectives": [
     "知道三种可能",
-    "知道作者的倾向"
+    "知道较可信的解释"
    ],
    "rules": [
     {
@@ -1891,29 +1891,29 @@
     },
     {
      "id": "r-lo26",
-     "headZh": "作者倾向",
-     "bodyZh": "作者倾向前者 Aldussë，但希望能见到托尔金自造的例子。",
+     "headZh": "较可能的解释是",
+     "bodyZh": "Aldussë 可作为暂拟形式，尚无托尔金文本的直接例证。",
      "en": "I lean toward Aldussë",
-     "zh": "我倾向前者 Aldussë。"
+     "zh": "Aldussë 可作为较可能的构形。"
     }
    ],
    "pitfalls": [
     {
      "wrong": "把 Aldutsë 当标准",
-     "right": "作者倾向 Aldussë",
+     "right": "Aldussë 可作为暂拟形式",
      "whyZh": "原文：Personally I lean toward Aldussë, but I would like to see a Tolkien-made example。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "推测的三种形态",
-     "bodyZh": "这与上一课 Alduen 的处境相同：无例证时，作者给出倾向与理由，而不假装确定。"
+     "bodyZh": "与上一课的 Alduen 一样，这一形式可按规则暂拟，仍缺少文献例证。"
     }
    ],
    "recapZh": "Aldussë（倾向）／Aldatsë／Aldutsë。",
    "selfCheckZh": [
     {
-     "qZh": "作者倾向 Aldu 的位格作？",
+     "qZh": "Aldu 的位格可暂拟成什么形式？",
      "aZh": "Aldussë。"
     }
    ],
@@ -1954,7 +1954,7 @@
     {
      "wrong": "把 súmarya 固定译「她的」",
      "right": "指船时可译 its",
-     "whyZh": "原文指出此处指船，故 its bosom 同样恰当。"
+     "whyZh": "此处所指的是船，可译成 its bosom。"
     }
    ],
    "closeReadingZh": [
@@ -2183,7 +2183,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个反例推翻一条规则",
-     "bodyZh": "上一段刚立的「i 指人、ya 指物」，这一段就被 VT42 推翻。作者照实修正，没有掩盖。"
+     "bodyZh": "上一段刚立的「i 指人、ya 指物」，这一段就被 VT42 推翻。新材料补正了早期的解释。"
     }
    ],
    "recapZh": "i hamil mára：i 也可指物。",
@@ -2235,8 +2235,8 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者原话的引用",
-     "bodyZh": "作者引用自己第一版的谨慎警告，再说明新证据如何推翻它。这种「自我引用＋修正」是本课反复出现的写法。"
+     "headZh": "英文原文",
+     "bodyZh": "对照第一版的判断和后来出现的证据，注意结论如何变化。这种「自我引用＋修正」是本课反复出现的写法。"
     }
    ],
    "recapZh": "i 与 ya 大体可互换。",
@@ -2336,7 +2336,7 @@
     {
      "wrong": "把 yar 一律当复数",
      "right": "yar「to whom」是古向格，不是复数",
-     "whyZh": "原文特意提醒 yar「to whom」不应与复数 yar 混淆（见后文）。"
+     "whyZh": "区分 yar「to whom」与复数 yar，后文会具体比较。"
     }
    ],
    "closeReadingZh": [
@@ -2364,7 +2364,7 @@
    "sectionId": "rel-dat",
    "sourceSectionId": "relative-sentences",
    "titleZh": "32 · 与格：yan／yain",
-   "leadZh": "i nér yan ánen annanya「the man to whom I gave my gift」。作者认为 yan 优于 yar。",
+   "leadZh": "i nér yan ánen annanya「the man to whom I gave my gift」。可理解为 yan 优于 yar。",
    "objectives": [
     "能造 yan／yain",
     "知道为何 prefer yan"
@@ -2382,7 +2382,7 @@
      "headZh": "为何用 yan",
      "bodyZh": "yar 虽在「给」的语境里承担类似与格的功能，但它本是古向格，故一般用 yan、复数 yain 更可取。",
      "en": "generally I think yan, pl. yain, is to be preferred",
-     "zh": "一般而言我认为 yan、复数 yain 更可取。"
+     "zh": "一般而言可理解为 yan、复数 yain 更可取。"
     }
    ],
    "pitfalls": [
@@ -2395,7 +2395,7 @@
    "closeReadingZh": [
     {
      "headZh": "语料与系统的冲突",
-     "bodyZh": "语料只有 yar，系统却要求 yan。作者选择系统，并说明理由。这类取舍在昆雅写作里很常见。"
+     "bodyZh": "语料只有 yar，系统却要求 yan。yan 是按这套体系类推的形式，yar 则有文献例证。这类取舍在昆雅写作里很常见。"
     }
    ],
    "recapZh": "yan、yain（优于 yar）。",
@@ -2981,7 +2981,7 @@
    "sectionId": "rel-old",
    "sourceSectionId": "relative-sentences",
    "titleZh": "44 · 旧版设想：i 指人、ya 指物",
-   "leadZh": "作者原版设想 ecénien i túla「我见过正在来的人」对 ecénien ya túla「我见过正在来的东西」。",
+   "leadZh": "初版暂拟 ecénien i túla「我见过正在来的人」对 ecénien ya túla「我见过正在来的东西」。",
    "objectives": [
     "知道旧版设想",
     "知道它已被材料动摇"
@@ -3012,7 +3012,7 @@
    "closeReadingZh": [
     {
      "headZh": "旧版的价值",
-     "bodyZh": "作者保留旧版设想，不是因为它对，而是因为它展示了「若区分成立会怎样」。这种反事实的说明，对理解区分本身很有用。"
+     "bodyZh": "旧版设想可用来理解这种区分会产生什么结果，仍欠缺证据。这种反事实的说明，对理解区分本身很有用。"
     }
    ],
    "recapZh": "旧版：i 指人、ya 指物。",
@@ -3051,7 +3051,7 @@
     {
      "id": "r-re40",
      "headZh": "承认是人为的",
-     "bodyZh": "作者说这「会是个有用的区分，即使托尔金没想到」。",
+     "bodyZh": "这「会是个有用的区分，即使托尔金没想到」。",
      "en": "even if Tolkien didn't think of it",
      "zh": "即使托尔金没想到。"
     }
@@ -3066,7 +3066,7 @@
    "closeReadingZh": [
     {
      "headZh": "教学约定要标明",
-     "bodyZh": "作者明确说这是自己定的约定。读教材时要分清「材料的结论」与「作者的教学选择」，后者不该被当作事实引用。"
+     "bodyZh": "这是自己定的约定。阅读时区分文献能够证实的形式和练习中为方便学习而选定的形式。"
     }
    ],
    "recapZh": "练习约定：ya＝which、i＝who(m)。",
@@ -3119,7 +3119,7 @@
    "closeReadingZh": [
     {
      "headZh": "从一个词的位置推规则",
-     "bodyZh": "作者用 ëa 的位置检验「昆雅是否德语式」。结论是否定的，但方法值得学：用可证形式检验假说。"
+     "bodyZh": "可用 ëa 的位置检验昆雅是否遵循德语式动词语序。结论是否定的，但方法值得学：用可证形式检验假说。"
     }
    ],
    "recapZh": "昆雅关系句动词不必居末。",
@@ -3141,7 +3141,7 @@
    "sectionId": "rel-namarie",
    "sourceSectionId": "relative-sentences",
    "titleZh": "47 · 动词紧跟关系代词：yassen tintilar i eleni",
-   "leadZh": "《Namárië》里动词紧跟关系代词。作者建议模仿：I osto yassë marë i nér。",
+   "leadZh": "《Namárië》里动词紧跟关系代词。建议模仿：I osto yassë marë i nér。",
    "objectives": [
     "知道这条建议",
     "能造三个例句"
@@ -3157,14 +3157,14 @@
     {
      "id": "r-re44",
      "headZh": "模仿",
-     "bodyZh": "作者建议在 yasse(n)、yanna(r)、yallo(n) 后让动词紧跟：I osto yassë marë i nér「the city in which the man dwells」。",
+     "bodyZh": "建议在 yasse(n)、yanna(r)、yallo(n) 后让动词紧跟：I osto yassë marë i nér「the city in which the man dwells」。",
      "en": "I osto yassë marë i nér",
      "zh": "the city in which the man dwells。"
     },
     {
      "id": "r-re45",
      "headZh": "不制定硬规则",
-     "bodyZh": "除此之外，作者不为关系句词序制定硬性规则。",
+     "bodyZh": "关系从句的其他词序尚无定论。",
      "en": "I will not try to make out any hard-and-fast rules",
      "zh": "我不打算制定硬性规则。"
     }
@@ -3236,7 +3236,7 @@
      "headZh": "兼表 he",
      "bodyZh": "既然 -rya 兼表 his 与 her，-ryë 大概同样兼表 he 与 she。",
      "en": "we would have to assume that -ryë may similarly signify \"he\"",
-     "zh": "我们得假定 -ryë 同样可表 he。"
+     "zh": "-ryë 也可能表 he。"
     }
    ],
    "pitfalls": [
@@ -3249,7 +3249,7 @@
    "closeReadingZh": [
     {
      "headZh": "本节的基调",
-     "bodyZh": "第三人称是代词表里最晦涩的一块。作者的态度是：列出各说、标明证据强度，练习只用最稳的 -s。读时要带着这个预期。"
+     "bodyZh": "第三人称是代词表里最晦涩的一块。证据的限度是：列出各说、标明证据强度，练习只用最稳的 -s。读时要带着这个预期。"
     }
    ],
    "recapZh": "-ryë（外推）＝ he／she。",
@@ -3354,8 +3354,8 @@
     },
     {
      "id": "r-tp8",
-     "headZh": "作者的倾向",
-     "bodyZh": "作者现在倾向于：-ro 加到「以两个短音节结尾」的词上时才拉长；故「he made」大概作 carnero 而非 carnéro。",
+     "headZh": "较可信的解释",
+     "bodyZh": "一种较可能的分析是：-ro 加到「以两个短音节结尾」的词上时才拉长；故「he made」大概作 carnero 而非 carnéro。",
      "en": "carnero",
      "zh": "he made（他做了，推测）。"
     }
@@ -3490,7 +3490,7 @@
    "closeReadingZh": [
     {
      "headZh": "最稳的一条",
-     "bodyZh": "本课推测很多，但 -s 是可证的。所以练习只用它——这是作者在不确定中划出的安全区。"
+     "bodyZh": "本课推测很多，但 -s 是可证的。因此，练习采用这一证据较充分的形式。"
     }
    ],
    "recapZh": "eques：-s 通性第三人称。",
@@ -3537,7 +3537,7 @@
      "headZh": "长短词尾",
      "bodyZh": "长词尾 -ro、-rë 也许来自 -sô、-sê；它们可能用于 -s 不够明确的场合，也可能被彻底放弃。",
      "en": "we can't even rule out the possibility that the long endings",
-     "zh": "我们甚至不能排除长词尾被彻底放弃的可能。"
+     "zh": "甚至不能排除长词尾被彻底放弃的可能。"
     }
    ],
    "pitfalls": [
@@ -3602,7 +3602,7 @@
     {
      "id": "r-tp21",
      "headZh": "替代方案",
-     "bodyZh": "想避开 -ryë 的写作者可用 -ro／-rë 加连接元音：tirirot、tiriret。",
+     "bodyZh": "想避开 -ryë 的书写者可用 -ro／-rë 加连接元音：tirirot、tiriret。",
      "en": "tirirot",
      "zh": "he watches them（他看它们）。"
     }
@@ -3670,7 +3670,7 @@
    "closeReadingZh": [
     {
      "headZh": "安全区的划法",
-     "bodyZh": "作者把「可证」与「推测」分开，只在可证范围内出题。这是教材诚实性的体现，也提醒读者：能用的不等于已证的。"
+     "bodyZh": "练习采用可证形式。推测形式只作对照。这是教材诚实性的体现，也提醒读者：能用的不等于已证的。"
     }
    ],
    "recapZh": "练习：-s 与 -rya。",
@@ -3792,7 +3792,7 @@
    "sectionId": "ex-url",
    "sourceSectionId": "exercises",
    "titleZh": "58 · 后续课程的出处",
-   "leadZh": "本课末尾提到作者另有一套 Further Lessons，可从 Ardalambion 站点下载；那套课程不在本课程范围内。",
+   "leadZh": "进阶内容见 Further Lessons，可从 Ardalambion 站点下载；那套课程不在本课程范围内。",
    "objectives": [
     "知道后续课程的出处"
    ],
@@ -3830,7 +3830,7 @@
    "selfCheckZh": [
     {
      "qZh": "课末那个网址是什么？",
-     "aZh": "作者另一套 Further Lessons 的下载地址，与语法无关。"
+     "aZh": "Further Lessons 的下载地址。"
     }
    ]
   },

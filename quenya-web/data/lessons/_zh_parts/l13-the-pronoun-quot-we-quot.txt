@@ -14,7 +14,7 @@ VT42:35 Bill Welden 引句 navilwë「我们审判」，-lwë 表 we。VT43:6 �
 
 最重要的是 inclusive / exclusive。托尔金称 -mmë 为「第一人称复数 excluding〔排除式〕」（WJ:371）。当时 -mmë = exclusive we，不含受话人。vammë「我们不」是对外方拒绝，对方不在 we 内。
 
-另一方面 -lmë 曾为 inclusive：laituvalmet 初意为赞美 Frodo/Sam 者互劝；若直接对他们说应 exclusive「我们将赞你们」。第八课作者自指 we 含读者时，昆雅必分明：royal we 仅 exclusive；作者对读者说 we 须 inclusive。
+另一方面 -lmë 曾为 inclusive：laituvalmet 初意为赞美 Frodo/Sam 者互劝；若直接对他们说应 exclusive「我们将赞你们」。昆雅区分这两种 we：只指说话者的帝王式「我们」用排除式；we 包含读者时使用包含式。
 
 更终决定？部分旧式放弃或重新定义。LotR 出版时 inclusive clearly -lmë（laituvalmet）。约五年后 Quendi and Eldar 明言 -mmë exclusive「我们」（WJ:371）。课程初版用 -lmë inclusive、-mmë exclusive。
 
@@ -24,4 +24,4 @@ VT42:35 Bill Welden 引句 navilwë「我们审判」，-lwë 表 we。VT43:6 �
 
 小问题：inclusive 应含 -lv-，为何 navilwë 为 -lwë？诸说皆未完全说服。本课用 -lvë。
 
-尚有 dual we「我俩」。-lvë/-lmë 为三人以上。VT43:6 dual we 用 -mm-。-mmë 曾在早阶段为「复数 excluding」。后 -mmë 改 dual 非 plural。尚不确定 revised -mmë 为 inclusive「你我」或 exclusive「我与另一人」，或双数是否仍分 inclusive/exclusive。若 -mmë exclusive，可联 Namárië met「我俩〔宾格〕」。四格 inclusive/exclusive × plural/dual 需四尾：-lvë/-lwë、-lmë、-mmë、-ngwë 纠缠不休。较终决议（作者理解）：inclusive -lvë（替 -lmë），exclusive -lmë（由 inclusive 改义），-mmë 原 exclusive plural 现 dual（in/ex?）。练习仅用 -lvë、-lmë；-mmë、-ngwë 仍晦。
+尚有 dual we「我俩」。-lvë/-lmë 为三人以上。VT43:6 dual we 用 -mm-。-mmë 曾在早阶段为「复数 excluding」。后 -mmë 改 dual 非 plural。尚不确定 revised -mmë 为 inclusive「你我」或 exclusive「我与另一人」，或双数是否仍分 inclusive/exclusive。若 -mmë exclusive，可联 Namárië met「我俩〔宾格〕」。四格 inclusive/exclusive × plural/dual 需四尾：-lvë/-lwë、-lmë、-mmë、-ngwë 纠缠不休。对后期材料的一种解释：inclusive -lvë（替 -lmë），exclusive -lmë（由 inclusive 改义），-mmë 原 exclusive plural 现 dual（in/ex?）。练习仅用 -lvë、-lmë；-mmë、-ngwë 仍晦。

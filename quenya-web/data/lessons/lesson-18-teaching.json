@@ -695,7 +695,7 @@
    "closeReadingZh": [
     {
      "headZh": "材料性质",
-     "bodyZh": "「北极」句子出自与阿尔达无关的作品，但语言形式明显是昆雅。作者用它，是因为它是 ni 唯一的独立可证例——证据虽偏，形式可靠。"
+     "bodyZh": "「北极」句子出自与阿尔达无关的作品，但语言形式明显是昆雅。这是 ni 作独立代词的唯一可证例。"
     }
    ],
    "recapZh": "ni「我」；ni véla tye；Ni maruva。",
@@ -861,7 +861,7 @@
     {
      "wrong": "以为 le 只表复数",
      "right": "它也作礼貌单数（《Namárië》即如此）",
-     "whyZh": "原文说 reverential 2nd person pronoun le。"
+     "whyZh": "le 是敬称用的第二人称代词。"
     }
    ],
    "closeReadingZh": [
@@ -923,7 +923,7 @@
     {
      "wrong": "把 laituvalmet 的 -t 与第二人称 -t 混淆",
      "right": "此处 -t 是宾语「them」",
-     "whyZh": "下一课还会遇到作「你」的 -t，原文特意提醒二者不同。"
+     "whyZh": "下一课还会遇到作「你」的 -t，注意区别这两个同形词尾。"
     }
    ],
    "closeReadingZh": [
@@ -1043,7 +1043,7 @@
     {
      "id": "r-pn25",
      "headZh": "反复无常",
-     "bodyZh": "托尔金在代词细节上不断改主意；作者说没人该以为这是理清代词混沌的最后一句话。",
+     "bodyZh": "托尔金在代词细节上不断改主意；没人该以为这是理清代词混沌的最后一句话。",
      "en": "Tolkien unceasingly changing his mind about the details",
      "zh": "托尔金在细节上不断改主意。"
     },
@@ -1058,14 +1058,14 @@
    "pitfalls": [
     {
      "wrong": "以为代词表已有定论",
-     "right": "作者明说这是「混沌」",
+     "right": "这是「混沌」",
      "whyZh": "原文末句：Let none think that this is the last word in trying to make at least a minimum of sense of Tolkien's Pronoun Chaos!"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "更新条的意义",
-     "bodyZh": "这一段是作者在原文发表后补的「NOTE/UPDATE」。它不推翻旧内容，而是把新证据摆出来，并说明本书为何仍采用旧方案——因为它可操作、且与练习一致。"
+     "bodyZh": "这条 NOTE/UPDATE 是原文发表后的补注。它不推翻旧内容，而是把新证据摆出来，并说明本书为何仍采用旧方案——因为它可操作、且与练习一致。"
     }
    ],
    "recapZh": "te 指人、ta 指物；本书仍用 ta＝it、te＝them、tie- 接格。",
@@ -1121,7 +1121,7 @@
     {
      "wrong": "把 tye 当主语",
      "right": "tye 是宾格（thee），不是 thou",
-     "whyZh": "原文强调：the object pronoun tye \"you = thee\" (not subject \"thou\")。"
+     "whyZh": "the object pronoun tye \"you = thee\" (not subject \"thou\")。"
     }
    ],
    "closeReadingZh": [
@@ -1194,7 +1194,7 @@
    "closeReadingZh": [
     {
      "headZh": "本课的枢纽",
-     "bodyZh": "第 11–14 段全在争论 L／T 的区别究竟是「礼貌／亲昵」还是「复数／单数」。读的时候把两种解释分别记下，再看作者最后怎么折中。"
+     "bodyZh": "第 11–14 段全在争论 L／T 的区别究竟是「礼貌／亲昵」还是「复数／单数」。对照两种解释，再看下文怎样兼顾两类用法。"
     }
    ],
    "recapZh": "L：-l(yë)、le；T：tye、-t。",
@@ -1255,7 +1255,7 @@
     {
      "wrong": "以为 thee 一定等于 T 形式",
      "right": "托尔金也用 thee 译 L 形式",
-     "whyZh": "原文专门指出这个 confusing 之处。"
+     "whyZh": "注意这一形式容易与同形词混淆。"
     }
    ],
    "closeReadingZh": [
@@ -1283,10 +1283,10 @@
    "sectionId": "pro-conflict",
    "sourceSectionId": "independent-pronouns",
    "titleZh": "13 · 反证：WJ:364 说是单复数之别",
-   "leadZh": "WJ:364 似乎暗示 L 形式是复数 you、T 形式是单数 you，与「礼貌／亲昵」说冲突。作者的折中：T 本义单数，L 本义复数但兼作礼貌单数。",
+   "leadZh": "WJ:364 似乎暗示 L 形式是复数 you、T 形式是单数 you，与「礼貌／亲昵」说冲突。一种兼顾两类用法的解释：T 本义单数，L 本义复数但兼作礼貌单数。",
    "objectives": [
     "知道两种解释的冲突",
-    "能复述作者的折中方案"
+    "能说明如何兼顾两种用法"
    ],
    "rules": [
     {
@@ -1334,14 +1334,14 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者如何处理矛盾",
+     "headZh": "矛盾语料的可能解释",
      "bodyZh": "他不选边，而是构造一个能容纳全部材料的方案，并明说这是「最接近统合」的尝试。这种谨慎在全书是标准做法。"
     }
    ],
    "recapZh": "T＝单数，L＝复数兼礼貌单数。",
    "selfCheckZh": [
     {
-     "qZh": "作者的折中是什么？",
+     "qZh": "如何兼顾两类代词的不同用法？",
      "aZh": "T 本义单数，L 本义复数但兼作礼貌单数。"
     }
    ],
@@ -1440,7 +1440,7 @@
    "sectionId": "pro-ce",
    "sourceSectionId": "independent-pronouns",
    "titleZh": "15 · ce「你」：一条私下流通的证据",
-   "leadZh": "作者原写「我们已踏入推测领域」，但后来得知未刊的「CB grammar」里有 ke／ce「thou」。",
+   "leadZh": "早期解释属于推测。后据未刊「CB grammar」，得知其中有 ke／ce「thou」。",
    "objectives": [
     "知道 ce 的证据来源",
     "知道练习里只用 tye"
@@ -1449,9 +1449,9 @@
     {
      "id": "r-pn49",
      "headZh": "原话",
-     "bodyZh": "本课程最初版本在此写：「我们现在已踏入推测外推的领域。」",
+     "bodyZh": "本课程最初版本在此写：「以下形式主要靠类推。」",
      "en": "we have now crossed over into the realm of Speculative Extrapolation",
-     "zh": "我们现在已踏入推测外推的领域。"
+     "zh": "以下形式主要靠类推。"
     },
     {
      "id": "r-pn50",
@@ -1478,7 +1478,7 @@
    "closeReadingZh": [
     {
      "headZh": "证据的等级",
-     "bodyZh": "「私下流通的未刊语法」是相当弱的证据，但作者仍如实记录，并把它与自己的推测区分开。这种分级是本书最值得学的方法。"
+     "bodyZh": "「私下流通的未刊语法」是相当弱的证据，但阅读时应将这类材料与纯粹的推测区分开。这种分级是本书最值得学的方法。"
     }
    ],
    "recapZh": "ce／ke 有传闻证据；练习只用 tye。",
@@ -1541,7 +1541,7 @@
     {
      "id": "r-pn56",
      "headZh": "不完整",
-     "bodyZh": "这并不构成完整的代词表；作者希望在本课程附录里讨论空缺。",
+     "bodyZh": "这并不构成完整的代词表；这一未决问题可参看课程附录。",
      "en": "This does not add up to a quite complete pronoun table",
      "zh": "这并不构成相当完整的代词表。"
     }
@@ -1549,7 +1549,7 @@
    "pitfalls": [
     {
      "wrong": "把这五个词当完整系统",
-     "right": "作者自称不完整",
+     "right": "所举例证尚不完整",
      "whyZh": "原文明确承认空缺。"
     }
    ],
@@ -1749,7 +1749,7 @@
    "closeReadingZh": [
     {
      "headZh": "一条新证据如何改变结论",
-     "bodyZh": "上一段说「无法确定」，这一段就用 óni 给出了倾向性答案。作者用方括号标为 Update，清楚区分原文与后补。"
+     "bodyZh": "上一段说「无法确定」，这一段就用 óni 给出了倾向性答案。方括号中的 Update 是后续补注。"
     }
    ],
    "recapZh": "óni＝with me；aselyë＝with thee。",
@@ -1813,7 +1813,7 @@
     {
      "wrong": "写成 ?i lië laituvat",
      "right": "i lië laituva te",
-     "whyZh": "原文说无法知道 ?i lië laituvat 是否允许，用独立词既稳妥又清楚。"
+     "whyZh": "?i lië laituvat 是否成立尚无定论，使用独立代词更稳妥。"
     }
    ],
    "closeReadingZh": [
@@ -1960,7 +1960,7 @@
     {
      "wrong": "把 ni 当默认主语写法",
      "right": "通常用词尾，ni 多用于接格或系词省略",
-     "whyZh": "原文说 these \"subject forms\" would most often be encountered ... with case endings attached。"
+     "whyZh": "这些主格形式最常见于附有格词尾的构词中。"
     }
    ],
    "closeReadingZh": [
@@ -2144,7 +2144,7 @@
     {
      "wrong": "把 vendë 写成主格",
      "right": "i venden（与格）",
-     "whyZh": "原文特意指出 vendë 在此作与格形式。"
+     "whyZh": "vendë 在此取与格。"
     }
    ],
    "closeReadingZh": [
@@ -2204,7 +2204,7 @@
    "closeReadingZh": [
     {
      "headZh": "跨语言类比的作用",
-     "bodyZh": "作者借德语说明昆雅的与格并不奇怪。这类类比在本课程里出现不多，但每次都是为了拆掉英语的语法习惯。"
+     "bodyZh": "可与德语的与格对照理解。这类类比在本课程里出现不多，但每次都是为了拆掉英语的语法习惯。"
     }
    ],
    "recapZh": "mir ist kalt ≈ nin ná ringa。",
@@ -2538,7 +2538,7 @@
      "headZh": "反证",
      "bodyZh": "但给 turu- 加 -na 为何产生长元音，并不清楚；而 tur- 的被动分词本该是 turna。",
      "en": "we would expect its passive participle to be turna",
-     "zh": "我们预期其被动分词是 turna。"
+     "zh": "预期其被动分词是 turna。"
     },
     {
      "id": "r-uv12",
@@ -2559,7 +2559,7 @@
    "closeReadingZh": [
     {
      "headZh": "两条证据线",
-     "bodyZh": "一条是 turún' 这个孤例，一条是 culuina 的音系模式。作者倾向前者存疑、后者可用，故给出 ?paluina。"
+     "bodyZh": "一条是 turún' 这个孤例，一条是 culuina 的音系模式。较可能的解释是前者存疑、后者可用，故给出 ?paluina。"
     }
    ],
    "recapZh": "?paluina（按 culuina 模式）；turúna 存疑。",
@@ -2614,7 +2614,7 @@
    "closeReadingZh": [
     {
      "headZh": "与名词规则的一致性",
-     "bodyZh": "上一课 angо／angu- 的交替，本课原样搬到动词上。作者反复用「同一原则」，正是为了让推测有据。"
+     "bodyZh": "上一课 angо／angu- 的交替，本课原样搬到动词上。用已证实的规则作类推，所得形式仍有待实证。"
     }
    ],
    "recapZh": "?palo（不定式）；?paluta、?palutas。",
@@ -2683,7 +2683,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者自引旧警告",
+     "headZh": "旧版推测与新证据",
      "bodyZh": "他特意提到第七课说过「这个简化看法大多数时候管用」。现在到了它不管用的地方——这种自我呼应让全书读起来像一条连续的推理。"
     }
    ],
@@ -2730,9 +2730,9 @@
     {
      "id": "r-uv21",
      "headZh": "自认",
-     "bodyZh": "作者说这已进入「极端推测」的领域。",
+     "bodyZh": "这已进入「极端推测」的领域。",
      "en": "we have now entered the realm of Extreme Speculation",
-     "zh": "我们现在已进入极端推测的领域。"
+     "zh": "以下形式高度不确定。"
     }
    ],
    "pitfalls": [
@@ -2745,7 +2745,7 @@
    "closeReadingZh": [
     {
      "headZh": "推测的层次",
-     "bodyZh": "作者用 speculative、Extreme Speculation 等词分级。读的时候要能分辨哪一层可以放心用、哪一层只能看懂。"
+     "bodyZh": "speculative 和 Extreme Speculation 标示不同程度的推测。读的时候要能分辨哪一层可以放心用、哪一层只能看懂。"
     }
    ],
    "recapZh": "?nurrui／?hlapui 属极端推测。",
@@ -2808,7 +2808,7 @@
    "closeReadingZh": [
     {
      "headZh": "一处修订的价值",
-     "bodyZh": "nurrula → nurrua 这处看似无意义的改动，却给出了 -a 可接 U 词干的唯一证据。作者善于从「编辑细节」里挖语法信息。"
+     "bodyZh": "nurrula → nurrua 这处看似无意义的改动，却给出了 -a 可接 U 词干的唯一证据。稿本和修订细节可用于判断语法变化。"
     }
    ],
    "recapZh": "nurrua、pálua。",
@@ -2861,7 +2861,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者的自我保护",
+     "headZh": "证据不足时的构词取舍",
      "bodyZh": "他宁可缩小练习范围，也不让学生写出没把握的形式。这种「不教不确定的东西」的态度贯穿全书。"
     }
    ],
@@ -3024,7 +3024,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么放在这里",
-     "bodyZh": "上一段讲将来时，与否定无关。作者在此换题，是因为本课的语法块（代词、无人称、U 词干动词）已经讲完，剩下的是最常用的功能词。"
+     "bodyZh": "上一段讲将来时，与否定无关。学完代词、无人称句和 U 词干动词后，继续学习常见功能词。"
     }
    ],
    "recapZh": "本节：lá 的两种功能。",
@@ -3141,7 +3141,7 @@
    "closeReadingZh": [
     {
      "headZh": "成本对比",
-     "bodyZh": "用 lá 只需插一个词，用 um- 要改变动词形式。作者说这就是他把 lá 放到这么晚才教的原因——怕学生「被惯坏」。"
+     "bodyZh": "用 lá 只需插一个词，用 um- 要改变动词形式。这就是他把 lá 放到这么晚才教的原因——怕学生「被惯坏」。"
     }
    ],
    "recapZh": "Úmen lelya／lá lenden。",
@@ -3197,7 +3197,7 @@
     {
      "wrong": "硬造 ?umúmië",
      "right": "改用 lá utúlien",
-     "whyZh": "原文说 (um)úmien tulë 虽可懂但构造怪异。"
+     "whyZh": "(um)úmien tulë 的意思可以理解，但构形不自然。"
     }
    ],
    "closeReadingZh": [
@@ -3258,7 +3258,7 @@
     {
      "wrong": "译成「做……并非不智」",
      "right": "「不做……是不智的」",
-     "whyZh": "原文明确指出这是 mistranslate。"
+     "whyZh": "这个译法有误。"
     }
    ],
    "closeReadingZh": [
@@ -3297,7 +3297,7 @@
      "headZh": "否定不定式",
      "bodyZh": "lá 可否定不定式：lá caritas, navin, alasaila ná ＝「not to do it, I deem, unwise is」。",
      "en": "lá caritas, navin, alasaila ná",
-     "zh": "我认为不做它是不智的。",
+     "zh": "可理解为不做它是不智的。",
      "exampleZh": "lá caritas"
     },
     {
@@ -3327,7 +3327,7 @@
    "closeReadingZh": [
     {
      "headZh": "从语料推范围",
-     "bodyZh": "三例都出自 VT42。作者由「可证的三种」推到「大概也适用于 gerund」，并标明这是推测。"
+     "bodyZh": "三例都出自 VT42。已证实的三种用法也可能适用于动名词，但这里只能类推。"
     }
    ],
    "recapZh": "lá caritas、lá carita、lá carië。",
@@ -3381,13 +3381,13 @@
     {
      "wrong": "在练习里用 la",
      "right": "用 lá",
-     "whyZh": "原文明确说练习里一律用 lá。"
+     "whyZh": "本课练习统一用 lá。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "重音与语义",
-     "bodyZh": "否定词完全反转句义，却可能不承重音——这确实反常。作者的取舍是：既然反常，就统一用长形式。"
+     "bodyZh": "否定词完全反转句义，却可能不承重音——这确实反常。本课采用的做法是：既然反常，就统一用长形式。"
     }
    ],
    "recapZh": "la navin caritalyas mára；练习用 lá。",
@@ -3441,13 +3441,13 @@
     {
      "wrong": "以为 lá 只有一个意思",
      "right": "否定词与介词两义并存",
-     "whyZh": "原文说 we must live with the double function。"
+     "whyZh": "这个词的两种用法均有依据。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "一个词的两种命运",
-     "bodyZh": "托尔金先废后复，说明他也曾想避免同形冲突。作者把这个过程写出来，是为了让读者知道「双义」不是设计，而是历史遗留。"
+     "bodyZh": "托尔金先废后复，说明他也曾想避免同形冲突。两种意义来自历史上的词尾变化。"
     }
    ],
    "recapZh": "lá＝not 与 beyond；靠上下文分辨。",
@@ -3502,7 +3502,7 @@
     {
      "wrong": "把 calima 当比较级",
      "right": "它是原级，比较由 lá 承担",
-     "whyZh": "原文明确指出我们还不确定比较级长什么样。"
+     "whyZh": "昆雅比较级的形式仍不确定。"
     }
    ],
    "closeReadingZh": [
@@ -3563,13 +3563,13 @@
     {
      "wrong": "相信 epë 一定等于「beyond」",
      "right": "它的意义有争议，本书不用",
-     "whyZh": "原文说 because of the uncertainties relating to epë, we will let it rest in peace。"
+     "whyZh": "epë 的用法尚不确定，本课暂不采用。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "同时含两义的句子",
-     "bodyZh": "这句是本节的收束：两个 lá 各司其职，读者靠位置分辨。作者用它证明「双义」在实际句子里并不真造成麻烦。"
+     "bodyZh": "这句是本节的收束：两个 lá 各司其职，读者靠位置分辨。例句说明语境通常足以区分两种意义。"
     }
    ],
    "recapZh": "I mindon lá ná halla lá i oron。",
@@ -3600,7 +3600,7 @@
     "能区分 lá 的两种功能"
    ],
    "summaryEn": "Summary of Lesson Eighteen: In addition to the pronominal endings discussed earlier in this course, Quenya also has various independent pronouns (see Vocabulary section below). A pronoun like me \"we\" or \"us\" can receive endings for case (e.g. dative men \"for us, to us\", locative messë \"on us\") or, where two persons are concerned, dual endings (e.g. met \"[the two of] us\"). – Some Quenya verbs are impersonal, requiring no subject, but where someone is nonetheless affected by the verbal action, this someone can be mentioned as a dative form: Ora nin = \"[it] impels for me\" = \"I feel moved [to do something]\". – Quenya U-stem verbs, like hlapu- \"fly [in the wind]\", form a particularly obscure group of verbs. The only thing that is known with full certainty about them is that the active participle is formed by means of the normal ending -la, combined with lengthening of the main vowel of the verb (unless it has to remain short because of a following consonant cluster; thus the participle of nurru- \"grumble\" is simply nurrula, though the participle of hlapu- is hlápula). Early material suggests that the past tense of U-stem verbs is formed by adding the past tense ending -në, though we have no examples from the more LotR-compatible forms of Quenya. – The word lá has various uses. It can be used as a negation \"not\" (and then it is apparently placed in front of the word, usually the verb, that is to be negated). Lá is also a preposition \"beyond\", and as such it is used in phrases having to do with comparison – VT42:32 citing the formula \"A ná calima lá B\" for \"A is brighter than B\" (literally \"A is bright beyond B\" – notice that the adjective calima \"bright\" appears in its simplest form, with no ending corresponding to the -er of \"brighter\").",
-   "summaryZh": "第十八课小结：除本课程前面讨论的代词词尾外，昆雅还有各种独立代词（见词汇节）。像 me「we」或「us」这样的代词能接格词尾（如与格 men、位格 messë），或在涉及两人时接双数词尾（如 met）。——有些昆雅动词是无人称的，不需要主语，但若有人仍受该动作影响，此人可以以与格形式出现：Ora nin ＝「[它]推动我（与格）」＝「我感到被推动」。——昆雅 U 词干动词（如 hlapu-）构成一个特别晦涩的动词群。关于它们完全确定知道的只有一点：主动分词用常规词尾 -la 构成，并拉长动词主元音（除非因后随辅音丛必须保持短；故 nurru- 的分词只是 nurrula，而 hlapu- 的分词是 hlápula）。早期材料表明 U 词干动词的过去时由加过去时词尾 -në 构成，虽然我们没有来自更接近 LotR 的昆雅形式的例子。——lá 一词有种种用法。它可作否定词「not」（此时显然置于要被否定的词之前）。lá 也是介词「beyond」，如此用于与比较有关的短语——VT42:32 引公式「A ná calima lá B」表「A is brighter than B」（字面「A is bright beyond B」——注意 calima 以最简形式出现，没有对应 brighter 的 -er 的词尾）。",
+   "summaryZh": "第十八课小结：除本课程前面讨论的代词词尾外，昆雅还有各种独立代词（见词汇节）。像 me「we」或「us」这样的代词能接格词尾（如与格 men、位格 messë），或在涉及两人时接双数词尾（如 met）。——有些昆雅动词是无人称的，不需要主语，但若有人仍受该动作影响，此人可以以与格形式出现：Ora nin ＝「[它]推动我（与格）」＝「我感到被推动」。——昆雅 U 词干动词（如 hlapu-）构成一个特别晦涩的动词群。关于它们完全确定知道的只有一点：主动分词用常规词尾 -la 构成，并拉长动词主元音（除非因后随辅音丛必须保持短；故 nurru- 的分词只是 nurrula，而 hlapu- 的分词是 hlápula）。早期材料表明 U 词干动词的过去时由加过去时词尾 -në 构成，但较接近《魔戒》风格的昆雅尚无相同例证。——lá 一词有种种用法。它可作否定词「not」（此时显然置于要被否定的词之前）。lá 也是介词「beyond」，如此用于与比较有关的短语——VT42:32 引公式「A ná calima lá B」表「A is brighter than B」（字面「A is bright beyond B」——注意 calima 以最简形式出现，没有对应 brighter 的 -er 的词尾）。",
    "formulaZh": [
     "独立代词：ni／nye、le、tye、me、te（接格作 tie-）。",
     "带格：nin、ninna、nillo、nissë、ninen；men、mello、messë；ment、menta、melto。",
@@ -3619,7 +3619,7 @@
     {
      "wrong": "把 alasaila ná lá carë 读成「is not」",
      "right": "「is」＋「not to do」",
-     "whyZh": "原文指出这是 mistranslate。"
+     "whyZh": "这个译法有误。"
     }
    ],
    "recapZh": "ni／nye、le、tye、me、te；orë nin；hlápula；lá＝not／beyond。",

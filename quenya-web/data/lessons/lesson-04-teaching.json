@@ -470,7 +470,7 @@
       "selfCheckZh": [
         {
           "qZh": "系词的首要功能是什么？",
-          "aZh": "把后面的形容词与我们所谈论的事物或人联结起来。"
+          "aZh": "把后面的形容词与句子所描述的事物或人联结起来。"
         },
         {
           "qZh": "为什么很多语言没有系词也能表达同样的意思？",
@@ -750,9 +750,9 @@
       "sectionId": "copula-order-debate",
       "sourceSectionId": "_preamble",
       "titleZh": "08 · 语序之争：2000 年的警告与 2002 年的收尾",
-      "leadZh": "这一节是作者三次修订的实录：从「无法判断」，到「似乎倾向于句末」，再到「纯粹是品味问题」。读它要学会分辨证据的时间层次。",
+      "leadZh": "关于词序，曾从「无法判断」修订为「似乎倾向于句末」，最后视为偏好问题。读它要学会分辨证据的时间层次。",
       "objectives": [
-        "能复述作者对 ná 语序态度的三次变化",
+        "能复述关于 ná 的位置在三次修订中的变化",
         "能说明为什么最终仍保留英语式语序",
         "能指出 na 与 ná 的关系及 nár 的地位"
       ],
@@ -760,7 +760,7 @@
         {
           "id": "rule-copula-order",
           "headZh": "英语式语序终究可用",
-          "bodyZh": "2001 年新增的例子既有把 ná 放句末的（lá caritas...alasaila ná），也有英语式的（A ná calima lá B）。因此 i parma ná carnë 这样逐字对应英语的句子是可能的；作者因此没有修订任何例句或练习。",
+          "bodyZh": "2001 年新增的例子既有把 ná 放句末的（lá caritas...alasaila ná），也有英语式的（A ná calima lá B）。因此 i parma ná carnë 这样逐字对应英语的句子是可能的；例句和练习沿用原有语序。",
           "en": "So it seems that sentences like i parma ná carnë, word by word corresponding to English \"the book is red\", may be possible after all.",
           "zh": "所以像 i parma ná carnë 这样逐字对应英语「the book is red」的句子，看来终究是可能的。",
           "exampleZh": "A ná calima lá B（VT42:32）；lá caritas...alasaila ná（VT42:34）"
@@ -768,7 +768,7 @@
         {
           "id": "rule-copula-na-short",
           "headZh": "短形式 na 与复数 nar",
-          "bodyZh": "VT43:26 的 elyë na manna「你是有福的」用短形式 na 而非 ná。作者在练习中仍用 ná 以求清晰（na 另有若干截然不同的含义），但认为要加词尾时可能一律优先用 na-，参复数 nar；未见于文献的 nár 也可能同样有效。",
+          "bodyZh": "VT43:26 的 elyë na manna「你是有福的」用短形式 na 而非 ná。本课练习采用 ná，避免与 na 的其他意义混淆。加词尾时或宜采用短形式 na-，可参照 nar；未见于文献的 nár 也可能同样有效。",
           "en": "the copula \"is/art\" appears in the short form na rather than ná",
           "zh": "系词「是」以短形式 na 而非 ná 出现。",
           "exampleZh": "elyë na manna「你是有福的」（VT43:26）"
@@ -779,7 +779,7 @@
         "headers": [
           "时间",
           "新增证据",
-          "作者结论"
+          "结论"
         ],
         "rows": [
           [
@@ -803,18 +803,18 @@
         {
           "wrong": "把 2000 年的警告当成最终结论",
           "right": "它已被 2001、2002 年的材料部分推翻",
-          "whyZh": "正文按时间顺序排列修订，作者明确说「因此我没有修订本课程的任何例句或练习」。"
+          "whyZh": "几次修订对语序的解释有所变化，例句和练习沿用原有语序。"
         },
         {
           "wrong": "以为 na 与 ná 完全等同、可以随意替换",
-          "right": "na 另有若干截然不同的含义，作者为清晰仍用 ná",
+          "right": "na 另有若干截然不同的含义，为了区分词义，本课仍用 ná",
           "whyZh": "正文：na 一词另有若干相当不同的意义，这是保留 ná 的主要理由。"
         }
       ],
       "recapZh": "语序最终被视为品味问题：ná 可前可后；na 是短形式，nár 可能也有效但无文献。练习统一用英语式 + ná。",
       "selfCheckZh": [
         {
-          "qZh": "作者对 ná 语序的态度经历了哪三次变化？",
+          "qZh": "关于 ná 的位置，三次修订分别得出了什么结论？",
           "aZh": "2000 年「无法判断」→ 2001 年「英语式可用，句末也有效」→ 2002 年「纯粹是品味问题」。"
         },
         {
@@ -857,7 +857,7 @@
           "headZh": "系词也能等同两个名词",
           "bodyZh": "ná、nar 不限于连接名词与形容词，也可用于名词等同：Parmar nar engwi「书是物」、Fëanáro ná Noldo「费雅纳罗是诺多」。省略系词而保持相同含义可能也允许：Parmar engwi、Fëanáro Noldo。",
           "en": "We must assume that the copula ná, nar is not limited to combining nouns and adjectives, but can also be used to equate nouns",
-          "zh": "我们必须假定系词 ná、nar 不限于连接名词与形容词，也可用于等同两个名词。",
+          "zh": "必须假定系词 ná、nar 不限于连接名词与形容词，也可用于等同两个名词。",
           "exampleZh": "Parmar nar engwi；Fëanáro ná Noldo"
         }
       ],
@@ -870,7 +870,7 @@
         },
         {
           "titleZh": "-ië 词尾：不建议使用",
-          "bodyZh": "《Fíriel 之歌》还有把 -ië 加在形容词上表示「是」的做法（márië「（它）是好的」，来自 mára）。作者认为这套系统在《魔戒》式昆雅中已不成立，也不建议写作者使用：-ië 在后期昆雅另有含义。",
+          "bodyZh": "《Fíriel 之歌》还有把 -ië 加在形容词上表示「是」的做法（márië「（它）是好的」，来自 mára）。-ië 在后期昆雅另有含义，仿写《魔戒》风格时不宜沿用这套旧体系。",
           "sourceEn": "I don't think the system of using the ending -ië for \"is\" was still valid in LotR-style Quenya, and I wouldn't recommend it to writers.",
           "anchor": "#unit-_preamble-17"
         }
@@ -890,7 +890,7 @@
       "recapZh": "可用：ná/nar，或零系词。不推荐：ye（早期试验）、-ië 词尾（后期另有含义）。系词也能等同名词。",
       "selfCheckZh": [
         {
-          "qZh": "为什么作者不推荐用 -ië 表示「是」？",
+          "qZh": "为什么早期的 -ië 不适合用作后期昆雅语的系词？",
           "aZh": "这套系统在《魔戒》式昆雅中已不成立；-ië 在后期昆雅另有含义。"
         },
         {
@@ -934,7 +934,7 @@
         {
           "id": "rule-agreement-dual",
           "headZh": "没有专门的双数形容词形式",
-          "bodyZh": "我们没有形容词与双数名词一致的例证。一般假定形容词没有专门双数形式，只有一种复数（或该说「非单数」）形式。同样，-li 名词所带的形容词也只用常规复数形式。",
+          "bodyZh": "形容词与双数名词一致尚无直接例证。一般假定形容词没有专门双数形式，只有一种复数（或该说「非单数」）形式。同样，-li 名词所带的形容词也只用常规复数形式。",
           "en": "It is generally assumed, though, that there are no special dual forms of adjectives, but only one plural (or should we say \"non-singular\") form.",
           "zh": "不过一般假定形容词没有专门的双数形式，只有一种复数（或者该说「非单数」）形式。",
           "exampleZh": "双数名词 + 常规复数形容词；-li 名词同理"
@@ -1021,7 +1021,7 @@
         {
           "id": "rule-plural-a-old",
           "headZh": "早期系统：加 -r（已废弃）",
-          "bodyZh": "在早期材料里，以 -a 结尾的形容词加 -r 构成复数，就像 -a 名词一样。极早的「地图」有 I Nori Landar「广大的土地」；LR:47 有 maller raicar。这套系统直到 1937 年或稍早仍有效，但在《魔戒》式昆雅中已被放弃，不能推荐给写作者。",
+          "bodyZh": "在早期材料里，以 -a 结尾的形容词加 -r 构成复数，就像 -a 名词一样。极早的「地图」有 I Nori Landar「广大的土地」；LR:47 有 maller raicar。这套系统直到 1937 年或稍早仍有效，但在《魔戒》式昆雅中已被放弃，不能推荐给书写者。",
           "en": "In early sources, adjectives in -a form their plural form by adding the ending -r, just like nouns in -a do.",
           "zh": "在早期材料里，以 -a 结尾的形容词加词尾 -r 构成复数，就像以 -a 结尾的名词一样。",
           "exampleZh": "I Nori Landar；maller raicar（LR:47）"
@@ -1206,7 +1206,7 @@
         },
         {
           "qZh": "maitë 的复数到底是 maisi 还是 maiti？",
-          "aZh": "早期材料作 maisi；但 t → s 规则后来被放弃，所以也许是 ?maiti。作者用问号表示不确定。"
+          "aZh": "早期材料作 maisi；但 t → s 规则后来被放弃，所以也许是 ?maiti。问号标示不确定性。"
         }
       ],
       "bilingual": {
@@ -1240,7 +1240,7 @@
       "exceptions": [
         {
           "titleZh": "反论：-in 可能是 -ina 的缩短形",
-          "bodyZh": "若 -in 只是 -ina 的缩短形，复数也许仍应是 -ë（latinë 而非 latini）。作者说无法确知，但在练习里遵循传统假设用 -i；并指出这类形容词本来罕见，不确定性不会严重损害文本质量。",
+          "bodyZh": "若 -in 只是 -ina 的缩短形，复数也许仍应是 -ë（latinë 而非 latini）。无法确知，但在练习里遵循传统假设用 -i；并指出这类形容词本来罕见，不确定性不会严重损害文本质量。",
           "sourceEn": "We cannot know for certain; in the exercises below I have followed the traditional assumption, using plurals in -i.",
           "anchor": "#unit-_preamble-26"
         }
@@ -1249,7 +1249,7 @@
         {
           "wrong": "把 firini 当成有传世例证的确定形式",
           "right": "它是传统假设，教材已说明",
-          "whyZh": "正文：我们没有例子可循，这只是「仍然相当可信」的假定；练习按此假设出题。"
+          "whyZh": "这一解释尚无直接例证，仍是可信的假设；练习按此假设出题。"
         }
       ],
       "recapZh": "辅音结尾（-in 型）复数按传统假定加 -i：firini。存在 firinë 的可能，但无定论。",
@@ -1359,14 +1359,14 @@
       "leadZh": "附录 E 的定稿一切规矩，草稿里却出现 lehta tengwi、sarda tengwi、tapta tengwi——形容词没变复数。托尔金似乎在反复试验。",
       "objectives": [
         "能举出草稿材料里的三个反例",
-        "能说明作者为何不接受「形容词分两类」的解释",
+        "能说明把形容词分为两类的证据局限",
         "能复述《Markirya》最后一版的改动"
       ],
       "rules": [
         {
           "id": "rule-agreement-evidence",
           "headZh": "反例说明托尔金在试验",
-          "bodyZh": "《Quendi and Eldar》附录 E 定稿有 hloníti tengwi、quantë tengwi、racinë tengwi、penyë tengwi 等规矩例子；但草稿材料有 lehta tengwi、sarda tengwi、tapta tengwi，形容词未变复数。作者认为「形容词分两类」的解释太牵强，更可能是托尔金在草稿阶段试验了「紧邻前置定语不一致」的系统。",
+          "bodyZh": "《Quendi and Eldar》附录 E 定稿有 hloníti tengwi、quantë tengwi、racinë tengwi、penyë tengwi 等规矩例子；但草稿材料有 lehta tengwi、sarda tengwi、tapta tengwi，形容词未变复数。可理解为「形容词分两类」的解释太牵强，更可能是托尔金在草稿阶段试验了「紧邻前置定语不一致」的系统。",
           "en": "Here Tolkien did not let the adjectives agree in number, and we have phrases like lehta tengwi \"free/released elements\", sarda tengwi \"hard sounds\" and tapta tengwi \"impeded elements\" (VT39:17).",
           "zh": "这里托尔金没让形容词发生数一致，我们有 lehta tengwi、sarda tengwi 与 tapta tengwi 这样的短语（VT39:17）。",
           "exampleZh": "定稿：quantë tengwi；草稿：?quanta tengwi"
@@ -1405,8 +1405,8 @@
       "pitfalls": [
         {
           "wrong": "把 lehta tengwi 当成一条可选规则去模仿",
-          "right": "它是草稿阶段的试验，作者推荐的是定稿做法",
-          "whyZh": "正文说作者「在草稿材料中使用了一套系统」，而定稿又引入了一致；他推荐写作者采用一致。"
+          "right": "它是草稿阶段的试验，建议的是定稿做法",
+          "whyZh": "草稿采用了一套体系，定稿则引入了数的一致；他推荐书写者采用一致。"
         }
       ],
       "recapZh": "草稿有 lehta/sarda/tapta tengwi 三个反例，说明托尔金在试验「前置定语不一致」；定稿又回到一致。",
@@ -1416,7 +1416,7 @@
           "aZh": "lehta tengwi、sarda tengwi、tapta tengwi。"
         },
         {
-          "qZh": "作者为什么不接受「形容词分两类」的解释？",
+          "qZh": "为什么现有证据不支持把形容词分为这两类？",
           "aZh": "他认为那太牵强；更可能是托尔金在草稿阶段试验了另一套系统。"
         }
       ],
@@ -1437,7 +1437,7 @@
       "objectives": [
         "能说明 lintë yuldar 为什么是决定性证据",
         "能推出 lintë 来自更早的 lintai",
-        "能说出作者推荐写作者采用的做法"
+        "能说出建议书写者采用的做法"
       ],
       "rules": [
         {
@@ -1456,7 +1456,7 @@
           "whyZh": "正文明确：若前置定语不一致就该是 ?linta yuldar；而托尔金标明 lintë 是复数，故前置也要一致。"
         }
       ],
-      "recapZh": "lintë yuldar 是定案证据：形容词紧邻前置时也发生数一致。写作者应采用这套。",
+      "recapZh": "lintë yuldar 是定案证据：形容词紧邻前置时也发生数一致。书写者应采用这套。",
       "selfCheckZh": [
         {
           "qZh": "为什么 lintë yuldar 能定案？",
@@ -1571,7 +1571,7 @@
         "能把小结的每一句对应到前面的步骤"
       ],
       "summaryEn": "Summary of Lesson Four: Adjectives are words used to describe various qualities, such as \"tall\" or \"beautiful\". They can be combined with nouns, making up phrases like \"(a/the) red book\" or \"tall men\", where the adjectives \"red\" and \"tall\" describe the nouns \"book\" and \"men\" directly; this is called using an adjective attributively. But adjectives can also be used in sentences like \"the book is red\" or \"the men are tall\", where the whole point of the sentence is to ascribe a certain quality to a noun; here the adjective is used as a predicate. In such cases English slips in a copula, like \"is\" or \"are\" in these examples, to clarify the relationship between the noun and the adjective. Many languages do without this extra device (one would just say what corresponds to \"the book red\"), and this seems to be permissible in Quenya as well, but the explicit copula ná \"is\"/nar \"are\" also occurs in the material. – Most Quenya adjectives end in the vowel -a, some also in -ë; the only ones that end in a consonant are a few that nearly always have the ending -in (apparently shortened from -ina). Quenya adjectives agree in number; if an adjective describes a plural noun or more than one noun, the adjective must be plural as well. Adjectives in -a have plural forms in -ë (for older -ai); notice that if the adjective ends in -ëa it forms its plural in -ië (to avoid -ëe). Adjectives in -ë have plural forms in -i; for the few adjectives in -in we lack examples, but it is normally assumed that they would add -i in the plural.",
-      "summaryZh": "第四课小结：形容词是用来描述各种性质的词，如「高的」或「美的」。它们可以与名词结合，构成「(a/the) red book」或「tall men」这样的短语，其中形容词 red、tall 直接描述名词 book、men；这叫作形容词的定语用法。但形容词也可用于「the book is red」或「the men are tall」这样的句子，整句的要点是把某种性质归予一个名词；这里形容词用作谓语。这种情况下英语会塞进一个系词，如例中的 is 或 are，以澄清名词与形容词之间的关系。许多语言不用这一额外装置（人只需说出相当于「the book red」的东西），而这在昆雅中看来也是允许的，但明确系词 ná「是」／nar「是（复）」也见于材料。——大多数昆雅形容词以元音 -a 结尾，有些以 -ë 结尾；唯一以辅音结尾的是少数几乎总带 -in 词尾的（显然是 -ina 的缩短形）。昆雅形容词发生数一致；若形容词描述复数名词或不止一个名词，形容词也必须是复数。以 -a 结尾的形容词复数作 -ë（来自更早的 -ai）；注意若形容词以 -ëa 结尾，其复数作 -ië（以避免 -ëe）。以 -ë 结尾的形容词复数作 -i；少数以 -in 结尾的我们缺少例证，但通常假定它们在复数中加 -i。",
+      "summaryZh": "第四课小结：形容词是用来描述各种性质的词，如「高的」或「美的」。它们可以与名词结合，构成「(a/the) red book」或「tall men」这样的短语，其中形容词 red、tall 直接描述名词 book、men；这叫作形容词的定语用法。但形容词也可用于「the book is red」或「the men are tall」这样的句子，整句的要点是把某种性质归予一个名词；这里形容词用作谓语。这种情况下英语会塞进一个系词，如例中的 is 或 are，以澄清名词与形容词之间的关系。许多语言不用这一额外装置（人只需说出相当于「the book red」的东西），而这在昆雅中看来也是允许的，但明确系词 ná「是」／nar「是（复）」也见于材料。——大多数昆雅形容词以元音 -a 结尾，有些以 -ë 结尾；唯一以辅音结尾的是少数几乎总带 -in 词尾的（显然是 -ina 的缩短形）。昆雅形容词发生数一致；若形容词描述复数名词或不止一个名词，形容词也必须是复数。以 -a 结尾的形容词复数作 -ë（来自更早的 -ai）；注意若形容词以 -ëa 结尾，其复数作 -ië（以避免 -ëe）。以 -ë 结尾的形容词复数作 -i；少数以 -in 结尾的形容词缺少复数例证，但通常假定它们在复数中加 -i。",
       "formulaZh": [
         "两种用法：定语（预设性质，构成短语）／谓语（断言性质，构成句子）。",
         "系词：英语必须 is/are；昆雅有 ná / nar，也可省略（零系词）。",
@@ -1705,11 +1705,11 @@
       "closeReadingZh": [
         {
           "headZh": "为什么本课词汇表特意说明前两项例外",
-          "bodyZh": "因为整课讲的是形容词，而 neldë 与 ná 不是形容词。作者在词表开头就点明「除前两项外都是形容词」，是为了防止学习者把数词和系词也套上形容词的复数规则——ná 的复数 nar 是系词自身的变化，不是「形容词数一致」。"
+          "bodyZh": "因为整课讲的是形容词，而 neldë 与 ná 不是形容词。词表的前两项是数词和系词，不适用形容词的复数规则。ná 的复数 nar 属于系词变位。"
         },
         {
           "headZh": "alta 的语义边界为什么值得单独记",
-          "bodyZh": "汉语「大」可以指尺寸，也可以指伟大、重要、年纪大；alta 只覆盖物理尺寸。这条限制在写昆雅句子时很容易越界，作者因此在词表里加了括号说明。"
+          "bodyZh": "汉语「大」可以指尺寸，也可以指伟大、重要、年纪大；alta 只覆盖物理尺寸。写昆雅语句子时，注意词表中用括号标出的限制。"
         }
       ],
       "recapZh": "10 个形容词按 -a / -ë / -in 分类记；neldë 是数词、ná 是系词；alta 只指物理尺寸。",

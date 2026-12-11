@@ -7,6 +7,7 @@ import re
 import subprocess
 import html
 import hashlib
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -33,6 +34,7 @@ def _asset_version(*rel_paths: str) -> str:
 
 
 ASSET_V = _asset_version("css/main.css", "js/lesson-page.js")
+SITE_PAGES_V = _asset_version("js/site-pages.js")
 
 LESSON_WORDS = {
     "ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5,
@@ -631,7 +633,7 @@ def render_exceptions(items: list | None) -> str:
             + "</article>"
         )
     return (
-        '<div class="teach-block"><h4 class="teach-h4">例外与作者 NOTE 提要</h4>'
+        '<div class="teach-block"><h4 class="teach-h4">例外与补充说明</h4>'
         f'<div class="exception-list">{"".join(cards)}</div></div>'
     )
 
@@ -892,11 +894,21 @@ def render_bilingual_block(
     )
 
 
+def exercise_rule_href(item: dict) -> str:
+    lesson = item.get("ruleLesson")
+    page = f"lesson-{lesson:02d}.html" if lesson else ""
+    return _esc(f"{page}#{item['ruleRef']}")
+
+
 def render_translation_workbook(ex: dict, key_html: str, lesson_n: int) -> str:
     def row_part(items: list[dict], to_en: bool) -> str:
+        # 第 2 课和第 15–20 课允许把昆雅语译成中文。
+        allow_zh = to_en and (lesson_n == 2 or lesson_n >= 15)
         rows = []
         for it in items:
             prompt = it.get("prompt", "")
+            question_id = _esc(it["id"])
+            prompt_id = f"wb-{'qe' if to_en else 'eq'}-prompt-{question_id}"
             cell_cls = "font-quenya" if to_en else ""
             point = it.get("pointZh") or ""
             hints = it.get("hintsZh") or []
@@ -904,7 +916,10 @@ def render_translation_workbook(ex: dict, key_html: str, lesson_n: int) -> str:
             rule_label = it.get("ruleLabelZh") or "回到本课规则"
             answer_zh = it.get("answerZh") or ""
             alts = it.get("answerAlt") or []
+            if not allow_zh:
+                alts = [answer for answer in alts if not re.search(r"[\u3400-\u9fff]", answer)]
             alt_attr = _esc(json.dumps(alts, ensure_ascii=False))
+            key_zh = _esc(it.get("answerKeyZh", "")) if allow_zh else ""
             hints_html = ""
             if hints:
                 hints_html = (
@@ -913,27 +928,28 @@ def render_translation_workbook(ex: dict, key_html: str, lesson_n: int) -> str:
                     + "</ol></details>"
                 )
             rule_link = (
-                f'<a class="wb-rule-link" href="#{_esc(rule_ref)}">{_esc(rule_label)} →</a>'
+                f'<a class="wb-rule-link" href="{exercise_rule_href(it)}">{_esc(rule_label)} →</a>'
                 if rule_ref else ""
             )
             zh_html = (
                 f'<p class="wb-answer wb-answer-zh">{_rich(answer_zh)}</p>' if answer_zh else ""
             )
             rows.append(
-                f'<tr data-row-id="{_esc(it["id"])}"><th scope="row">{_esc(it["id"])}</th>'
-                f'<td class="wb-prompt"><p class="{cell_cls}">{_esc(prompt)}</p>'
+                f'<tr data-row-id="{question_id}"><th scope="row">{question_id}</th>'
+                f'<td class="wb-prompt"><p class="{cell_cls}" id="{prompt_id}">{_esc(prompt)}</p>'
                 + (f'<p class="wb-point"><strong>考点</strong> {_esc(point)}</p>' if point else "")
                 + hints_html
                 + "</td>"
                 '<td class="wb-cell-actions">'
-                '<textarea class="wb-translate-input" rows="2" placeholder="在此写出你的译文"></textarea>'
+                f'<textarea class="wb-translate-input" rows="2" aria-label="{question_id} 题译文" '
+                f'aria-describedby="{prompt_id}" placeholder="在此写出你的译文"></textarea>'
                 '<div class="wb-btn-row">'
                 '<button type="button" class="btn btn-primary btn-sm wb-check-translate">核对</button>'
                 '<button type="button" class="btn btn-ghost btn-sm wb-reveal-keyline">显示答案</button>'
                 "</div>"
                 '<p class="wb-feedback" aria-live="polite"></p>'
                 f'<p class="wb-answer wb-key-line" data-answer-alt="{alt_attr}" '
-                f'data-answer-zh="{_esc(it.get("answerKeyZh", ""))}">{_esc(it.get("answerKey", ""))}</p>'
+                f'data-answer-zh="{key_zh}">{_esc(it.get("answerKey", ""))}</p>'
                 + zh_html + rule_link
                 + "</td></tr>"
             )
@@ -952,7 +968,7 @@ def render_translation_workbook(ex: dict, key_html: str, lesson_n: int) -> str:
         point_map_html = (
             '<div class="wb-point-map"><h5>考点对应的规则</h5><ul>'
             + "".join(
-                f'<li><a href="#{_esc(x.get("ruleRef", ""))}">{_esc(x.get("labelZh", ""))}</a>'
+                f'<li><a href="{exercise_rule_href(x)}">{_esc(x.get("labelZh", ""))}</a>'
                 f'<span>{_esc(x.get("noteZh", ""))}</span></li>'
                 for x in point_map
             )
@@ -1009,24 +1025,26 @@ def render_exercise_workbook(ex: dict, key_html: str, lesson_n: int = 1) -> str:
         f'<p>{html.escape(extra.get("analysisZh", ""))}</p></details></section>'
     )
     p2_opts = "".join(f"<li>{html.escape(x)}</li>" for x in ex["part2"]["optionsZh"])
-    p2_items = "".join(
-        f'<tr><th scope="row">{html.escape(it["id"])}</th>'
-        f'<td class="q-word font-quenya">{html.escape(it["word"])}</td>'
-        f'<td>{html.escape(it.get("glossZh", ""))}</td>'
-        f'<td><select class="wb-select" aria-label="选择 {html.escape(it["id"])} 的 h 类型">'
-        f'<option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option>'
-        f"</select></td>"
-        f'<td class="wb-cell-grade">'
-        f'<button type="button" class="btn btn-primary btn-sm wb-grade" '
-        f'data-correct="{html.escape(it["answer"])}"'
-        f'{f" data-answer-alt=\"{html.escape(it['answerAlt'])}\" title=\"{html.escape(it.get('answerAltNoteZh', ''))}\"" if it.get("answerAlt") else ""}'
-        f">核对</button>"
-        f'<p class="wb-feedback" aria-live="polite"></p>'
-        f'<p class="wb-answer wb-key-line">{html.escape(it["answer"])} · {html.escape(it.get("answerZh", ""))}'
-        f'{("（亦可能：" + it["answerAlt"] + "）" + html.escape(it.get("answerAltNoteZh", "")) if it.get("answerAlt") else "")}'
-        f"</p></td></tr>"
-        for it in ex["part2"]["items"]
-    )
+    p2_rows = []
+    for it in ex["part2"]["items"]:
+        alt = it.get("answerAlt")
+        alt_note = _esc(it.get("answerAltNoteZh", ""))
+        alt_attrs = f' data-answer-alt="{_esc(alt)}" title="{alt_note}"' if alt else ""
+        alt_explanation = f"（亦可能：{_esc(alt)}）{alt_note}" if alt else ""
+        p2_rows.append(
+            f'<tr><th scope="row">{_esc(it["id"])}</th>'
+            f'<td class="q-word font-quenya">{_esc(it["word"])}</td>'
+            f'<td>{_esc(it.get("glossZh", ""))}</td>'
+            f'<td class="wb-cell-grade"><div class="wb-btn-row">'
+            f'<select class="wb-select" aria-label="选择 {_esc(it["id"])} 的 h 类型">'
+            f'<option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option>'
+            f"</select>"
+            f'<button type="button" class="btn btn-primary btn-sm wb-grade" '
+            f'data-correct="{_esc(it["answer"])}"{alt_attrs}>核对</button></div>'
+            f'<p class="wb-feedback" aria-live="polite"></p>'
+            f'<p class="wb-answer wb-key-line">{_esc(it["answer"])} · {_esc(it.get("answerZh", ""))}'
+            f"{alt_explanation}</p></td></tr>"
+        )
     key_fold = ""
     if key_html:
         key_fold = (
@@ -1044,14 +1062,14 @@ def render_exercise_workbook(ex: dict, key_html: str, lesson_n: int = 1) -> str:
         f'<button type="button" class="btn btn-ghost btn-sm" id="wb-reveal-all-part1">全部显示解析</button>'
         f'<button type="button" class="btn btn-ghost btn-sm" id="wb-hide-all-part1">全部隐藏解析</button>'
         f"</div>"
-        f'<div class="table-wrap"><table class="wb-table"><thead><tr>'
+        f'<div class="table-wrap"><table class="wb-table wb-pronunciation-table"><thead><tr>'
         f"<th>题号</th><th>昆雅词</th><th>词义</th><th>作答与核对</th></tr></thead>"
         f"<tbody>{p1_items}</tbody></table></div>{extra_block}</section>"
         f'<section class="wb-part"><h5>{html.escape(ex["part2"]["titleZh"])}</h5>'
         f'<ul class="wb-options">{p2_opts}</ul>'
-        f'<div class="table-wrap"><table class="wb-table"><thead><tr>'
-        f"<th>题号</th><th>昆雅词</th><th>词义</th><th>你的选项</th><th>核对</th></tr></thead>"
-        f"<tbody>{p2_items}</tbody></table></div></section>"
+        f'<div class="table-wrap"><table class="wb-table wb-pronunciation-table"><thead><tr>'
+        f"<th>题号</th><th>昆雅词</th><th>词义</th><th>作答与核对</th></tr></thead>"
+        f"<tbody>{''.join(p2_rows)}</tbody></table></div></section>"
         f'<div class="exercise-actions"><button type="button" class="btn btn-primary" id="toggle-key">'
         f"展开完整答案</button>{key_fold}</div></section>"
     )
@@ -1335,14 +1353,14 @@ def render_index(catalog: list, refined: set[int] | None = None) -> str:
       <div class="home-intro-copy">
         <p class="home-kicker">托尔金的精灵语言</p>
         <h1><span lang="en">Quenya</span> <span lang="zh-CN">昆雅语课程</span></h1>
-        <p class="home-lead">从发音到语法，循着中文精讲与中英对照，阅读 Helge K. Fauskanger 的完整课程，并用词汇与练习巩固所学。</p>
+        <p class="home-lead">从发音学起，逐步掌握词形和句法。结合中英对照学习，再用课末词汇和练习巩固所学。</p>
         <a class="home-start" href="#courses">浏览课程目录 <span aria-hidden="true">↓</span></a>
       </div>
     </header>
     <section class="home-resources" aria-label="全站资料">
       <a class="resource-card resource-card--vocabulary" href="vocabulary.html"><strong>总词汇表</strong><span>昆雅语与英语双向检索</span></a>
       <a class="resource-card resource-card--appendix" href="appendix.html"><strong>课程附录</strong><span>6 个专题，中文导读与英文全文</span></a>
-      <a class="resource-card resource-card--keys" href="keys.html"><strong>练习答案</strong><span>{RELEASED_LESSON_MAX} 课答案索引与作者说明</span></a>
+      <a class="resource-card resource-card--keys" href="keys.html"><strong>练习答案</strong><span>{RELEASED_LESSON_MAX} 课答案与核对说明</span></a>
     </section>
     <section class="home-catalog" id="courses" aria-labelledby="catalog-title">
       <div class="catalog-heading">
@@ -1370,33 +1388,30 @@ VOCAB_INTRO_ZH = (
 )
 
 KEYS_PREFACE_ZH = (
-    "注意：昆雅课程（含练习）仍在修订中。有些地方修订未彻底，导致练习题与这里的答案对不上。"
-    "作者已尽力剔除这类错误；若你怀疑某条答案确实与练习不符，请先下载最新版的 Keys 文件和"
-    "对应课文再核对。若最新版里仍然存在出入，请告知作者（helge.fauskanger@nor.uib.no）。"
-    "——中文提示：答案以原著答案为准，各课页面底部也可直接展开完整答案；"
-    "若两处不一致，以原著答案为准，并注意作者上述修订说明。"
+    "练习和答案可能因版本不同而出现出入。遇到题目与答案不符时，先核对最新版的 Keys 文件和对应课文。"
+    "如最新版仍有出入，可发送邮件至 helge.fauskanger@nor.uib.no。"
+    "各课页面底部也可展开完整答案。若练习工作台的参考答案与原著不一致，以原著为准。"
 )
 
 APPENDIX_GUIDES_ZH = {
     "intro": (
-        "附录的定位：作者把「有把握、能据以出题」的内容放进了 20 课正文，"
-        "把证据不足、不宜拿来出练习的专题留在这里。因此第 2 课说「部分复数暂不教」，"
-        "真正展开讨论就在下面第一节。读附录时不必背诵，重点是理解「为什么课程里不讲」。"
+        "正文练习采用证据充分的规则。附录讨论证据有限、尚无定论的用法，"
+        "第一节接续第 2 课的部分复数。阅读时区分有据的形式和待验证的解释。"
     ),
     "what-is-the-function-of-the-partitive-plural": (
         "对应第 2 课留的悬念。先讲 -li 的构形（含辅音同化、** 号表示错误形式、各格变化），"
-        "再讨论它的语义：早期研究者认为是「许多」，作者列举 Namárië、Treebeard 的问候语、"
-        "Markirya 等反例，倾向「某个子集 / some」，但结论仍是推测。"
+        "再讨论它的语义。早期曾解释为「许多」，但 Namárië、Treebeard 的问候语和 Markirya "
+        "等例子更符合「某个子集 / some」。这一解释仍是推测。"
         "读法：先分清「构形有据」与「功能未定」两层，别把推测当规则记。"
     ),
     "the-application-of-case-endings-including-t": (
         "围绕双数词尾 -u / -t 与含 -t- 的格词尾（属格 -to、与格 -nt 等）能否搭配使用。"
-        "作者从 Plotz Letter 出发提出一种历史演化的解释，并明确说明没有确定答案。"
+        "Plotz Letter 提供了一种历史演变的解释线索，搭配规则仍无定论。"
         "与第 3 课「双数」、后续各格章节对读。"
     ),
     "infinitives-with-prefixed-a": (
         "从《Markirya》里两处带前缀 a- 的不定式（ahosta、acúna）出发，讨论这个前缀的功能；"
-        "作者提到托尔金先写 na-、后改为 a-，涉及的动词是 A 词干 hosta-「聚集」与 cúna-「弯曲」。"
+        "手稿中的 na- 后来改为 a-。这两处的动词都是 A 词干，分别为 hosta-「聚集」和 cúna-「弯曲」。"
         "与正文不定式相关章节对读。"
     ),
     "elision-of-final-vowels": (
@@ -1407,7 +1422,7 @@ APPENDIX_GUIDES_ZH = {
     ),
     "stem-variation": (
         "承接第 3 课：加了词尾后词干有时会变，例如 talan「地板」的复数是 talami 而不是 **talani，"
-        "词干形式为 talam-。作者说明这类词干形式通常反映该词更古老的面貌。"
+        "词干形式为 talam-。这类词干通常保留较早的词形。"
     ),
     "vowel-variations": (
         "讨论加词尾时长元音变短（或反过来说，无词尾时变长）的现象："
@@ -1440,7 +1455,7 @@ def render_site_page(title: str, body: str, active: str, extra_head: str = "") -
   <div class="page-wrap page-site">
     {body}
   </div>
-  <script src="assets/js/site-pages.js"></script>
+  <script src="assets/js/site-pages.js?v={SITE_PAGES_V}"></script>
 </body>
 </html>"""
 
@@ -1547,9 +1562,8 @@ def render_keys_page(keys: dict) -> str:
     )
     body = (
         '<header class="site-hero site-hero--keys">'
-        '<h1>练习答案与作者说明</h1>'
-        '<p class="site-lead">作者说明 · 二十课答案</p></header>'
-        '<section class="site-intro"><h2>使用前必读（作者说明）</h2>'
+        '<h1>练习答案</h1></header>'
+        '<section class="site-intro"><h2>核对说明</h2>'
         '<div class="keys-preface-cols">'
         f'<div class="keys-preface-en original-body lesson-content font-quenya" lang="en">{preface}</div>'
         f'<div class="keys-preface-zh" lang="zh-CN"><p>{_esc(KEYS_PREFACE_ZH)}</p></div>'
@@ -1563,23 +1577,13 @@ def render_keys_page(keys: dict) -> str:
     return render_site_page("练习答案", body, "keys")
 
 
-def build_static_html():
+def build_static_html(refined: set[int]):
     catalog = json.loads((OUT / "catalog.json").read_text(encoding="utf-8"))
     keys = json.loads((OUT / "keys.json").read_text(encoding="utf-8"))
     vocab = json.loads((OUT / "vocabulary.json").read_text(encoding="utf-8"))
     appendix = json.loads((OUT / "appendix.json").read_text(encoding="utf-8"))
     lessons_dir = WEB / "lessons"
     lessons_dir.mkdir(parents=True, exist_ok=True)
-
-    refined: set[int] = set()
-    for n in range(1, RELEASED_LESSON_MAX + 1):
-        tp = OUT / "lessons" / f"lesson-{n:02d}-teaching.json"
-        if tp.exists():
-            try:
-                if int(json.loads(tp.read_text(encoding="utf-8")).get("schemaVersion", 1)) >= 2:
-                    refined.add(n)
-            except (ValueError, TypeError, json.JSONDecodeError):
-                pass
 
     (WEB / "index.html").write_text(render_index(catalog, refined), encoding="utf-8")
     (WEB / "vocabulary.html").write_text(render_vocabulary_page(vocab), encoding="utf-8")
@@ -1653,20 +1657,28 @@ def build_meta():
 
 
 def main():
-    import sys
+    from generate_lesson_assets import ensure_all, validate_lesson_sources
+    from verify import verify_pages
 
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from generate_lesson_assets import ensure_all  # noqa: WPS433
-
+    if shutil.which("textutil") is None:
+        raise SystemExit("重建需使用 macOS 的 textutil 转换 RTF。")
+    try:
+        refined = validate_lesson_sources(RELEASED_LESSON_MAX)
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
     OUT.mkdir(parents=True, exist_ok=True)
     build_lessons()
     build_keys()
     keys_data = json.loads((OUT / "keys.json").read_text(encoding="utf-8"))
-    ensure_all(RELEASED_LESSON_MAX, keys_data)
+    ensure_all(RELEASED_LESSON_MAX, keys_data, refined)
     build_vocab()
     build_appendix()
     build_meta()
-    build_static_html()
+    build_static_html(refined)
+    try:
+        verify_pages(ROOT)
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
     print(f"Built course data in {OUT}")
 
 

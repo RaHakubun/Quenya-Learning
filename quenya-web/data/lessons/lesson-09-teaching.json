@@ -9,7 +9,7 @@
     "能把否定动词与一个或两个不定式组合",
     "能写出主动分词并判断是否拉长（lálala、tírala、falastala）",
     "能说明分词为何不随数变化",
-    "能说明 itila 的两种解释与作者为何不推荐「无定时分词」",
+    "能说明 itila 的两种解释和「无定时分词」分析的局限",
     "能独立完成练习 A–P，对照答案核对，并把错题归到对应规则"
   ],
   "conceptMap": [
@@ -694,7 +694,7 @@
           "headZh": "stop／start 后用不定式",
           "bodyZh": "英语在 start、stop 后宁用 -ing（stopped singing）。昆雅大概仍用普通不定式：I nissi pustaner linda「女人们停止了唱歌」。",
           "en": "I think it is a fair guess that Quenya would use the normal infinitive in such cases as well",
-          "zh": "我想可以合理猜测昆雅在这些场合也用普通不定式。",
+          "zh": "在这些场合，昆雅语可能也使用普通不定式。",
           "exampleZh": "pustaner linda"
         }
       ],
@@ -702,7 +702,7 @@
         {
           "wrong": "给昆雅也造一个 -ing 形式来表示「停止唱歌」",
           "right": "用不定式：pustaner linda",
-          "whyZh": "原文明确说昆雅在这些场合也用普通不定式。"
+          "whyZh": "这些场合可用普通不定式。"
         }
       ],
       "recapZh": "stop／start 之后，昆雅用不定式而非 -ing。",
@@ -778,7 +778,7 @@
           "headZh": "「加 -i」是共时词尾还是原始形式",
           "bodyZh": "若 -i 是当代昆雅词尾，就会有另一个不定式 queti；若 quetë 代表原始 kweti，则只是历史来源。《Quendi and Eldar》里的 auciri、hóciri 后文又带连字符（auciri-），像是词干而非独立不定式。",
           "en": "we cannot be sure of anything, and must await the publication of more material",
-          "zh": "我们无法确定任何事，只能等更多材料出版。",
+          "zh": "无法确定任何事，只能等更多材料出版。",
           "exampleZh": "auciri／auciri-；hóciri／hóciri-"
         }
       ],
@@ -861,7 +861,7 @@
       "pitfalls": [
         {
           "wrong": "追问 ná 究竟是现在时还是无定时",
-          "right": "原文明确说不知道；这类细节留待第 20 课",
+          "right": "目前没有定论；这类细节留待第 20 课",
           "whyZh": "原文括号：Don't ask me if ná is the present tense or the aorist。"
         }
       ],
@@ -1017,7 +1017,7 @@
         {
           "en": "Nissi úvar ohtari",
           "zh": "女人不会是战士",
-          "whyZh": "将来时 úva + 复数 -r；作者顺手开了 Éowyn 的玩笑。"
+          "whyZh": "将来时 úva + 复数 -r；这一处旁及 Éowyn。"
         }
       ],
       "pitfalls": [
@@ -1538,13 +1538,13 @@
       "leadZh": "PM:363 的 itila 看似基本动词 it- 的分词，但托尔金把 it- 当词根，真正的动词是 ita-，分词应是 ítala。itila 也许是「无定时分词」。",
       "objectives": [
         "能说明 itila 的两种解释",
-        "能说出作者为何不推荐「无定时分词」系统"
+        "能说出「无定时分词」分析的证据局限"
       ],
       "rules": [
         {
           "id": "rule-itila",
           "headZh": "itila：特例还是无定时分词？",
-          "bodyZh": "PM:363 提到 itila「闪烁的」，看似基本动词 it- 的分词；但托尔金把 it- 称词根，真正的动词是 ita-（短 A 词干），分词应是 ítala。itila 不拉长（不是 **ítila）且插入连接元音 -i-，也许是无定时分词（对比 carila／cárala）。作者说这是推测，不推荐写作者采用；也许它只是古老形容词构形。",
+          "bodyZh": "PM:363 提到 itila「闪烁的」，看似基本动词 it- 的分词；但托尔金把 it- 称词根，真正的动词是 ita-（短 A 词干），分词应是 ítala。itila 不拉长（不是 **ítila）且插入连接元音 -i-，也许是无定时分词（对比 carila／cárala）。这是推测，不推荐书写者采用；也许它只是古老形容词构形。",
           "en": "one may wonder if itila is an aorist participle",
           "zh": "人们不禁要想 itila 是否是无定时分词。",
           "exampleZh": "itila；ítala；carila／cárala"
@@ -1553,7 +1553,7 @@
       "pitfalls": [
         {
           "wrong": "断言昆雅有「无定时分词」系统",
-          "right": "只是推测；作者明确不推荐",
+          "right": "只是推测；不建议采用",
           "whyZh": "原文：this is speculative, and I cannot recommend such a system to writers。"
         }
       ],
@@ -1636,7 +1636,7 @@
           "headZh": "分词带宾语（推测）",
           "bodyZh": "虽无实例，必须假定主动分词可带宾语：Nauco tírala Elda「一个看着精灵的矮人」。",
           "en": "we must assume that it is possible, e.g. Nauco tírala Elda",
-          "zh": "我们必须假定这可行，如 Nauco tírala Elda。",
+          "zh": "必须假定这可行，如 Nauco tírala Elda。",
           "exampleZh": "Nauco tírala Elda"
         }
       ],
