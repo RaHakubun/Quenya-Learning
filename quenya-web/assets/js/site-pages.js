@@ -8,7 +8,7 @@
   var listCounts = Array.prototype.slice.call(document.querySelectorAll(".list-count"));
 
   function norm(s) {
-    return (s || "").toLowerCase().trim();
+    return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
   }
 
   function apply() {

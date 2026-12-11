@@ -549,13 +549,13 @@
     {
      "wrong": "写成 sina vanda",
      "right": "Cirion 的誓言作 vanda sina（名词在前）",
-     "whyZh": "原文明确指出昆雅词序是 oath this，且练习一律采用这个语序。"
+     "whyZh": "昆雅语序是 oath this，本课练习统一采用这一语序。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "一个词撑起一节",
-     "bodyZh": "整个指示词系统的讨论都从 vanda sina 这两个词出发。作者的做法是：先钉住唯一可证的例子，再由此外推其余。读这一节要记住这个次序。"
+     "bodyZh": "整个指示词系统的讨论都从 vanda sina 这两个词出发。本课采用的做法是：先钉住唯一可证的例子，再由此外推其余。读这一节要记住这个次序。"
     }
    ],
    "recapZh": "vanda sina；词序「名词＋指示词」。",
@@ -596,7 +596,7 @@
      "headZh": "取舍",
      "bodyZh": "《词源》TA 条把昆雅实际的「that」给作 tana，与 sina 完美对应，故本书用 tana。",
      "en": "we will here use tana rather than tanya as the word for \"that\"",
-     "zh": "我们这里用 tana 而非 tanya 作「that」。",
+     "zh": "本课采用 tana，不用 tanya 作「that」。",
      "exampleZh": "tana"
     },
     {
@@ -625,7 +625,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么换词",
-     "bodyZh": "不是因为 tanya 错了，而是因为 tana 与 sina 构成整齐的 -na 对。作者选词的标准是「系统一致性」，这在全书反复出现。"
+     "bodyZh": "不是因为 tanya 错了，而是因为 tana 与 sina 构成整齐的 -na 对。本课选词时优先采用与这一语法体系一致的形式。"
     }
    ],
    "recapZh": "tana（不用 tanya）；vanda tana、vendë tana。",
@@ -701,7 +701,7 @@
    "sectionId": "dem-degree",
    "sourceSectionId": "quenya-demonstratives",
    "titleZh": "05 · 三种远近？一个未证的理论",
-   "leadZh": "有些语言区分三度远近：近说话者、近听者、离两者皆远。作者猜测 tana 对 enta 可能如此，但明说证据不足。",
+   "leadZh": "有些语言区分三度远近：近说话者、近听者、离两者皆远。推测 tana 对 enta 可能如此，但明说证据不足。",
    "objectives": [
     "知道三度远近的假设",
     "知道这个假设未证"
@@ -740,14 +740,14 @@
    "pitfalls": [
     {
      "wrong": "把「tana＝近听者、enta＝远离双方」当定论",
-     "right": "这只是作者的猜测",
+     "right": "这只是推测",
      "whyZh": "原文用 little or no evidence 明确标注了证据强度。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "如何读「假设段」",
-     "bodyZh": "这一段大半是推测，但作者把「可确定」与「不可确定」分得很清：enta 含「那边」义可确定，三度对立不可确定。读原文时要抓住这个分界。"
+     "bodyZh": "enta 含「那边」义有据，三度对立仍是推测。读原文时要抓住这个分界。"
     }
    ],
    "recapZh": "三度远近属假设；enta 的「那边」义可确定。",
@@ -842,7 +842,7 @@
      "headZh": "无证",
      "bodyZh": "these／those 没有可证的昆雅形式。",
      "en": "we have no attested Quenya forms",
-     "zh": "我们没有可证的（复数）形式。"
+     "zh": "复数形式尚无直接例证。"
     },
     {
      "id": "r-dm20",
@@ -869,7 +869,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么敢外推",
-     "bodyZh": "依据有两条：词形像形容词，且 enta 被明确称作形容词。作者把推理链摆出来，读者可以自己判断强弱。"
+     "bodyZh": "依据有两条：词形像形容词，且 enta 被明确称作形容词。分别检查推断的文献依据和类推步骤。"
     }
    ],
    "recapZh": "复数：sinë、tanë、entë、yanë。",
@@ -1073,7 +1073,7 @@
    "closeReadingZh": [
     {
      "headZh": "两种解释并存",
-     "bodyZh": "sin 可作「this」也可作「thus」，作者不裁决，只把两种可能都摆出来。这种处理方式在本课出现多次。"
+     "bodyZh": "sin 可作「this」也可作「thus」，两种解释均可能，尚无定论。这种处理方式在本课出现多次。"
     }
    ],
    "recapZh": "sin（this?／thus?）、ta（that 独立式）；练习只用定语用法。",
@@ -1119,7 +1119,7 @@
    "closeReadingZh": [
     {
      "headZh": "本节的两条线",
-     "bodyZh": "一条是「可以加在末词」（Cirion 的誓言、Markirya 的 isilmë 系列），一条是「也可以加在名词」（rámainen elvië、ondolissë mornë）。两条并存，作者最后说这不是硬性规则。"
+     "bodyZh": "一条是「可以加在末词」（Cirion 的誓言、Markirya 的 isilmë 系列），一条是「也可以加在名词」（rámainen elvië、ondolissë mornë）。两种形式并存，无法归纳出硬性规则。"
     }
    ],
    "recapZh": "格词尾可加在短语末词。",
@@ -1290,13 +1290,13 @@
     {
      "wrong": "写成 Elendilenna Voronda",
      "right": "Elendil Vorondanna",
-     "whyZh": "原文说 the last word of the phrase receiving the case ending。"
+     "whyZh": "格词尾加在短语的末词上。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "可证与类推",
-     "bodyZh": "Elendilenna 可证，Elendil Vorondanna 是类推。作者用 apparently 标出了这个差别。"
+     "bodyZh": "Elendilenna 可证，Elendil Vorondanna 是类推。apparently 表明这一差别尚未证实。"
     }
    ],
    "recapZh": "Elendilenna／Elendil Vorondanna。",
@@ -1318,7 +1318,7 @@
    "sectionId": "lw-common",
    "sourceSectionId": "inflecting-the-quot-last-declinable-word-quot",
    "titleZh": "15 · 普通名词也适用吗：mallë téra",
-   "leadZh": "不止专名。mallë téra「a straight road」（LR:47）也可带格词尾，但加在哪一个词上？作者说两种都可以。",
+   "leadZh": "不止专名。mallë téra「a straight road」（LR:47）也可带格词尾，但加在哪一个词上？两种都可以。",
    "objectives": [
     "知道普通名词也适用",
     "知道两种加法的自由"
@@ -1405,7 +1405,7 @@
    "closeReadingZh": [
     {
      "headZh": "一组三例的意义",
-     "bodyZh": "三个例子结构完全相同，只换分词。这种「同构三连」是作者展示规则最常用的手法——规则清楚到可以预测第三个。"
+     "bodyZh": "三个例子结构完全相同，只换分词。前两个例子采用同一构形规则，可据此推导第三个形式。"
     }
    ],
    "recapZh": "isilmë ＋ ilcala／pícala／lantala。",
@@ -1462,7 +1462,7 @@
     {
      "wrong": "写成 isilmessë ilcala",
      "right": "isilmë ilcalassë（词尾在末词）",
-     "whyZh": "原文说三个短语都是 by attaching the locative ending to the last word。"
+     "whyZh": "三个短语都把位格词尾加在末词上。"
     }
    ],
    "closeReadingZh": [
@@ -1510,7 +1510,7 @@
     {
      "wrong": "把诗意译法当成另一种语法结构",
      "right": "它只是英译的文体选择，昆雅结构不变",
-     "whyZh": "原文称之为 more poetic translation，说的是译法而非语法。"
+     "whyZh": "这里的 more poetic translation 指更有诗意的译法，语法结构相同。"
     }
    ],
    "closeReadingZh": [
@@ -1749,7 +1749,7 @@
     {
      "wrong": "以为 elvië 是单数",
      "right": "它是 elvëa 的复数",
-     "whyZh": "原文明确说 elvië、mornë 是复数，以与复数名词一致。"
+     "whyZh": "elvië、mornë 都是复数形式，与复数名词一致。"
     }
    ],
    "closeReadingZh": [
@@ -1879,7 +1879,7 @@
     {
      "wrong": "写成 Namna Finwëo Míriello",
      "right": "精简版只变末名：Namna Finwë Míriello",
-     "whyZh": "原文说「full」构造才会是 Namna Finwëo ar Míriello。"
+     "whyZh": "完整构形式为 Namna Finwëo ar Míriello。"
     }
    ],
    "closeReadingZh": [
@@ -1940,7 +1940,7 @@
    "closeReadingZh": [
     {
      "headZh": "稳妥优先",
-     "bodyZh": "作者在两种都可的地方，给出了「最稳妥」的建议。这是全书对学习者最实用的一类提示：不确定时选哪条路。"
+     "bodyZh": "两种构形都可能，证据较充分的形式可优先采用。这是全书对学习者最实用的一类提示：不确定时选哪条路。"
     }
    ],
    "recapZh": "vanda sinanen；复数用 vandainen sinë。",
@@ -2208,7 +2208,7 @@
    "closeReadingZh": [
     {
      "headZh": "证据的方向",
-     "bodyZh": "通常我们从词源推形式，这里反过来：从复数 urqui 推出原始 urku。这种「以形式证词源」的推理在全书很常见。"
+     "bodyZh": "通常可以根据词源推测形式，这里可反过来推：从复数 urqui 推出原始 urku。这种「以形式证词源」的推理在全书很常见。"
     }
    ],
    "recapZh": "urco／urqui（urcu-）。",
@@ -2263,8 +2263,8 @@
    "pitfalls": [
     {
      "wrong": "把 lanqui 当确定形式",
-     "right": "原文说 we have no explicit information to this effect",
-     "whyZh": "作者用 It is entirely possible 标明这是推测。"
+     "right": "目前缺少直接证据",
+     "whyZh": "It is entirely possible 标明这只是推测。"
     }
    ],
    "closeReadingZh": [
@@ -2292,7 +2292,7 @@
    "sectionId": "u-ranco",
    "sourceSectionId": "u-stem-nouns",
    "titleZh": "31 · ranco「臂」：双数的两难",
-   "leadZh": "ranco 词干 rancu-，复数 ranqui。双数该作 rancu 还是 rancut？作者说加代词词尾时必须用 -t。",
+   "leadZh": "ranco 词干 rancu-，复数 ranqui。双数该作 rancu 还是 rancut？加代词词尾时必须用 -t。",
    "objectives": [
     "能写 ranqui、rancunya、rancunyat",
     "知道双数 -u 与 -t 的两难"
@@ -2309,9 +2309,9 @@
     {
      "id": "r-u20",
      "headZh": "双数两难",
-     "bodyZh": "双数该作 rancu（双数词尾 -u）还是 rancut（u 词干＋双数 -t）？作者不给答案。",
+     "bodyZh": "双数该作 rancu（双数词尾 -u）还是 rancut（u 词干＋双数 -t）？两种形式都缺乏足够证据。",
      "en": "whether the dual form of ranco would be rancu",
-     "zh": "我们或会想双数该作 rancu 还是 rancut。"
+     "zh": "可以考虑双数该作 rancu 还是 rancut。"
     },
     {
      "id": "r-u21",
@@ -2449,7 +2449,7 @@
    "closeReadingZh": [
     {
      "headZh": "类比的边界",
-     "bodyZh": "curo 没有 -co／-go，故 -wi 复数是否适用并不确定。作者用问句而不给答案，正是承认类比有边界。"
+     "bodyZh": "curo 没有 -co／-go，故 -wi 复数是否适用并不确定。类推在此缺少实证，暂不确立规则。"
     }
    ],
    "recapZh": "curo／curu-；Curumo；curwi（推测）。",
@@ -2496,14 +2496,14 @@
     {
      "id": "r-u29",
      "headZh": "反证",
-     "bodyZh": "同一出处的形容词 ruscuitë「foxy」里并没有 cui > cwi 的变化；我们看不到 **rusquitë。",
+     "bodyZh": "同一出处的形容词 ruscuitë「foxy」里并没有 cui > cwi 的变化；**rusquitë 没有文献例证。",
      "en": "**rusquitë",
      "zh": "（未出现的）rusquitë。"
     },
     {
      "id": "r-u30",
      "headZh": "存疑",
-     "bodyZh": "既然有 ruscuitë，也许该作 ruscuiva、ruscuinen 而非 rusquiva、rusquinen？作者说无法知道，且不为此设练习。",
+     "bodyZh": "既然有 ruscuitë，也许该作 ruscuiva、ruscuinen 而非 rusquiva、rusquinen？无法知道，且不为此设练习。",
      "en": "I will not construct any exercises involving the plural form of the possessive and instrumental cases",
      "zh": "我不会设计涉及所有格与工具格复数形式的练习。"
     }
@@ -2518,7 +2518,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个词毁掉两个推论",
-     "bodyZh": "ruscuitë 一个形式就让两个类推失效。作者的应对不是强行调和，而是标注存疑并排除出练习范围——这是本书最可靠的处理方式。"
+     "bodyZh": "ruscuitë 一个形式就让两个类推失效。这里的证据尚有矛盾，本课练习暂不采用。"
     }
    ],
    "recapZh": "rusquin／rusquion；rusquiva 与 ruscuitë 冲突，存疑。",
@@ -2764,7 +2764,7 @@
     {
      "id": "r-or9",
      "headZh": "出处",
-     "bodyZh": "此表依据托尔金六十年代末所写、刊于 VT42:24-27 的 Eldarin 数词记述（另见 30-31 页编者注）。",
+     "bodyZh": "此表依据托尔金六十年代末所写、刊于 VT42:24-27 的 Eldarin 数词记述（另见 30-31 页校注）。",
      "en": "published in VT42:24-27",
      "zh": "刊于 VT42:24-27。"
     },
@@ -2843,13 +2843,13 @@
     {
      "wrong": "以为 nelya 已废弃",
      "right": "它仍可用，neldëa 只是更透明的替代",
-     "whyZh": "原文特意说明没说 neldëa 完全取代 nelya。"
+     "whyZh": "尚不能确定 neldëa 是否完全取代 nelya。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "「early replaced」的分量",
-     "bodyZh": "attëa 是明确取代，neldëa 只是「也可」。作者对这两个词的措辞差别，正是证据强度的差别。"
+     "bodyZh": "attëa 是明确取代，neldëa 只是「也可」。这两个词的证据强度不同。"
     }
    ],
    "recapZh": "attëa（取代 atya）；neldëa（与 nelya 并存）。",
@@ -2888,7 +2888,7 @@
     {
      "id": "r-or15",
      "headZh": "词根的执着",
-     "bodyZh": "与「十」有关的词根 KAY- 似乎在托尔金想象中萦绕至少三十年，故作者不愿仅因一份晚期手稿的分歧就抛弃它。",
+     "bodyZh": "与「十」有关的词根 KAY- 似乎在托尔金想象中萦绕至少三十年，一份晚期手稿的分歧不足以否定这个词根。",
      "en": "A root KAY- having to do with the number \"ten\" seems to have haunted Tolkien's imagination for at least thirty years",
      "zh": "词根 KAY- 似乎在托尔金想象中萦绕至少三十年。"
     },
@@ -2910,7 +2910,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者为何不裁决",
+     "headZh": "两种解释的证据限度",
      "bodyZh": "他明说「这里不是讨论哪些形式有效或正典的地方」。这是全书对「正典问题」的一贯态度：描述分歧，不代替读者裁决。"
     }
    ],
@@ -2933,7 +2933,7 @@
    "sectionId": "ord-next",
    "sourceSectionId": "ordinals",
    "titleZh": "41 · 接下来三课",
-   "leadZh": "作者预告：接下来三课将逐一梳理可证的序数词，从「第四」cantëa 开始。",
+   "leadZh": "接下来三课学习有文献例证的序数词，先从 cantëa「第四」开始。",
    "objectives": [
     "知道后续课程安排",
     "知道 cantëa 是起点"
@@ -2951,7 +2951,7 @@
     {
      "wrong": "以为本课已讲完序数",
      "right": "本课只讲规则与四到九，其余在 18–20 课",
-     "whyZh": "原文明确说 Over the next three lessons。"
+     "whyZh": "接下来三课会继续学习序数词。"
     }
    ],
    "closeReadingZh": [
@@ -2988,7 +2988,7 @@
     "能复述 -ëa 序数规则"
    ],
    "summaryEn": "Summary of Lesson Seventeen: Quenya demonstratives include sina \"this\", tana \"that\" (one early source also has tanya), enta \"that (yonder)\" (apparently with emphasis on spatial position, though it may also refer to something that lies in the future) and yana \"that (former)\" (of time used of something that lies in the past, the opposite of enta). It may be assumed that the corresponding plural forms (the words for \"these\" and \"those\") end in -ë rather than -a, since these demonstratives probably behave like adjectives. Demonstratives are, or may be, placed after the noun they connect with; Cirion's Oath has vanda sina for \"this oath\" (we cannot know whether the English-style word order sina vanda would be equally valid, and the word order observed in Cirion's Oath is consistently employed in the exercises below). – Where there are several declinable words in a phrase, as when a noun is followed by an attributive adjective (or participle) describing it, a case ending may be added to the last word of the phrase. The noun itself, if not singular, would receive only the simplest endings for number (the endings normally associated with the nominative case, like -i or -r in the plural): The case ending that follows later in the phrase would still determine what case the entire phrase is. – U-stem nouns originally ended in the vowel -u, which in Quenya has become -o when the word occurs without endings, but where not final, the vowel remains -u-. Thus a word like ango \"snake\" appears as angu- in a compound (e.g. angulócë \"snake-dragon\"), and no doubt also before endings for pronoun or case (e.g. angulya \"your snake\", or allative angunna \"to a snake\"). The nominative plural of U-stem nouns is formed with the ending -i (rather than -r), and at least where the noun happens to end in -go or -co, the final vowel representing an older u turns into w before the plural ending. Thus the nominative plural of ango, angu- is angwi, and the plural of ranco, rancu- is ranqui (this spelling representing rancwi). These special plurals may also be reflected in the other cases that have plural case endings involving the vowel i, certainly the genitive plural (angwion, ranquion) and dative plural (angwin, ranquin). – The ordinal numbers from \"fourth\" to \"ninth\" are formed by replacing the final vowel of the corresponding cardinal number with -ëa, e.g. cantëa \"fourth\" from canta \"four\". Even the ordinals (t)atya \"second\" and nelya \"third\" may be replaced by attëa, neldëa (cf. the cardinals atta \"two\", neldë \"three\").",
-   "summaryZh": "第十七课小结：昆雅指示词包括 sina「this」、tana「that」（一份早期材料也作 tanya）、enta「that (yonder)」（显然侧重空间位置，但也可能指位于未来的事物）与 yana「that (former)」（时间上用于位于过去的事物，与 enta 相反）。可以假定相应复数形式（「these」「those」）以 -ë 而非 -a 结尾，因为这些指示词大概像形容词一样变化。指示词置于（或可置于）其所连名词之后；Cirion 的誓言有 vanda sina「this oath」（我们无法知道英语式词序 sina vanda 是否同样有效，而练习一律采用 Cirion 的誓言所见词序）。——短语中有几个可变化词时，如名词后跟修饰它的定语形容词（或分词），格词尾可加在短语末词上。名词本身若非单数，只接最简单的数词尾（通常与主格相联的词尾，如复数 -i 或 -r）：短语后部随之而来的格词尾仍决定整个短语属何格。——U 词干名词原以元音 -u 结尾，在昆雅中该词不带词尾时变成 -o，但非词末时元音仍为 -u-。故 ango「snake」这样的词在复合词中作 angu-（如 angulócë），在代词或格词尾前无疑也如此（如 angulya、向格 angunna）。U 词干名词的主格复数用词尾 -i（而非 -r），至少当名词恰以 -go 或 -co 结尾时，代表较早 u 的末元音在复数词尾前变成 w。故 ango、angu- 的主格复数是 angwi，ranco、rancu- 的复数是 ranqui（此拼法代表 rancwi）。这些特殊复数也会反映在其他含元音 i 的复数格词尾上，确定的是属格复数（angwion、ranquion）与与格复数（angwin、ranquin）。——「fourth」到「ninth」的序数词由把相应基数词的末元音换成 -ëa 构成，如 cantëa 来自 canta。连 (t)atya「second」与 nelya「third」也可能被 attëa、neldëa 取代（参基数 atta、neldë）。",
+   "summaryZh": "第十七课小结：昆雅指示词包括 sina「this」、tana「that」（一份早期材料也作 tanya）、enta「that (yonder)」（显然侧重空间位置，但也可能指位于未来的事物）与 yana「that (former)」（时间上用于位于过去的事物，与 enta 相反）。可以假定相应复数形式（「these」「those」）以 -ë 而非 -a 结尾，因为这些指示词大概像形容词一样变化。指示词置于（或可置于）其所连名词之后；Cirion 的誓言有 vanda sina「this oath」（无法知道英语式词序 sina vanda 是否同样有效，而练习一律采用 Cirion 的誓言所见词序）。——短语中有几个可变化词时，如名词后跟修饰它的定语形容词（或分词），格词尾可加在短语末词上。名词本身若非单数，只接最简单的数词尾（通常与主格相联的词尾，如复数 -i 或 -r）：短语后部随之而来的格词尾仍决定整个短语属何格。——U 词干名词原以元音 -u 结尾，在昆雅中该词不带词尾时变成 -o，但非词末时元音仍为 -u-。故 ango「snake」这样的词在复合词中作 angu-（如 angulócë），在代词或格词尾前无疑也如此（如 angulya、向格 angunna）。U 词干名词的主格复数用词尾 -i（而非 -r），至少当名词恰以 -go 或 -co 结尾时，代表较早 u 的末元音在复数词尾前变成 w。故 ango、angu- 的主格复数是 angwi，ranco、rancu- 的复数是 ranqui（此拼法代表 rancwi）。这些特殊复数也会反映在其他含元音 i 的复数格词尾上，确定的是属格复数（angwion、ranquion）与与格复数（angwin、ranquin）。——「fourth」到「ninth」的序数词由把相应基数词的末元音换成 -ëa 构成，如 cantëa 来自 canta。连 (t)atya「second」与 nelya「third」也可能被 attëa、neldëa 取代（参基数 atta、neldë）。",
    "formulaZh": [
     "指示词：sina（这）、tana（那）、enta（那边那／未来那）、yana（从前那）；位置在名词之后。",
     "指示词复数：-a → -ë（sinë、tanë、entë、yanë）；名词同时变复数（vandar sinë、nissi tanë）。",
@@ -3062,7 +3062,7 @@
     {
      "wrong": "I 题写成 tana Nauco",
      "right": "Nauco tana",
-     "whyZh": "原文说 the word order observed in Cirion's Oath is consistently employed in the exercises below。"
+     "whyZh": "本课练习采用 Cirion 誓词中的词序。"
     }
    ],
    "closeReadingZh": [

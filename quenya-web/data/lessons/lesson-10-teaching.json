@@ -244,7 +244,7 @@
   },
   {
    "step": 5,
-   "labelZh": "-n 形容词：三种推法，作者自己也拿不准",
+   "labelZh": "-n 形容词：三种推法，目前尚不能确定",
    "sectionId": "adv-n"
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "step": 8,
-   "labelZh": "副词随数变化吗？作者说「大概不」",
+   "labelZh": "副词随数变化吗？「大概不」",
    "sectionId": "adv-number"
   },
   {
@@ -399,7 +399,7 @@
   },
   {
    "step": 36,
-   "labelZh": "被动分词随数变化吗？作者说「大概要」",
+   "labelZh": "被动分词随数变化吗？大概需要」",
    "sectionId": "pp-number"
   },
   {
@@ -512,7 +512,7 @@
    "leadZh": "sí「现在」、英语 now 都无法再分析，是「基本」副词；swiftly 则由 swift + -ly 派生。英语的副词制造机是 -ly，昆雅如果能找到对应词尾，就能自己造副词。",
    "objectives": [
     "能区分基本副词与派生副词",
-    "能说明为什么作者要去找昆雅的副词词尾"
+    "能说明为什么需要辨认真正的昆雅副词词尾"
    ],
    "rules": [
     {
@@ -541,7 +541,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "为什么作者在意「有没有 -ly 对应物」",
+     "headZh": "昆雅语怎样构成相当于英语 -ly 的副词",
      "bodyZh": "托尔金明确认定为副词的词只有寥寥几个，形容词却很多。若能确定一个能产的副词词尾，学习者就能自己造副词，而不必每句都去语料里找有据形式——这正是下一节 -vë 的意义。"
     }
    ],
@@ -585,7 +585,7 @@
     {
      "id": "rule-ve-not-limitless",
      "headZh": "-vë 不是万能的",
-     "bodyZh": "作者说这类构词大体可信，但 -vë 的适用范围未必真的没有边界。mára「好」若加 -vë 成 máravë「好地」，可能像英语 goodly 一样怪；早期词表另有基本副词 vandë「好」（QL:99），但它在 LotR 风格昆雅里是否仍有效无人能说。",
+     "bodyZh": "这类构词大体可信，但 -vë 的适用范围未必真的没有边界。mára「好」若加 -vë 成 máravë「好地」，可能像英语 goodly 一样怪；早期词表另有基本副词 vandë「好」（QL:99），但它在 LotR 风格昆雅里是否仍有效无人能说。",
      "en": "though the potential application of the ending -vë may not be literally limitless",
      "zh": "不过 -vë 的潜在适用范围未必真的没有边界。",
      "exampleZh": "mára → máravë（可疑）；vandë「好」（早期）"
@@ -638,7 +638,7 @@
      "headZh": "-ë 形容词：词尾前恢复 -i",
      "bodyZh": "-ë 形容词几乎都来自原始精灵语的 -i 形式，这个元音在词尾或复合词中保持不变（morë 对 Moriquendi）。因此加副词词尾 -vë 时也应保留原音质：morë → morivë。",
      "en": "We must assume that the original quality of the vowel would also be preferred before the adverbial ending -vë",
-     "zh": "我们必须假定这个元音原本的性质在副词词尾 -vë 前也会优先保留。",
+     "zh": "必须假定这个元音原本的性质在副词词尾 -vë 前也会优先保留。",
      "exampleZh": "morë → morivë（不是 morevë）"
     },
     {
@@ -685,11 +685,11 @@
   {
    "sectionId": "adv-n",
    "sourceSectionId": "adverbs",
-   "titleZh": "05 · -n 形容词：三种推法，作者自己也拿不准",
-   "leadZh": "melin「亲爱的」加 -vë 有三条路：melinvë（直接加）、melimbë（按 ve < be 音变）、melinavë（按 -ina 缩短说）。作者的建议很实用：绕开 melin，改用同义的 melda、moina。",
+   "titleZh": "05 · -n 形容词：三种推法，目前尚不能确定",
+   "leadZh": "melin「亲爱的」加 -vë 有三条路：melinvë（直接加）、melimbë（按 ve < be 音变）、melinavë（按 -ina 缩短说）。改用同义词 melda 或 moina，以避开 melin 的构形疑问。",
    "objectives": [
     "能列出 -n 形容词加 -vë 的三种可能",
-    "能说明作者为什么建议换词"
+    "能说明替换同义词能避开什么构形疑问"
    ],
    "rules": [
     {
@@ -703,9 +703,9 @@
     {
      "id": "rule-n-avoid",
      "headZh": "实用建议：换同义词",
-     "bodyZh": "既然三条路都只是推测，作者干脆建议不用 melin，改用同样表「亲爱的」的 melda 或 moina——这两个直接加 -vë 就得 meldavë、moinavë。",
+     "bodyZh": "既然三条路都只是推测，可避开 melin，改用同样表「亲爱的」的 melda 或 moina——这两个直接加 -vë 就得 meldavë、moinavë。",
      "en": "I'd say, forget about melin and start from melda or moina instead",
-     "zh": "作者说：别管 melin 了，改用 melda 或 moina 吧。",
+     "zh": "别管 melin 了，改用 melda 或 moina 吧。",
      "exampleZh": "melda → meldavë；moina → moinavë"
     }
    ],
@@ -719,7 +719,7 @@
    "closeReadingZh": [
     {
      "headZh": "这一节的方法论价值",
-     "bodyZh": "三种推法各自都有音系或构词上的依据，谁也压不倒谁。作者的处理不是硬选一个，而是「避开不确定的词」。这套态度在本课后面（A 词干不定式、-l 结尾分词）会反复出现：能绕开就不硬造。"
+     "bodyZh": "三种推法各自都有音系或构词上的依据，谁也压不倒谁。本课的做法不是硬选一个，而是「避开不确定的词」。这套态度在本课后面（A 词干不定式、-l 结尾分词）会反复出现：能绕开就不硬造。"
     }
    ],
    "recapZh": "-n 形容词加 -vë 无定论；实用做法是换用 melda／moina。",
@@ -729,7 +729,7 @@
      "aZh": "melinvë、melimbë、melinavë。"
     },
     {
-     "qZh": "作者推荐怎么处理？",
+     "qZh": "建议怎么处理？",
      "aZh": "改用 melda 或 moina，得 meldavë／moinavë。"
     }
    ],
@@ -804,7 +804,7 @@
    "sectionId": "adv-o",
    "sourceSectionId": "adverbs",
    "titleZh": "07 · 早期 -o 副词：ando、ento、rato、voro",
-   "leadZh": "早期资料里副词用 -o：ando「长久」对 anda。到《魔戒》时期 -o 是否仍有效不明；作者的做法是：造新副词只用 -vë，但有据的 ento、rato、voro 不要去改。",
+   "leadZh": "早期资料里副词用 -o：ando「长久」对 anda。到《魔戒》时期 -o 是否仍有效不明；本课采用的做法是：造新副词只用 -vë，但有据的 ento、rato、voro 不要去改。",
    "objectives": [
     "能举出 -o 副词的有据例子",
     "能说明 -o 与 -vë 是替代关系而非并存"
@@ -823,15 +823,15 @@
      "headZh": "-o 在 LotR 风格里是否有效：不知道",
      "bodyZh": "可能 -o 仍可造副词（tulco「坚定地」对 tulcavë），也可能托尔金到《魔戒》时期已废弃 -o，用 -vë 取而代之（把 ando 改成 andavë）。两种读法都说得通。",
      "en": "We cannot know whether -o is still a valid adverbial ending in LotR-style Quenya.",
-     "zh": "我们无法知道 -o 在 LotR 风格昆雅里是否仍是有效的副词词尾。",
+     "zh": "无法知道 -o 在 LotR 风格昆雅里是否仍是有效的副词词尾。",
      "exampleZh": "tulco（?）对 tulcavë"
     },
     {
      "id": "rule-o-practice",
      "headZh": "实践：新造用 -vë，旧词不动",
-     "bodyZh": "作者建议由形容词造副词时用较安全的 -vë；本课练习也只用 -vë。但不要改动有据的 ento、rato、voro（写成 ?entavë 之类）。",
+     "bodyZh": "建议由形容词造副词时用较安全的 -vë；本课练习也只用 -vë。但不要改动有据的 ento、rato、voro（写成 ?entavë 之类）。",
      "en": "I would recommend using the \"safe\" (or at least safer) ending -vë instead",
-     "zh": "作者建议改用「安全」（至少更安全）的词尾 -vë。",
+     "zh": "建议改用「安全」（至少更安全）的词尾 -vë。",
      "exampleZh": "ento、rato、voro 保持原样"
     }
    ],
@@ -850,7 +850,7 @@
    "closeReadingZh": [
     {
      "headZh": "-o 与 -vë 是「替代」还是「并存」",
-     "bodyZh": "关键在 ando／andavë 这一对：同一个形容词、同一个意义，两种词尾。作者倾向认为托尔金后来用 -vë 替换了 -o，而不是让两者分工。这解释了为什么 LotR 里只见 andavë，而 -o 副词集中在早期文本。"
+     "bodyZh": "关键在 ando／andavë 这一对：同一个形容词、同一个意义，两种词尾。较可能的解释是认为托尔金后来用 -vë 替换了 -o，而不是让两者分工。这解释了为什么 LotR 里只见 andavë，而 -o 副词集中在早期文本。"
     }
    ],
    "recapZh": "-o 是早期副词词尾（ando、ento、rato、voro）；新造副词用 -vë，有据旧词不改。",
@@ -877,17 +877,17 @@
   {
    "sectionId": "adv-number",
    "sourceSectionId": "adverbs",
-   "titleZh": "08 · 副词随数变化吗？作者说「大概不」",
-   "leadZh": "有人提出 andavë 是复数副词，单数该作 andava，并与动词的数一致。作者认为这是百分之百的假设，更可能 -vë 形式固定不变。",
+   "titleZh": "08 · 副词随数变化吗？「大概不」",
+   "leadZh": "有人提出 andavë 是复数副词，单数该作 andava，并与动词的数一致。这一分析完全出于假设，-vë 更可能固定不变。",
    "objectives": [
     "能复述「副词随数变化」的假说及其依据",
-    "能说明作者为何不接受它"
+    "能说明现有资料为什么不支持这一分析"
    ],
    "rules": [
     {
      "id": "rule-adv-number",
      "headZh": "-vë 大概不变",
-     "bodyZh": "假说：andavë 是复数副词，与复数动词 laituvalmet 一致；单数应是 -va（i nér lendë andava 对 i neri lender andavë）。但 -va 完全无据，作者倾向认为 -vë 不变，与介词 ve 有关。",
+     "bodyZh": "假说：andavë 是复数副词，与复数动词 laituvalmet 一致；单数应是 -va（i nér lendë andava 对 i neri lender andavë）。但 -va 完全无据，较可能的解释是认为 -vë 不变，与介词 ve 有关。",
      "en": "But this is 100 % hypothetical.",
      "zh": "但这百分之百是假设。",
      "exampleZh": "i nér lendë andava（?）对 i neri lender andavë"
@@ -897,13 +897,13 @@
     {
      "wrong": "按动词单复数去改副词词尾",
      "right": "副词词尾 -vë 视为不变",
-     "whyZh": "原文说 -va 完全无据，且作者倾向没有这种变化。"
+     "whyZh": "-va 没有文献例证，这种变化未必存在。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "假说从哪里来",
-     "bodyZh": "唯一诱因是 andavë 恰好出现在复数主语的句子里。但同一句里 andavë 修饰的是「赞美」这个动作的持续时间，与主语是单是复没有必然关系；加上 -va 毫无旁证，所以作者把它归入「不能排除但不必采用」。"
+     "bodyZh": "唯一诱因是 andavë 恰好出现在复数主语的句子里。但同一句里 andavë 修饰的是「赞美」这个动作的持续时间，与主语是单是复没有必然关系；加上 -va 毫无旁证，因此尚不能排除这种形式，练习也暂不采用。"
     }
    ],
    "recapZh": "副词不随数变化；-vë 形式固定。",
@@ -913,7 +913,7 @@
      "aZh": "andavë 出现在复数主语的句子里。"
     },
     {
-     "qZh": "作者接受这个假说吗？",
+     "qZh": "哪些证据支持或削弱这一假说？",
      "aZh": "不接受，认为 -vë 不变。"
     }
    ],
@@ -956,7 +956,7 @@
      "headZh": "基本副词清单",
      "bodyZh": "aqua「完全」、sí「现在」、amba「向上」、háya「在远处」（第三纪或读 haiya）、oi「永远」等，都不由其他词类派生。",
      "en": "Finally we have what I have already called \"basic adverbs\", not derived from any other part of speech.",
-     "zh": "最后是作者称为「基本副词」的那一类，不由任何其他词类派生。",
+     "zh": "最后一类是基本副词，不由任何其他词类派生。",
      "exampleZh": "aqua、sí、amba、háya、oi"
     }
    ],
@@ -1057,7 +1057,7 @@
    "sectionId": "pron-nte",
    "sourceSectionId": "adverbs",
    "titleZh": "11 · -ntë：tiruvantes 怎么拆，规则怎么说",
-   "leadZh": "tiruvantes = tir- + -uva + -nte- + -s「他们将守卫它」。UT:317 说 -ntë 用于「未先提及主语」的第三人称复数。作者把它读作：主语已在动词前出现就只用 -r，否则用 -ntë。",
+   "leadZh": "tiruvantes = tir- + -uva + -nte- + -s「他们将守卫它」。UT:317 说 -ntë 用于「未先提及主语」的第三人称复数。一种解释是：主语已在动词前出现时只用 -r，否则用 -ntë。",
    "objectives": [
     "能拆解 tiruvantes 的四个成分",
     "能按「同句内是否先出现主语」选用 -r／-ntë"
@@ -1116,10 +1116,10 @@
    "sectionId": "pron-lto",
    "sourceSectionId": "adverbs",
    "titleZh": "12 · -lto：早期形式与「绝对解释」的争议",
-   "leadZh": "早期资料用 -lto 表「他们」：tulielto、cárielto、antalto。有人据「未先提及」的严格解释为 -lto 留位置，但作者认为托尔金最终废弃了它，课程练习一律用 -ntë。",
+   "leadZh": "早期资料用 -lto 表「他们」：tulielto、cárielto、antalto。有人据「未先提及」的严格解释为 -lto 留位置，但可理解为托尔金最终废弃了它，课程练习一律用 -ntë。",
    "objectives": [
     "能举出 -lto 的三个有据形式",
-    "能复述严格解释与作者的反驳"
+    "能复述严格解释与反对这一解释的理由"
    ],
    "rules": [
     {
@@ -1127,7 +1127,7 @@
      "headZh": "-lto：早期「他们」",
      "bodyZh": "LT1:114 的 tulielto「他们来了」含 -lto；《Fíriel 之歌》的 cárielto「他们造了」、antalto「他们给了」也用 -lto（LR:72）。但 LotR 时期有据的主语词尾都以 -ë 结尾，以 -o 结尾的 -lto 不太合群。",
      "en": "In LT1:114, we find the \"Qenya\" form tulielto \"they have come\", including the ending -lto for \"they\".",
-     "zh": "在 LT1:114 里，我们看到 Qenya 形式 tulielto「他们来了」，其中包含表「他们」的词尾 -lto。",
+     "zh": "在 LT1:114 里，看到 Qenya 形式 tulielto「他们来了」，其中包含表「他们」的词尾 -lto。",
      "exampleZh": "tulielto、cárielto、antalto"
     },
     {
@@ -1139,10 +1139,10 @@
     },
     {
      "id": "rule-lto-practice",
-     "headZh": "作者的处理：忽略 -lto",
-     "bodyZh": "作者承认这解释不能排除，但仍不放心在 LotR 风格里用 -lto；课程练习忽略它，假定 -ntë 可一般表「他们」，并把「未先提及」理解为「未在同一句里先提及」。",
+     "headZh": "本课采用的做法是：忽略 -lto",
+     "bodyZh": "目前不能排除这种解释，但仿写《魔戒》风格时宜避开 -lto；课程练习忽略它，假定 -ntë 可一般表「他们」，并把「未先提及」理解为「未在同一句里先提及」。",
      "en": "In the exercises I have made for this course, I have ignored -lto",
-     "zh": "在本课程编写的练习里，作者忽略了 -lto。"
+     "zh": "本课练习不采用 -lto。"
     }
    ],
    "pitfalls": [
@@ -1155,7 +1155,7 @@
    "closeReadingZh": [
     {
      "headZh": "争论的真正焦点",
-     "bodyZh": "不是「-lto 有没有出现过」（它确实有据），而是「托尔金晚期的 -ntë 是否已完全取代它」。作者选择按「替代」处理：早期形式保留在语料里，但不再用于仿写。这也是本课程一贯的取舍标准——以 LotR 及以后为准。"
+     "bodyZh": "不是「-lto 有没有出现过」（它确实有据），而是「托尔金晚期的 -ntë 是否已完全取代它」。本课按替代关系处理：早期形式保留在语料里，但不再用于仿写。这也是本课程一贯的取舍标准——以 LotR 及以后为准。"
     }
    ],
    "recapZh": "-lto 是早期「他们」词尾（tulielto 等）；LotR 风格用 -ntë。",
@@ -1165,7 +1165,7 @@
      "aZh": "他们来了。"
     },
     {
-     "qZh": "作者在练习里用 -lto 吗？",
+     "qZh": "本课练习使用 -lto 吗？",
      "aZh": "不用，一律 -ntë。"
     }
    ],
@@ -1243,7 +1243,7 @@
    "closeReadingZh": [
     {
      "headZh": "这五个形式是「推演」还是有据",
-     "bodyZh": "只有 tiruvantes 是有据的整体形式；pusta- 的五个形式是作者按规则推出来的示范（原文用 presumably 限定）。做题时可以把它们当模型，但要知道它们的地位低于 tiruvantes。"
+     "bodyZh": "只有 tiruvantes 是有据的整体形式；pusta- 的五个示范形式均按规则类推，尚无直接例证。做题时可以把它们当模型，但要知道它们的地位低于 tiruvantes。"
     }
    ],
    "recapZh": "pusta- 的五个人称形式：pustantë、pustëantë、pustanentë、pustuvantë、upustientë。",
@@ -1273,10 +1273,10 @@
    "sectionId": "pron-t",
    "sourceSectionId": "adverbs",
    "titleZh": "14 · -t：宾语「他们」，以及「只表双数」的争议",
-   "leadZh": "laituvalmet「我们将赞美他们」的末 -t 就是宾语「他们」。被赞美的是 Frodo 与 Sam 两人，所以有人说是双数「他们两个」；作者不认为 -t 专表双数。",
+   "leadZh": "laituvalmet「我们将赞美他们」的末 -t 就是宾语「他们」。被赞美的是 Frodo 与 Sam 两人，所以有人说是双数「他们两个」；-t 未必专表双数。",
    "objectives": [
     "能从 laituvalmet 析出 -t 并说明其义",
-    "能复述双数说的依据与作者的反驳"
+    "能复述双数说的依据与反对这一解释的理由"
    ],
    "rules": [
     {
@@ -1284,15 +1284,15 @@
      "headZh": "-t＝宾语「他们」",
      "bodyZh": "andavë laituvalmet 意为「我们将长久赞美他们」；末 -t 即「他们」。前面还能析出表「我们」的词尾（留待以后讲，昆雅有好几个「我们」）。",
      "en": "we can easily isolate the final -t as the element translated \"them\"",
-     "zh": "我们很容易把末尾的 -t 单独析出，作为译作「他们」的成分。",
+     "zh": "很容易把末尾的 -t 单独析出，作为译作「他们」的成分。",
      "exampleZh": "laituvalmet「我们将赞美他们」"
     },
     {
      "id": "rule-t-dual",
      "headZh": "双数说：依据与反驳",
-     "bodyZh": "被赞美的 Frodo 与 Sam 是两个人，昆雅又有双数词尾 -t（ciryat「两条船」），于是有人认为 -t 是双数「他们两个」。作者说不能断然排除，但 -t 与 -ntë 匹配得很好，他不认为 -t 专表双数。",
+     "bodyZh": "被赞美的 Frodo 与 Sam 是两个人，昆雅又有双数词尾 -t（ciryat「两条船」），于是有人认为 -t 是双数「他们两个」。不能断然排除，但 -t 与 -ntë 匹配得很好，-t 未必专表双数。",
      "en": "I don't think -t is exclusively dual, but in any case, this is one ending that can be translated \"them\".",
-     "zh": "作者不认为 -t 专表双数，但无论如何，这是一个可译作「他们」的词尾。",
+     "zh": "-t 未必专表双数，但无论如何，这是一个可译作「他们」的词尾。",
      "exampleZh": "ciryat「两条船」（双数 -t）"
     }
    ],
@@ -1300,16 +1300,16 @@
     {
      "wrong": "认定 -t 只能指两个人",
      "right": "-t 可一般表「他们」；双数只是可能的附加色彩",
-     "whyZh": "原文说不能排除双数解释，但作者明确不采「专表双数」之说。"
+     "whyZh": "双数解释尚不能排除，本课将它用作一般宾语复数。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "为什么这个争议重要",
-     "bodyZh": "如果 -t 只表双数，那么「他们（三人以上）」作宾语就没有词尾可用，练习里大量句子会写不出来。作者选择一般化处理，正是为了让 -t 在课程里可生产使用。"
+     "bodyZh": "如果 -t 只表双数，那么「他们（三人以上）」作宾语就没有词尾可用，练习里大量句子会写不出来。本课采用一般复数解释，因此可在新例句中使用 -t。"
     }
    ],
-   "recapZh": "-t＝宾语「他们」；双数说不能排除，但作者按一般复数使用。",
+   "recapZh": "-t＝宾语「他们」；双数解释尚不能排除。本课按一般复数使用。",
    "selfCheckZh": [
     {
      "qZh": "laituvalmet 的 -t 是什么？",
@@ -1389,7 +1389,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么「两个不同群体」值得单说",
-     "bodyZh": "英语 they stopped them 与 they stopped themselves 靠代词区分；昆雅用 -nte- + -t 只能表达前者。作者坦言不知道反身怎么说——这是本课少见的明确空白，遇到「自己」时不要硬造。"
+     "bodyZh": "英语 they stopped them 与 they stopped themselves 靠代词区分；昆雅用 -nte- + -t 只能表达前者。反身表达法尚未确定——这是本课少见的明确空白，遇到「自己」时不要硬造。"
     }
    ],
    "recapZh": "主语词尾 + -t 可连用；Pustanentet 指两个群体，不是反身。",
@@ -1445,7 +1445,7 @@
    "closeReadingZh": [
     {
      "headZh": "这一节的作用",
-     "bodyZh": "它把问题摆清楚：已有知识只覆盖「限定动词 + 两个词尾」，不定式是空白。接着作者用一个看似合理的错误答案（cenit）来暴露空白，再给出真正的规则。"
+     "bodyZh": "它把问题摆清楚：已有知识只覆盖「限定动词 + 两个词尾」，不定式是空白。cenit 看似可行，却不能表达这里的反身意义。区分普通宾语与反身宾语。"
     }
    ],
    "recapZh": "限定动词可带主语 + 宾语两个词尾；不定式如何带宾语词尾尚待说明。",
@@ -1467,7 +1467,7 @@
    "sectionId": "inf-problem",
    "sourceSectionId": "infinitives-with-object-pronouns",
    "titleZh": "17 · 先试错：cenit 为什么不行",
-   "leadZh": "i mól veryanë cenë i aran ar i tári「奴隶敢见国王与女王」。把宾语换成「他们」，直觉答案是把 -t 加到不定式上：cenet 或 cenit。作者说：错。",
+   "leadZh": "i mól veryanë cenë i aran ar i tári「奴隶敢见国王与女王」。把宾语换成「他们」，直觉答案是把 -t 加到不定式上：cenet 或 cenit。这个形式不成立。",
    "objectives": [
     "能复述直觉答案的推理",
     "能说明为什么 cenit 会被判错"
@@ -1491,7 +1491,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者为什么要先给一个错答案",
+     "headZh": "这一形式为什么不成立",
      "bodyZh": "cenit 的推理每一步都「看起来对」：宾语词尾该附在不定式上、cenë 底层是 keni。正因为推理合理却结论错误，才能凸显规则不是从形态直觉推出来的，而是有外部证据（VT41）规定的。"
     }
    ],
@@ -1567,7 +1567,7 @@
    "closeReadingZh": [
     {
      "headZh": "「加 -i 的不定式」到底指什么",
-     "bodyZh": "托尔金说一般不定式「加 -i 构成」，但当代昆雅写作 -ë（quetë）。作者认为他可能只是指词尾原形（原始 kweti）。这一节的关键不是 -i 还是 -ë，而是：一般不定式不能再加后缀，要加宾语词尾必须换成 -ita- 形式。"
+     "bodyZh": "托尔金说一般不定式「加 -i 构成」，但当代昆雅写作 -ë（quetë）。可理解为他可能只是指词尾原形（原始 kweti）。这一节的关键不是 -i 还是 -ë，而是：一般不定式不能再加后缀，要加宾语词尾必须换成 -ita- 形式。"
     }
    ],
    "recapZh": "基本动词不定式接代词词尾：-ë → -ita-（cenitat、caritas）。",
@@ -1604,7 +1604,7 @@
     {
      "id": "rule-a-stem-uncertain",
      "headZh": "A 词干：无据，只是类推",
-     "bodyZh": "VT41 只刊出托尔金 1969 年札记的一小段，只涉及基本动词。有些写作者假定 A 词干作不定式时也在宾语词尾前加 -ta，于是有 Merintë metyatas「他们想结束它」、I ohtari úvar mapatat「战士们不会抓住他们」。原文说：也许行，也许不行。",
+     "bodyZh": "VT41 只刊出托尔金 1969 年札记的一小段，只涉及基本动词。有些书写者假定 A 词干作不定式时也在宾语词尾前加 -ta，于是有 Merintë metyatas「他们想结束它」、I ohtari úvar mapatat「战士们不会抓住他们」。现有例证不足以判断它能否成立。",
      "en": "It is unclear whether A-stem verbs behave in the same way.",
      "zh": "A 词干动词是否同样处理，并不清楚。",
      "exampleZh": "Merintë metyatas／I ohtari úvar mapatat"
@@ -1666,9 +1666,9 @@
     {
      "id": "rule-te",
      "headZh": "用独立代词 te「他们」",
-     "bodyZh": "我们知道一些独立宾语代词，如 te「他们」。所以「你想抓住他们」可说 mernelyë mapa te，不必写不确定的 ?mernelyë mapatat。独立代词后面一课再讲。",
+     "bodyZh": "知道一些独立宾语代词，如 te「他们」。所以「你想抓住他们」可说 mernelyë mapa te，不必写不确定的 ?mernelyë mapatat。独立代词后面一课再讲。",
      "en": "we can have mernelyë mapa te instead of the uncertain construction ?mernelyë mapatat",
-     "zh": "我们可以用 mernelyë mapa te，而不用那个不确定的构造 ?mernelyë mapatat。",
+     "zh": "可以用 mernelyë mapa te，而不用那个不确定的构造 ?mernelyë mapatat。",
      "exampleZh": "merinelyë mapa te"
     },
     {
@@ -1690,7 +1690,7 @@
    "closeReadingZh": [
     {
      "headZh": "两种「不确定」的处理方式",
-     "bodyZh": "A 词干加 -ta 不确定，作者的处理是换结构（用独立代词）；-ita 不定式能否作主语不确定，作者的处理是标为「可能」并给一个例子。前者是可操作的替代，后者是待证的扩展——注意区分这两种语气。"
+     "bodyZh": "A 词干加 -ta 不确定，本课采用的做法是换结构（用独立代词）；-ita 不定式能否作主语不确定，本课采用的做法是标为「可能」并给一个例子。前者是可操作的替代，后者是待证的扩展——注意区分这两种语气。"
     }
    ],
    "recapZh": "A 词干用 te 绕开；cenitas farya nin 说明 -ita 不定式可作主语。",
@@ -1834,7 +1834,7 @@
      "headZh": "-ya 在过去时前脱落：farnë、vannë",
      "bodyZh": "farya- 的过去时是 farnë：词干词尾 -ya 在过去时词尾 -në 前脱落，我们或预期 **faryanë。vanya-「去、离开、消失」同理：vannë。",
      "en": "We might have expected **faryanë",
-     "zh": "我们本来可能预期 **faryanë。",
+     "zh": "预期 **faryanë。",
      "exampleZh": "farya- → farnë；vanya- → vannë"
     },
     {
@@ -1933,10 +1933,10 @@
    "sectionId": "ya-pattern",
    "sourceSectionId": "the-past-tense-of-intransitive-verbs-in-ya",
    "titleZh": "25 · 模式：不及物 -ya 动词过去时「冒充基本动词」",
-   "leadZh": "规律：-ya 不及物动词在过去时丢掉词尾，由无词尾词根构成，一如基本动词；既及物又不及物的动词，及物保留 -ya（ulyanë），不及物丢掉（ullë）。为什么？作者说完全不明——昆雅不是世界语。",
+   "leadZh": "规律：-ya 不及物动词在过去时丢掉词尾，由无词尾词根构成，一如基本动词；既及物又不及物的动词，及物保留 -ya（ulyanë），不及物丢掉（ullë）。为什么？完全不明——昆雅不是世界语。",
    "objectives": [
     "能陈述这条规律",
-    "能说明作者为何不要求它「合乎逻辑」"
+    "能解释动词形态上的不规则现象"
    ],
    "rules": [
     {
@@ -1965,7 +1965,7 @@
    "closeReadingZh": [
     {
      "headZh": "「冒充基本动词」是什么意思",
-     "bodyZh": "基本动词的过去时直接从词根构成（mat- → mantë）。不及物 -ya 动词丢掉 -ya 后，形态上与基本动词一模一样，所以作者说它「masquerade as primary verbs」——这是形态类比，不是历史来源。"
+     "bodyZh": "基本动词的过去时直接从词根构成（mat- → mantë）。不及物 -ya 动词丢掉 -ya 后，形态上与基本动词一模一样，所以它「masquerade as primary verbs」——这是形态类比，不是历史来源。"
     }
    ],
    "recapZh": "不及物 -ya 动词过去时丢 -ya；及物保留。语言不必处处合乎逻辑。",
@@ -1976,7 +1976,7 @@
     },
     {
      "qZh": "为什么其他时态没有这种区分？",
-     "aZh": "原文只说事实如此，未给解释；作者强调昆雅不必完全规则。"
+     "aZh": "原文只说事实如此，未给解释；昆雅不必完全规则。"
     }
    ],
    "bilingual": {
@@ -2069,7 +2069,7 @@
    "closeReadingZh": [
     {
      "headZh": "本课最后一句的落点",
-     "bodyZh": "作者说这一切「有些假设性」，但学生至少要注意有据的「不规则」过去时：ulya- 的双重过去时，尤其 lendë。也就是说：规律可用于推演，但真正要记牢的是那几个有据形式。"
+     "bodyZh": "这一切「有些假设性」，但学生至少要注意有据的「不规则」过去时：ulya- 的双重过去时，尤其 lendë。也就是说：规律可用于推演，但真正要记牢的是那几个有据形式。"
     }
    ],
    "recapZh": "其余 -ya 不及物动词的过去时多为推测；yerya- 按意义分 yeryanë／yernë。",
@@ -2123,12 +2123,12 @@
     {
      "wrong": "把「过去分词」理解成「表示过去时间」",
      "right": "它主要表示「受动／完成后的状态」，与时间无关",
-     "whyZh": "原文说这个术语只在对不及物动词时才特别贴切，及物动词最好说「被动分词」。"
+     "whyZh": "这一术语适合不及物动词，涉及及物动词时宜称「被动分词」。"
     }
    ],
    "closeReadingZh": [
     {
-     "headZh": "为什么作者坚持改叫「被动分词」",
+     "headZh": "为什么使用「被动分词」这一术语",
      "bodyZh": "对及物动词而言，hidden 描述的是宾语的状态，不是「过去」；用「过去分词」会误导学习者把它当时态形式。名称的选择直接对应本课后面「不要用分词复制英语完成时」那条禁令。"
     }
    ],
@@ -2280,7 +2280,7 @@
     },
     {
      "qZh": "aistana 为什么不是 aistaina？",
-     "aZh": "为避免两个含 ai 的音节相邻；原文说无法判断 ?aistaina 是否有效。"
+     "aZh": "为避免两个含 ai 的音节相邻；?aistaina 是否有效尚无法判断。"
     }
    ],
    "bilingual": {
@@ -2306,7 +2306,7 @@
     {
      "id": "rule-perina",
      "headZh": "perina：独立构词，不是 perya- 的分词",
-     "bodyZh": "《词源》PER 条先列动词 perya「平分」，紧接着列未释义的 perina。作者认为它确是「被平分的」，但更可能是直接由词根派生的形容词；若作分词，或该预期长 é 的 périna（参 rácina）。",
+     "bodyZh": "《词源》PER 条先列动词 perya「平分」，紧接着列未释义的 perina。perina 的意思很可能是「被平分的」，构形上更像直接由词根派生的形容词；若作分词，或该预期长 é 的 périna（参 rácina）。",
      "en": "Is this the passive participle \"halved\"?",
      "zh": "这是被动分词「被平分的」吗？"
     },
@@ -2315,7 +2315,7 @@
      "headZh": "yerna：三条理由说明它不是分词",
      "bodyZh": "1）托尔金把它追到原始精灵语 gyernâ，不是后来由动词派生；2）yerna 列在动词 yerya- 之前；3）它既释「旧的」也释「磨损的」，前一义说明它是独立形容词。halda 对 halya- 同理（skalnâ → halda）。",
      "en": "Again I think yerna is not actually the participle of yerya-, but rather an independent adjectival formation.",
-     "zh": "作者仍认为 yerna 其实不是 yerya- 的分词，而是独立的形容词构词。",
+     "zh": "可理解为 yerna 其实不是 yerya- 的分词，而是独立的形容词构词。",
      "exampleZh": "yerna、halda、perina"
     },
     {
@@ -2464,7 +2464,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么这一类要拉长",
-     "bodyZh": "作者只说「似乎如此」，没给音系解释。可以这样记：-ina 本身是长后缀，若词干以清塞音收尾，昆雅倾向把重音与长度前移到词干元音，于是 rac- → rácina。对比 -r 结尾的 carna 不拉长（下一节）。"
+     "bodyZh": "目前只有表面上的对应，缺少音系解释。可以这样记：-ina 本身是长后缀，若词干以清塞音收尾，昆雅倾向把重音与长度前移到词干元音，于是 rac- → rácina。对比 -r 结尾的 carna 不拉长（下一节）。"
     }
    ],
    "recapZh": "-c／-t（及 -p、-v）结尾：拉长元音 + -ina（rácina、nótina、tópina、lávina）。",
@@ -2517,7 +2517,7 @@
     {
      "wrong": "写 cárna",
      "right": "carna（不拉长）或 cárina（长词尾）",
-     "whyZh": "原文说 rn 前元音不能拉长；拉长只发生在 -ina 形式里。"
+     "whyZh": "rn 前的元音不能拉长；拉长只发生在 -ina 形式里。"
     }
    ],
    "closeReadingZh": [
@@ -2609,10 +2609,10 @@
    "sectionId": "pp-l",
    "sourceSectionId": "passive-participles",
    "titleZh": "35 · 以 -l 结尾：melna → melda 的难题",
-   "leadZh": "**melna 不是可能的昆雅词，ln 会变 ld，所以 mel- 的分词落到 melda——而 melda 有据作形容词「心爱的」。colla 对 col- 同理。作者建议：用 -da，或用 -ina 加拉长（mélina）。",
+   "leadZh": "**melna 不是可能的昆雅词，ln 会变 ld，所以 mel- 的分词落到 melda——而 melda 有据作形容词「心爱的」。colla 对 col- 同理。建议用 -da，或用 -ina 加拉长（mélina）。",
    "objectives": [
     "能说明 ln → ld 的音变",
-    "能列出作者给的两条稳妥方案"
+    "能列出两种较稳妥的构法"
    ],
    "rules": [
     {
@@ -2626,7 +2626,7 @@
     {
      "id": "rule-colla",
      "headZh": "colla：另一个 -l 的例子",
-     "bodyZh": "col-「承受、穿戴、携带」只见派生形式。MR:385 的 colla =「被承载的、被穿戴的」，也作名词「法衣」。作者认为它更像形容词派生（原始 konlâ，词根 KOL 鼻音插入），与 panta「打开的」平行。",
+     "bodyZh": "col-「承受、穿戴、携带」只见派生形式。MR:385 的 colla =「被承载的、被穿戴的」，也作名词「法衣」。colla 更可能是派生形容词，可上溯至原始 konlâ，由词根 KOL 作鼻音插入构成。可与 panta「打开的」对照。",
      "en": "colla = \"borne, worn\"",
      "zh": "colla =「被承载的、被穿戴的」。",
      "exampleZh": "colla"
@@ -2634,9 +2634,9 @@
     {
      "id": "rule-l-advice",
      "headZh": "稳妥方案：-da 或 -ina + 拉长",
-     "bodyZh": "以 -l 结尾的基本动词，作者认为最稳妥是用词尾 -da（代表较早的 -na），或用长词尾 -ina 并拉长词干元音（mélina）。",
+     "bodyZh": "以 -l 结尾的基本动词，较稳妥的做法是用词尾 -da（代表较早的 -na），或用长词尾 -ina 并拉长词干元音（mélina）。",
      "en": "I think the safest would be to either use the ending -da (representing earlier -na), or the longer ending -ina",
-     "zh": "作者认为最稳妥是用词尾 -da（代表较早的 -na），或用较长的词尾 -ina。",
+     "zh": "较稳妥的做法是用词尾 -da（代表较早的 -na），或用较长的词尾 -ina。",
      "exampleZh": "melda／mélina；mella（?）"
     }
    ],
@@ -2650,14 +2650,14 @@
    "closeReadingZh": [
     {
      "headZh": "为什么这一节没有确定答案",
-     "bodyZh": "melda 有据，但它是否就是分词无法证明；mella 是类推（双写 l），作者只是提问。这一节示范的是「当证据不足时如何给出可用的稳妥方案」，而不是给唯一正确答案。"
+     "bodyZh": "melda 有据，但它是否就是分词无法证明；mella 是按双写 l 类推的形式，没有直接例证。这一节示范的是「当证据不足时如何给出可用的稳妥方案」，而不是给唯一正确答案。"
     }
    ],
    "recapZh": "-l 结尾：ln → ld（melda）；稳妥用 -da 或 -ina + 拉长（mélina）。",
    "selfCheckZh": [
     {
      "qZh": "mel- 的分词可能是？",
-     "aZh": "melda 或 mélina（作者推荐的两条路）。"
+     "aZh": "melda 或 mélina（两种较稳妥的构法）。"
     },
     {
      "qZh": "为什么不能写 **melna？",
@@ -2676,7 +2676,7 @@
   {
    "sectionId": "pp-number",
    "sourceSectionId": "passive-participles",
-   "titleZh": "36 · 被动分词随数变化吗？作者说「大概要」",
+   "titleZh": "36 · 被动分词随数变化吗？大概需要」",
    "leadZh": "主动分词（-la）不随数变化；被动分词则像普通形容词，描述复数时 -a → -ë。理由是 valaina、yerna 这类同形形容词必须随数变化，很难想象 hastaina、carna 反而不变。",
    "objectives": [
     "能说明主动分词与被动分词在数上的一致差别",
@@ -2686,7 +2686,7 @@
     {
      "id": "rule-pp-number",
      "headZh": "被动分词随数：-a → -ë",
-     "bodyZh": "语料无直接例证，但作者认为被动分词像普通形容词一样随数变化：描述复数名词时把 -a 改成 -ë。既然 valaina、yerna 必须随数变化，hastaina、carna 也不该例外。",
+     "bodyZh": "语料无直接例证，但可理解为被动分词像普通形容词一样随数变化：描述复数名词时把 -a 改成 -ë。既然 valaina、yerna 必须随数变化，hastaina、carna 也不该例外。",
      "en": "Should passive participles agree in number, like normal adjectives do?",
      "zh": "被动分词该像普通形容词那样随数变化吗？",
      "exampleZh": "hastaina → hastainë（复数）"
@@ -2701,8 +2701,8 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者的语气：倾向，而非定论",
-     "bodyZh": "原文说 the corpus provides no example，然后用 I tend to think 给出倾向。这是一条「合理但无据」的规则，写作时可以遵循，引用时不要称「有据」。"
+     "headZh": "证据限度：目前只是推测",
+     "bodyZh": "语料没有直接例证，此处只按已有规律推测。这是一条「合理但无据」的规则，写作时可以遵循，引用时不要称「有据」。"
     }
    ],
    "recapZh": "被动分词随数变化（-a → -ë），与主动分词不同。",
@@ -2747,7 +2747,7 @@
     {
      "wrong": "**i Nauco harya cenna i Elda",
      "right": "I Nauco ecénië i Elda",
-     "whyZh": "原文说照英语字面直译 only results in nonsense。"
+     "whyZh": "按英语字面直译会变成不合语法的表达。"
     }
    ],
    "closeReadingZh": [
@@ -2804,7 +2804,7 @@
    "closeReadingZh": [
     {
      "headZh": "「绕回原点」的意思",
-     "bodyZh": "一个由分词变来的形容词，又被拿去做动词，再由这个动词造出新的分词——形态上回到 -na 结尾，但层次多了一层。这正是语言演变的常态，也是作者说「full circle」的幽默所在。"
+     "bodyZh": "一个由分词变来的形容词，又被拿去做动词，再由这个动词造出新的分词——形态上回到 -na 结尾，但层次多了一层。这正是语言演变的常态，也是「full circle」的幽默所在。"
     }
    ],
    "recapZh": "harna＝受伤的状态；harnaina＝被造成的伤。",

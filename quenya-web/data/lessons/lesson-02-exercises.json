@@ -245,7 +245,7 @@
         "ruleLabelZh": "回到规则：-a → -r",
         "answerKey": "Eldar",
         "answerAlt": [],
-        "answerZh": "别写 Quendi：NOTE 里作者明确说练习一律用 Elda 译 Elf，避开神话里的专门含义。也别写 Eldali，-li 是功能未定、本课不练的部分复数。"
+        "answerZh": "别写 Quendi：练习一律用 Elda 译 Elf，避开神话里的专门含义。也别写 Eldali，-li 是功能未定、本课不练的部分复数。"
       },
       {
         "id": "K",
@@ -337,7 +337,7 @@
         "answerAlt": [
           "Anar ar Isil"
         ],
-        "answerZh": "keys 的答案括注直接给出理由：这两个天体名在昆雅里似作专有名词，不需要定冠词。作者类比英语不会说 the Mars。若写 **i Anar ar i Isil 就把英语习惯带进了昆雅。"
+        "answerZh": "keys 的答案括注直接给出理由：这两个天体名在昆雅里似作专有名词，不需要定冠词。英语同样不说 the Mars。若写 **i Anar ar i Isil 就把英语习惯带进了昆雅。"
       }
     ]
   }

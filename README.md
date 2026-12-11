@@ -137,9 +137,12 @@ https://rahakubun.github.io/Quenya-Learning/quenya-web/
 
 原文 RTF 是唯一真相源。**不要手改 `lessons/*.html`**——它们是构建产物，下次构建会被覆盖。
 
+重建需要 macOS（内置 `textutil`）和 Python 3.11 或以上版本。构建会在写入产物前检查教学 JSON，并在生成页面后检查本地链接和锚点。
+
 ```bash
 cd quenya-web
-python3 scripts/build_content.py     # 重新解析 RTF、合并教学层、重写全部 HTML
+python3 scripts/build_content.py
+python3 scripts/verify.py --rebuild
 ```
 
 上架课次由 `scripts/build_content.py` 里的 `RELEASED_LESSON_MAX` 控制（当前 `20`）。
@@ -154,12 +157,12 @@ python3 scripts/build_content.py     # 重新解析 RTF、合并教学层、重�
 | `lesson-NN-units-zh.json` | 对应中文译本 | 段数必须与 en 完全相等，每段恰好分配一次 |
 | `lesson-NN-teaching.json` | 规则卡、例句、易错、精读、小结、自查、逐段对照 | `schemaVersion: 2` 标记「人工精讲」；`rules[].en` 必须逐字命中原文 |
 | `lesson-NN-glossary.json` | 课末词汇 | `word` 必须出现在页面文本中 |
-| `lesson-NN-exercises.json` | 练习、答案、规则回链 | 答案取自 `keys.rtf`，`ruleRef` 指向真实 rule id |
+| `lesson-NN-exercises.json` | 练习、答案、规则回链 | 答案取自 `keys.rtf`，`ruleRef` 指向规则 ID。跨课回链用 `ruleLesson` 指定课号。 |
 | `lesson-NN-pedagogy.json` | 章节摘要与导图 | `mindmap.branches[].sectionId` 必须存在 |
 
 ## 验收口径
 
-每课交付前跑两轮检查，全绿才算完成：
+`python3 scripts/verify.py` 检查本地链接、锚点、重复 ID 和中英文分段数量。加上 `--rebuild` 会在临时目录重建，逐字节比对 HTML 和 JSON。更新课程内容时，还需按以下口径核对课文、引文与答案。
 
 - **覆盖率**：`units-en` 里每一段都必须出现在页面上，当前 20 课全部 `1.0000`。
 - **逐段对齐**：`units-zh` 段数 == `units-en` 段数，且每个 unit 恰好被分配一次。
@@ -171,7 +174,7 @@ python3 scripts/build_content.py     # 重新解析 RTF、合并教学层、重�
 
 ## 版权
 
-`less-a.rtf`、`less-b.rtf`、`less-c.rtf`、`less-d.rtf`、`keys.rtf`、`q-vocab.rtf`、`qappend.rtf` 为
-**Helge Kåre Fauskanger** 的原著课程材料，版权归原作者所有，此处仅作学习与研究用途收录。
+`less-a.rtf`、`less-b.rtf`、`less-c.rtf`、`less-d.rtf`、`keys.rtf`、`q-vocab.rtf`、`qappend.rtf` 均为
+**Helge Kåre Fauskanger** 享有版权的原著课程材料，此处仅作学习与研究用途收录。
 
 `quenya-web/` 下的中文教学层、页面模板、构建脚本与验收流程为本仓库新增部分。

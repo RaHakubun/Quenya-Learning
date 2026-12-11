@@ -28,8 +28,12 @@
 
 ### 1.3 维护者重建（学习者不涉及）
 
+在 macOS 上使用内置的 `textutil` 和 Python 3.11 或以上版本，从仓库根目录运行。
+
 ```bash
-python3 "/Users/luobowen/Documents/Quenya Course/quenya-web/scripts/build_content.py"
+cd quenya-web
+python3 scripts/build_content.py
+python3 scripts/verify.py --rebuild
 ```
 
 会：读 RTF → 写 `data/*` → 写 `index.html` + `lessons/lesson-NN.html`。`RELEASED_LESSON_MAX = 20`（在 `build_content.py`）。
@@ -127,7 +131,7 @@ python3 "/Users/luobowen/Documents/Quenya Course/quenya-web/scripts/build_conten
    - 本节学习目标（3–5 条，可检验）
    - 核心规则（条目化 + 极简例句）
    - 对照表（英术语 | 中文 | 例 | 备注）
-   - 常见例外 / 作者 NOTE 提要（链到双语原文位置）
+   - 常见例外及补充说明（链到双语原文位置）。中文教学直接陈述规则、依据和不确定性。
    - **精读理解**（中文短文：解释「为什么这样」，不是复述英文）
    - **中英对照区**：英文必须完整；中文与英文层级对应（至少段落级，关键规则句级）
    - 自查清单（自测问题）
@@ -218,7 +222,7 @@ quenya-web/
 2. 写 `lesson-NN-units-zh.json`（**段数必须与 en 完全相等**，逐段直译，不合并）；
 3. 写 `lesson-NN-teaching.json`（`schemaVersion: 2`，模块按「概念 → 规则 → 例外 → 例句 → 易错 → 精读 → 小结 → 自查」铺，每模块挂 `bilingual.unitIds`，**所有单元恰好分配一次**）；
 4. 写 `glossary.json`（词条须在页面上出现）、`exercises.json`（`answerKey` 必须逐字取自 keys）、`pedagogy.json`；
-5. `python3 scripts/build_content.py` → `verify.py N` → `audit.py N`，修到全绿；
+5. 运行 `python3 scripts/build_content.py` 和 `python3 scripts/verify.py --rebuild`，再核对本课的逐段分配、英文引文和 keys 答案；
 6. 抽查截图（1440 宽）确认无溢出。
 
 **下一任主要工作：前端与教学层重构，而非从零做静态站。**

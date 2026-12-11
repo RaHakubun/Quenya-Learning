@@ -298,7 +298,7 @@
     },
     {
       "step": 23,
-      "labelZh": "作者的一段题外注（保留原文）",
+      "labelZh": "附注：希伯来语读音",
       "sectionId": "pronouns-israeli-note"
     },
     {
@@ -658,7 +658,7 @@
       "sectionId": "perfect-vowels",
       "sourceSectionId": "the-perfect-tense",
       "titleZh": "06 · 五个元音各来一组",
-      "leadZh": "词干元音 A、E、I、O、U 各配一个完成时例子（由作者构造）：amátië、ecénië、itírië、onótië、utúrië。",
+      "leadZh": "词干元音 A、E、I、O、U 各配一个完成时例子（按规则构拟）：amátië、ecénië、itírië、onótië、utúrië。",
       "objectives": [
         "能把五个词干元音与对应完成时配对",
         "能归纳「增音＝词干元音」的规律"
@@ -1120,7 +1120,7 @@
         {
           "id": "rule-unaugmented",
           "headZh": "无增音完成时确实存在",
-          "bodyZh": "MR:250 提到 fírië「已呼出／已死」，增音缺失，但没有理由认为 ifírië 会错。原文说有些完成时按规则构成，只是不带增音前缀。",
+          "bodyZh": "MR:250 提到 fírië「已呼出／已死」，增音缺失，但没有理由认为 ifírië 会错。有些完成时按常规构成，但不带增音前缀。",
           "en": "The material contains some examples of perfect-tense verbs that are constructed according to the rules set forth about, except that they do not have any augment prefixed.",
           "zh": "材料里有些完成时动词按上述规则构成，只是不带任何增音前缀。",
           "exampleZh": "fírië（MR:250）"
@@ -1150,7 +1150,7 @@
       "selfCheckZh": [
         {
           "qZh": "fírië 的「完整」形式是什么？",
-          "aZh": "ifírië（原文说没有理由认为它会错）。"
+          "aZh": "ifírië（暂无证据排除这一形式）。"
         }
       ],
       "bilingual": {
@@ -1183,7 +1183,7 @@
         {
           "id": "rule-carier",
           "headZh": "cárier：拉长的完成时",
-          "bodyZh": "《Fíriel 之歌》有 cárier 表「made」（含复数 -r）。既然 cárier 拉长了而 lantier 没有，只能假定 lantier 保持短音纯属音系原因：辅音丛前不许长元音。作者推荐 alantië、acárië。",
+          "bodyZh": "《Fíriel 之歌》有 cárier 表「made」（含复数 -r）。既然 cárier 拉长了而 lantier 没有，只能假定 lantier 保持短音纯属音系原因：辅音丛前不许长元音。建议 alantië、acárië。",
           "en": "Since the stem-vowel is lengthened in cárier, we must assume that it stays short in lantier for purely phonological reasons",
           "zh": "既然 cárier 里词干元音拉长了，就必须假定 lantier 里它保持短音纯属音系原因。",
           "exampleZh": "cárier；alantië；acárië"
@@ -1283,7 +1283,7 @@
       "pitfalls": [
         {
           "wrong": "以为 orórië 已是定论",
-          "right": "托尔金写完又划掉了；原文说「谁也说不清」",
+          "right": "托尔金写完又划掉了；目前尚无定论",
           "whyZh": "原文：after writing down the form orórië, Tolkien struck it out!"
         }
       ],
@@ -1311,7 +1311,7 @@
       "sectionId": "perfect-vowel-solution",
       "sourceSectionId": "the-perfect-tense",
       "titleZh": "18 · 实用解法：这类动词干脆省增音",
-      "leadZh": "既然无增音完成时允许，最省事的办法就是元音开头动词不加增音：anta- → antië、onot- → onótië。作者在练习里干脆避开这类动词。",
+      "leadZh": "既然无增音完成时允许，最省事的办法就是元音开头动词不加增音：anta- → antië、onot- → onótië。本课练习暂不采用这类动词。",
       "objectives": [
         "能给出元音开头动词的实用处理",
         "能说明 orië 的性质存疑"
@@ -1320,7 +1320,7 @@
         {
           "id": "rule-omit-augment",
           "headZh": "省略增音的实用解",
-          "bodyZh": "元音开头动词该如何加增音不清楚，作者在练习里干脆避开它们的完成时。既然无增音完成时允许，最简办法就是省增音：anta- → antië、onot- → onótië（但这与 not- 的完成时同形！）。被否掉的 orórië 之后托尔金写了 orië；作者期待带长音的 órië，故 orië 更像动名词。",
+          "bodyZh": "元音开头动词该如何加增音不清楚，本课练习避开它们的完成时。既然无增音完成时允许，最简办法就是省增音：anta- → antië、onot- → onótië（但这与 not- 的完成时同形！）。被否掉的 orórië 之后托尔金写了 orië；完成时预计有长元音，形式应为 órië，故 orië 更像动名词。",
           "en": "the easiest solution must be to simply omit the augment in the case of such verbs",
           "zh": "最简单的办法就是这类动词直接省略增音。",
           "exampleZh": "anta- → antië；onot- → onótië；orië（性质存疑）"
@@ -1329,7 +1329,7 @@
       "pitfalls": [
         {
           "wrong": "把 orië 当成 ora- 的完成时",
-          "right": "作者期待 órië；orië 更像动名词",
+          "right": "若为完成时，可预期 órië；orië 更像动名词",
           "whyZh": "原文：orië looks more like a quite different form of the verb (a gerund)。"
         }
       ],
@@ -1355,13 +1355,13 @@
       "leadZh": "《精灵宝钻》有 utúlie'n aurë「白昼已来临」。utúlië 是完成时没问题，但多出的 'n 至今无定论：或为悦耳、或为冠词。",
       "objectives": [
         "能说明 'n 的两种解释",
-        "能说明作者为何在练习里不用它"
+        "能说明练习为何避开这一形式"
       ],
       "rules": [
         {
           "id": "rule-utulien-n",
           "headZh": "utúlie'n 的 'n 无定论",
-          "bodyZh": "utúlië 显然是 tul- 的完成时，但附加的 'n 神秘。它不像 utúlien 里的 -n「我」（译文是「the day has come」）。可能只为悦耳，避免元音相连；也可能代表冠词的另一种形态（故＝utúlië in aurë？见 PM:395）。作者在练习里从不用这个 'n；Christopher Gilson 主张 'n＝「the」。",
+          "bodyZh": "utúlië 显然是 tul- 的完成时，但附加的 'n 神秘。它不像 utúlien 里的 -n「我」（译文是「the day has come」）。可能只为悦耳，避免元音相连；也可能代表冠词的另一种形态（故＝utúlië in aurë？见 PM:395）。本课练习不使用这个 'n；Christopher Gilson 主张 'n＝「the」。",
           "en": "the added 'n is something of a mystery",
           "zh": "附加的 'n 有点神秘。",
           "exampleZh": "utúlie'n aurë"
@@ -1582,11 +1582,11 @@
     {
       "sectionId": "pronouns-israeli-note",
       "sourceSectionId": "pronouns",
-      "titleZh": "23 · 作者的一段题外注（保留原文）",
-      "leadZh": "这一段与昆雅无关，是作者回应以色列读者来信的注，涉及希伯来语 henna／hen 与 nathan 的读音。原文，此处照译。",
+      "titleZh": "23 · 附注：希伯来语读音",
+      "leadZh": "这条附注讨论希伯来语 henna／hen 和 nathan 的读音。原文，此处照译。",
       "objectives": [
         "知道这段是题外注，不影响昆雅规则",
-        "能说出作者预设的是圣经希伯来语音系"
+        "能辨认这里采用的圣经希伯来语音系"
       ],
       "keyPoints": [
         {
@@ -1602,7 +1602,7 @@
         {
           "termZh": "nathan 的读音",
           "term": "nathan",
-          "explainZh": "作者预设古典「圣经」音系，不是现代以色列读音（故 nathan 不作 natan）。"
+          "explainZh": "这里采用古典圣经希伯来语的读音（故 nathan 不作 natan）。"
         }
       ],
       "pitfalls": [
@@ -1612,10 +1612,10 @@
           "whyZh": "原文标题即 NOTE FOR ISRAELIS (everybody else can happily ignore it)。"
         }
       ],
-      "recapZh": "题外注：henna／hen、hem 与 nathan 的读音；作者用圣经希伯来语音系。",
+      "recapZh": "题外注：henna／hen、hem 与 nathan 的读音；按圣经希伯来语音系读。",
       "selfCheckZh": [
         {
-          "qZh": "作者为什么提 nathan？",
+          "qZh": "nathan 的发音如何帮助理解这个对比？",
           "aZh": "预告下一课会用到，并说明自己按圣经希伯来语读作 nathan 而非现代 natan。"
         }
       ],
@@ -1631,16 +1631,16 @@
       "sectionId": "pronouns-quenya-intro",
       "sourceSectionId": "pronouns",
       "titleZh": "24 · 昆雅代词系统：相当不稳定",
-      "leadZh": "关于昆雅代词很难说得很确定：材料大量未刊，代词表经历无数次修订。有人说托尔金从未理清每个细节——作者认为他理清了，只是理清太多次。",
+      "leadZh": "关于昆雅代词很难说得很确定：材料大量未刊，代词表经历无数次修订。有人说托尔金从未理清每个细节——可理解为他理清了，只是理清太多次。",
       "objectives": [
         "能说明昆雅代词研究的困难",
-        "能复述作者对「托尔金没理清」这一说法的回应"
+        "能说明托尔金反复修订对语法材料的影响"
       ],
       "rules": [
         {
           "id": "rule-unstable",
           "headZh": "代词系统不稳定",
-          "bodyZh": "关于昆雅代词系统很难说得很确定。即便大量材料仍不为学界所见，已可安全地说精灵语的代词相当「不稳定」，代词表经历无数次修订。有人认为托尔金从未完全理清每个细节；作者则认为他理清了——问题是理清得太多次。",
+          "bodyZh": "关于昆雅代词系统很难说得很确定。即便大量材料仍不为学界所见，已可安全地说精灵语的代词相当「不稳定」，代词表经历无数次修订。有人认为托尔金从未完全理清每个细节；托尔金曾多次整理这套体系，几次修订留下了不同形式。",
           "en": "the pronouns of Tolkien's Elvish languages were rather \"unstable\"",
           "zh": "托尔金精灵语的代词相当「不稳定」。",
           "exampleZh": "代词表反复修订"
@@ -1780,7 +1780,7 @@
       "objectives": [
         "能说明 -lyë 的三个未定问题",
         "能复述 2003 年补记的新信息",
-        "能说出作者在练习里的处理"
+        "能说明练习采用哪种形式"
       ],
       "rules": [
         {
@@ -1837,8 +1837,8 @@
       ],
       "closeReadingZh": [
         {
-          "headZh": "作者为什么最后说「绝不会错」",
-          "bodyZh": "因为托尔金自己在单复数之间摇摆，任何一方都无法被证伪。作者的对策是把译文写成中性的 you：既不声称单数、也不声称复数。这是本课程面对「材料不足」时的一贯做法——把可操作的部分（词尾形式）教清楚，把不可判定的部分如实标注。"
+          "headZh": "哪种选择较稳妥",
+          "bodyZh": "因为托尔金自己在单复数之间摇摆，任何一方都无法被证伪。译文使用不标明人数的 you：既不声称单数、也不声称复数。这是本课程面对「材料不足」时的一贯做法——把可操作的部分（词尾形式）教清楚，把不可判定的部分如实标注。"
         }
       ],
       "recapZh": "-lyë（短 -l）＝礼貌的「你」，单复数不明；2003 年补记提出 -llë 为复数。练习里一律译作中性 you。",
@@ -1848,7 +1848,7 @@
           "aZh": "两者都有据：它作礼貌单数（thou），也可能是复数；2003 年补记提出 -llë 专作复数。"
         },
         {
-          "qZh": "作者在练习里怎么译 -lyë？",
+          "qZh": "练习中如何翻译 -lyë？",
           "aZh": "中性的 you。"
         }
       ],

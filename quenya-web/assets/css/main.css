@@ -2121,6 +2121,26 @@ tr.is-hidden {
     min-width: 5rem;
   }
 
+  .wb-pronunciation-table {
+    table-layout: fixed;
+    overflow-wrap: anywhere;
+  }
+
+  .wb-pronunciation-table th:first-child {
+    width: 2.6rem;
+  }
+
+  .wb-pronunciation-table th:last-child {
+    width: 46%;
+  }
+
+  .wb-pronunciation-table .q-word,
+  .wb-pronunciation-table .q-word + td,
+  .wb-pronunciation-table .wb-cell-actions,
+  .wb-pronunciation-table .wb-cell-grade {
+    min-width: 0;
+  }
+
   .wb-table:has(.wb-prompt) {
     table-layout: fixed;
   }

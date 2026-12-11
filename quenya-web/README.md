@@ -1,6 +1,6 @@
 # 昆雅语互动教程（分章建设中）
 
-基于目录内 Helge Kåre Fauskanger 课程 RTF **原文** 的静态站点。**第 1–20 课全部上线**；第 2–20 课已按统一教学层（逐段中英对照 + 规则卡 + 练习工作台）重做并通过 `verify` / `audit` 全绿验收。
+基于目录内 Helge Kåre Fauskanger 课程 RTF **原文** 的静态站点。**第 1–20 课全部上线**；第 2–20 课采用统一教学层，提供逐段中英对照、规则卡和练习工作台。
 
 ## 打开方式（学习者）
 
@@ -13,7 +13,7 @@
 
 ## 仅供维护者：从 RTF 重新生成（学习者请忽略）
 
-只有在你改了上一级 RTF 或 `scripts/build_content.py`、需要把新内容写回 HTML 时，才在终端运行 `python3 scripts/build_content.py`。原始 RTF 不被脚本修改。
+更新课程数据或页面模板后，在 macOS（内置 `textutil`）上用 Python 3.11 或以上版本运行 `python3 scripts/build_content.py`。随后运行 `python3 scripts/verify.py --rebuild`，检查页面链接、分段数量与重建产物。
 
 ## 分章计划
 

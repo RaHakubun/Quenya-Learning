@@ -199,7 +199,7 @@
         }
       ],
       "table": {
-        "captionZh": "本课出现的双数形式（含作者明确标注为推测的）",
+        "captionZh": "本课出现的双数形式（含明确标为推测的形式）",
         "headers": [
           "单数",
           "双数",
@@ -247,13 +247,13 @@
             "ranco「手臂」",
             "rancu",
             "-u",
-            "作者推测，无传世例证"
+            "一种推测是，无传世例证"
           ],
           [
             "tál「脚」",
             "talu",
             "-u",
-            "作者推测；元音缩短见词干一节"
+            "推测；元音缩短见词干一节"
           ]
         ]
       },
@@ -272,7 +272,7 @@
       "closeReadingZh": [
         {
           "headZh": "为什么一门课要先讲「虚构时间线」里的语义差别",
-          "bodyZh": "因为 -u 与 -t 在本课要合成一条规则，而合成之前必须先知道它们原本不同：-u 管天然成对，-t 管纯计数。作者把这条史料放在最前面，是为了让后面「后期昆雅语里两者含义相同」这个转折站得住脚；否则读者会以为两个词尾从一开始就可以随便换。"
+          "bodyZh": "因为 -u 与 -t 在本课要合成一条规则，而合成之前必须先知道它们原本不同：-u 管天然成对，-t 管纯计数。早期双数词尾的意义有别，后期昆雅语里两者含义趋同；否则读者会以为两个词尾从一开始就可以随便换。"
         },
         {
           "headZh": "汉语学习者可以借用的类比",
@@ -362,7 +362,7 @@
       "closeReadingZh": [
         {
           "headZh": "为什么「一对嘴唇」这个例子值得细看",
-          "bodyZh": "它同时演示了两件事：一是双数的语义门槛（必须是天然的一对），二是词源的干扰（表面形态可能骗人）。作者用一整句解释 peu 的 e 为何不算「词尾元音被保留」，其实是在提醒：判断双数形式不能只看字母，要看它从哪个原始形式来。"
+          "bodyZh": "它同时演示了两件事：一是双数的语义门槛（必须是天然的一对），二是词源的干扰（表面形态可能骗人）。peu 的 e 不属于双数原词的词末元音保留。判断双数构形时，要追溯原始形式。"
         }
       ],
       "recapZh": "-u 原本专管天然成对：peu「一对嘴唇」、veru「夫妻」、Aldu「双圣树」。翻成英语常要加 pair of。",
@@ -534,14 +534,14 @@
       ],
       "exceptions": [
         {
-          "titleZh": "「后期」到底指什么时候？作者说无法确定",
-          "bodyZh": "「后期」昆雅语可能指中洲作为仪式语言的昆雅语，而不是维林诺精灵的日常口语。作者明确说无法确定。但他同时确定：本课程瞄准的第三纪昆雅语一定属于「后期」，所以按「双数必须成对」来教。",
+          "titleZh": "「后期」到底指什么时候？目前尚不能确定",
+          "bodyZh": "「后期」昆雅语可能指中洲作为仪式语言的昆雅语，而不是维林诺精灵的日常口语。目前尚不能确定。但他同时确定：本课程瞄准的第三纪昆雅语一定属于「后期」，所以按「双数必须成对」来教。",
           "sourceEn": "Precisely what he means by \"later\" Quenya cannot be determined; it could refer to Quenya as a ritual language in Middle-earth rather than the vernacular of the Eldar in Valinor.",
           "anchor": "#unit-dual-number-3"
         },
         {
           "titleZh": "ciriat 这个拼法大概是笔误",
-          "bodyZh": "《Letters:427》里把 ciryat 拼作 ciriat，作者猜测是笔误。看到这个拼法不必当成另一条规则。",
+          "bodyZh": "《Letters:427》里把 ciryat 拼作 ciriat，可能是笔误。看到这个拼法不必当成另一条规则。",
           "sourceEn": "A dual like ciryat \"2 ships\" (curiously spelt \"ciriat\" in Letters:427, perhaps a typo)",
           "anchor": "#unit-dual-number-3"
         }
@@ -561,7 +561,7 @@
       "closeReadingZh": [
         {
           "headZh": "一条规则背后是两种历史的叠压",
-          "bodyZh": "读这一段要抓住两层：共时层面（今天怎么写）与历时层面（为什么这样写）。共时规则只有一句「双数必须成对，词尾看语音条件」；历时解释却要交代两个词尾各自的来历。作者把两层分开写，是为了让学习者知道哪一层是必须遵守的、哪一层只是理解用的背景。"
+          "bodyZh": "读这一段要抓住两层：共时层面（今天怎么写）与历时层面（为什么这样写）。共时规则只有一句「双数必须成对，词尾看语音条件」；历时解释却要交代两个词尾各自的来历。掌握有据的用法，将历史解释作为背景。"
         }
       ],
       "recapZh": "-t 源自 ata，原本纯计数；后期昆雅语里也要求成对。任意两个 → atta + 复数；成对的两个 → 双数。",
@@ -575,7 +575,7 @@
           "aZh": "只管数量是二，不管两者有没有配对关系。"
         },
         {
-          "qZh": "作者为什么采用「双数必须成对」这条规则？",
+          "qZh": "为什么双数优先用于成对事物？",
           "aZh": "因为本课程瞄准的第三纪昆雅语必定属于托尔金所说的「后期」昆雅语。"
         }
       ],
@@ -669,11 +669,11 @@
       "closeReadingZh": [
         {
           "headZh": "为什么「好听」也能成为一条规则",
-          "bodyZh": "在托尔金的构想里，昆雅语是精灵的母语，语音和谐不是装饰而是构词约束——就像复数用 -i 还是 -r 也由词的形状决定。所以「悦耳」在这里不是主观偏好，而是一条可操作的共时规则：避免词里堆太多 t 类音。作者把它与复数规则并列，正是在提示你：昆雅的词尾选择普遍是「看形状」，不是「看意思」。"
+          "bodyZh": "在托尔金的构想里，昆雅语是精灵的母语，语音和谐不是装饰而是构词约束——就像复数用 -i 还是 -r 也由词的形状决定。所以「悦耳」在这里不是主观偏好，而是一条可操作的共时规则：避免词里堆太多 t 类音。与复数词尾类似，这里的双数词尾主要取决于词的形式。"
         },
         {
           "headZh": "为什么辅音结尾的双数没有答案",
-          "bodyZh": "-t 直接加在辅音结尾的词上会产生昆雅音系不允许的词末辅音丛，所以大概也会优先用 -u；但如果非要用 -t，可能得先插一个元音，形成 -et 这样的长词尾。作者坦言没有例证，并在练习里绕开这个问题——这是本课唯一被明确排除在考试范围外的情形。"
+          "bodyZh": "-t 直接加在辅音结尾的词上会产生昆雅音系不允许的词末辅音丛，所以大概也会优先用 -u；但如果非要用 -t，可能得先插一个元音，形成 -et 这样的长词尾。这一搭配缺少例证，本课练习不考。"
         }
       ],
       "recapZh": "先判是否成对；再看词里有没有 t / d：有就用 -u（顶掉词尾元音），没有就用 -t。辅音结尾的情形本课不考。",
@@ -707,7 +707,7 @@
       "objectives": [
         "能举出两个不按语音判据走的化石双数",
         "能说出成对器官用 -u 的倾向及其证据强度",
-        "能区分「有传世例证」与「作者推测」的形式"
+        "能区分「有传世例证」与「推测」的形式"
       ],
       "rules": [
         {
@@ -724,7 +724,7 @@
           "bodyZh": "peu「（一对）嘴唇」这个例子提示：成对出现的身体部位（眼睛、手臂、腿等）用词尾 -u。不过如果双数词尾之前还插入了别的词尾，也可能改用 -t，这一点后面某课再谈。",
           "en": "The example peu \"(pair of) lips\" suggests that the ending -u is used in the case of body-parts occurring in pairs, such as eyes, arms, legs.",
           "zh": "peu「（一对）嘴唇」这个例子提示：成对出现的身体部位（如眼睛、手臂、腿）用词尾 -u。",
-          "exampleZh": "ranco → rancu（作者推测）；hen (hend-) → hendu"
+          "exampleZh": "ranco → rancu（推测）；hen (hend-) → hendu"
         }
       ],
       "examples": [
@@ -746,18 +746,18 @@
         {
           "en": "rancu",
           "zh": "（一个人的）一对手臂",
-          "whyZh": "作者明确标注为 best guess，没有传世例证。按成对器官用 -u 的倾向推出。"
+          "whyZh": "尚无传世例证，只能按规则推测。按成对器官用 -u 的倾向推出。"
         },
         {
           "en": "talu",
           "zh": "一对脚",
-          "whyZh": "作者推测；元音 á 在词尾前缩短，见词干一节。"
+          "whyZh": "推测；元音 á 在词尾前缩短，见词干一节。"
         }
       ],
       "pitfalls": [
         {
           "wrong": "把 rancu、talu 当成有据可查的传世形式",
-          "right": "它们是作者按规则给出的推测，教材已标注",
+          "right": "它们是根据规则类推而得",
           "whyZh": "正文对 ranco 说「is not attested, but my best guess is that it would be rancu」，对 tál 说「probably has the dual talu」。"
         },
         {
@@ -778,7 +778,7 @@
         },
         {
           "qZh": "rancu 与 talu 有传世例证吗？",
-          "aZh": "没有，都是作者按规则给出的推测，教材已明确标注。"
+          "aZh": "没有，都是根据规则类推而得。"
         }
       ],
       "bilingual": {
@@ -968,7 +968,7 @@
         {
           "wrong": "**talani",
           "right": "talami",
-          "whyZh": "原文：复数「floors」不是我们可能预期的 **talani，而是 talami。"
+          "whyZh": "原文：复数「floors」不是预期的 **talani，而是 talami。"
         },
         {
           "wrong": "以为词干是「新造出来的形式」",
@@ -978,12 +978,12 @@
       ],
       "closeReadingZh": [
         {
-          "headZh": "为什么作者说词干「透露」了古形",
-          "bodyZh": "因为音变通常只发生在特定位置。词末的限制把 m、k、nd 这类音改掉了，但词中间不受影响；于是接词尾时，那个被改掉的音又回来了。这等于让学习者通过词干看到一层更早的语言状态——这也是作者说「词干形式通常能透露该词较早阶段的样子」的意思。"
+          "headZh": "为什么词干可能保留较早的词形",
+          "bodyZh": "因为音变通常只发生在特定位置。词末的限制把 m、k、nd 这类音改掉了，但词中间不受影响；于是接词尾时，那个被改掉的音又回来了。这等于让学习者通过词干看到一层更早的语言状态——这也是「词干形式通常能透露该词较早阶段的样子」的意思。"
         },
         {
           "headZh": "不要把词干当成第三条记忆负担",
-          "bodyZh": "作者特意说明：不必记住下面所有词和例子，只要体会词干变化是怎么回事。真正要记的只有课末 12 个词里的 talan (talam-)、nér (ner-)、nís (niss-)、sar (sard-)、oron (oront-)、hen (hend-) 这几个带词干标注的词。"
+          "bodyZh": "不必记住下面所有词和例子，只要体会词干变化是怎么回事。真正要记的只有课末 12 个词里的 talan (talam-)、nér (ner-)、nís (niss-)、sar (sard-)、oron (oront-)、hen (hend-) 这几个带词干标注的词。"
         }
       ],
       "recapZh": "词干常保留更早的词形：词末不允许的音（m、k、nd）在接词尾时回归。talan → talami、filit → filici、hen → hendi。",
@@ -1242,7 +1242,7 @@
             "súrë「风」",
             "súri-",
             "（lírinen、súrinen 被视为旁证）",
-            "MC:222；作者说「有人认为」"
+            "MC:222；「有人认为」"
           ],
           [
             "rusco「狐狸」",
@@ -1267,7 +1267,7 @@
       "closeReadingZh": [
         {
           "headZh": "为什么这一节的语气明显更谨慎",
-          "bodyZh": "注意作者用词：tundur「may well be」、lómit「presumably」、súrinen「Some think」、rusco「is said to have」。四种说法都在降低确定性。原因是证据只有 SD:415 与 VT41:10 两处明确陈述，没有成体系的论述。读到这里要能分辨：哪些是必须遵守的规则（-u 顶掉词尾元音、含 t/d 用 -u），哪些只是有据的推测（本节全部）。"
+          "bodyZh": "注意原文的限定词：tundur「may well be」、lómit「presumably」、súrinen「Some think」、rusco「is said to have」。四种说法都在降低确定性。原因是证据只有 SD:415 与 VT41:10 两处明确陈述，没有成体系的论述。读到这里要能分辨：哪些是必须遵守的规则（-u 顶掉词尾元音、含 t/d 用 -u），哪些只是有据的推测（本节全部）。"
         }
       ],
       "recapZh": "词尾 -ë / -o 有时源自 -i / -u，接词尾时复原：lómi-、súri-、ruscu-、tundu-。全部属推测性规则，例证稀少。",
@@ -1282,7 +1282,7 @@
         },
         {
           "qZh": "这一节的规则确定性如何？",
-          "aZh": "较低：只有 SD:415、VT41:10 等少数明确陈述，作者用 presumably、may well be 等措辞。"
+          "aZh": "较低：只有 SD:415、VT41:10 等少数明确陈述，presumably、may well be 表明这些只是推测。"
         }
       ],
       "bilingual": {
@@ -1298,7 +1298,7 @@
       "sectionId": "stem-perspective",
       "sourceSectionId": "stem-variation",
       "titleZh": "12 · 别慌：大多数昆雅词很规矩",
-      "leadZh": "词干变化看起来吓人，但作者明确说：大多数词没有特殊词干，直接加词尾即可；需要记的会在首次出现时标注。",
+      "leadZh": "词干变化看起来吓人，但大多数词没有特殊词干，直接加词尾即可；需要记的会在首次出现时标注。",
       "objectives": [
         "能说出「大多数词无特殊词干」这一判断",
         "能说明教材在何处标注词干（首次给出该词时）",
@@ -1401,7 +1401,7 @@
         {
           "wrong": "给每个词都硬找一个词干",
           "right": "先按无词干处理，遇到教材标注再记",
-          "whyZh": "作者明确说大多数词没有独特词干；无差别地猜词干会造出并不存在的形式。"
+          "whyZh": "大多数词没有独特词干；无差别地猜词干会造出并不存在的形式。"
         },
         {
           "wrong": "把词干标注当成「另一个要背的词条」",
@@ -1412,7 +1412,7 @@
       "recapZh": "默认没有特殊词干；教材在首次出现时标注。本课 12 词里有 6 个带词干：hen、talan、nér、nís、sar、oron。",
       "selfCheckZh": [
         {
-          "qZh": "作者对「词干恐惧」的回应是什么？",
+          "qZh": "名词都需要单独记住词干吗？",
           "aZh": "大多数词没有特殊词干，直接加词尾即可；需要记的会在首次出现时标注。"
         },
         {
@@ -1444,7 +1444,7 @@
         "能指出小结里哪一句对应练习的哪一题"
       ],
       "summaryEn": "Summary of Lesson Three: In addition to the plural form(s), Quenya also has a dual number used for a pair of things forming some kind of natural or logical couple. (We must assume that two things only casually associated would be denoted by a normal plural in conjunction with the numeral atta \"two\".) The dual is formed with one out of two endings: -t or -u (the latter displaces final vowels; the dual of alda \"tree\" is therefore aldu rather than aldau). One's first choice seems to be -t, but if the word this ending is to be added to already contains a t or a d, the alternative ending -u is preferred instead (for reasons of euphony – if you like, to avoid \"crowding\" the word with t's or similar sounds!) However, there seems to be a number of old, \"fossilized\" dual forms that end in -u even though there is no d or t in the word, such as veru \"married pair\" and peu \"pair of lips\". The latter example may suggest that all body-parts occurring in pairs are denoted by dual forms in -u rather than -t, regardless of the shape of the word (though the ending -t is evidently preferred if other endings intrude before the dual ending itself; more on this later).\n\nQuite a few Quenya words subtly change when endings are appended to them, e.g. talan \"floor\" turning into talam- in the plural form talami. We would then call talam- the stem form of talan. Similarly, the final vowels -o and -ë sometimes appear as -u- and -i-, respectively, if some ending is added; thus lómë \"night\" has the stem lómi-. In many cases, the stem-form echoes the older shape of words (sounds or combinations that could not survive at the end of a word being preserved where not final), though the stem-form may also represent a contraction.",
-      "summaryZh": "第三课小结：除了复数形式之外，昆雅语还有双数，用于指构成某种天然或逻辑一对的两个事物。（我们必须假定：只是偶然相关的两个事物，会用常规复数配合数词 atta「二」来表示。）双数由两个词尾之一构成：-t 或 -u（后者顶掉词尾元音；因此 alda「树」的双数是 aldu 而不是 aldau）。首选似乎是 -t，但如果要接这个词尾的词本身已含 t 或 d，则改用另一个词尾 -u（出于悦耳——如果你愿意，也可以说是为了避免词里「挤满」t 或类似的音！）然而，似乎有一批古老的、「化石化的」双数形式以 -u 结尾，尽管词中并无 d 或 t，如 veru「已婚的一对」和 peu「一对嘴唇」。后一个例子可能提示：所有成对出现的身体部位都用 -u 双数而非 -t，不论词的形状如何（不过，如果双数词尾之前还插入了别的词尾，显然优先用 -t；这一点后面再谈）。\n\n相当多的昆雅词在接词尾时会发生细微变化，例如 talan「地板」在复数形式 talami 中变成 talam-。我们就把 talam- 称为 talan 的词干形式。同样，词尾元音 -o 和 -ë 在加词尾时有时分别表现为 -u- 和 -i-；因此 lómë「夜」有词干 lómi-。在许多情况下，词干形式呼应了词更古老的形状（那些无法在词末存活的音或组合，在非词末位置得以保留），不过词干形式也可能代表一种缩合。",
+      "summaryZh": "第三课小结：除了复数形式之外，昆雅语还有双数，用于指构成某种天然或逻辑一对的两个事物。（必须假定：只是偶然相关的两个事物，会用常规复数配合数词 atta「二」来表示。）双数由两个词尾之一构成：-t 或 -u（后者顶掉词尾元音；因此 alda「树」的双数是 aldu 而不是 aldau）。首选似乎是 -t，但如果要接这个词尾的词本身已含 t 或 d，则改用另一个词尾 -u（出于悦耳——如果你愿意，也可以说是为了避免词里「挤满」t 或类似的音！）然而，似乎有一批古老的、「化石化的」双数形式以 -u 结尾，尽管词中并无 d 或 t，如 veru「已婚的一对」和 peu「一对嘴唇」。后一个例子可能提示：所有成对出现的身体部位都用 -u 双数而非 -t，不论词的形状如何（不过，如果双数词尾之前还插入了别的词尾，显然优先用 -t；这一点后面再谈）。\n\n相当多的昆雅词在接词尾时会发生细微变化，例如 talan「地板」在复数形式 talami 中变成 talam-。talam- 就是 talan 的词干形式。同样，词尾元音 -o 和 -ë 在加词尾时有时分别表现为 -u- 和 -i-；因此 lómë「夜」有词干 lómi-。在许多情况下，词干形式呼应了词更古老的形状（那些无法在词末存活的音或组合，在非词末位置得以保留），不过词干形式也可能代表一种缩合。",
       "formulaZh": [
         "双数判定：先问「是否成对」→ 否：atta + 复数；是：进入词尾选择。",
         "词尾选择：词中含 t / d → -u（顶掉词尾元音）；不含 → -t。",
@@ -1504,7 +1504,7 @@
             "ranco",
             "手臂",
             "rancu",
-            "成对器官用 -u；作者推测"
+            "成对器官用 -u；推测"
           ],
           [
             "ando",
@@ -1577,7 +1577,7 @@
       "closeReadingZh": [
         {
           "headZh": "为什么本课的词几乎都能推出双数",
-          "bodyZh": "因为双数的判据只有一条语音条件（含不含 t / d），而词干标注已经把答案透露了一半：oront- 里有 t、sard- 里有 d、talam- 里有 t，一眼就能判。作者把词干标注放在词汇表里，实际是给了你做题的工具。"
+          "bodyZh": "因为双数的判据只有一条语音条件（含不含 t / d），而词干标注已经把答案透露了一半：oront- 里有 t、sard- 里有 d、talam- 里有 t，一眼就能判。作答时可在课末词汇表中查特殊词干。"
         },
         {
           "headZh": "表里「—（本课未给）」是什么意思",

@@ -547,7 +547,7 @@
     {
      "wrong": "以为 -t 是随便加的命令词尾",
      "right": "它与宾格 tye 同源，本义是「你（亲昵）」",
-     "whyZh": "原文说 doubtless related to the singular object pronoun tye。"
+     "whyZh": "这一形式很可能和单数宾语代词 tye 有关。"
     }
    ],
    "closeReadingZh": [
@@ -841,7 +841,7 @@
     {
      "wrong": "写 ✗ á men linda!（á 与 men 分开）",
      "right": "ámen linda!——与格粘 á",
-     "whyZh": "原文说 dative pronouns ... can be directly suffixed to the imperative particle á。"
+     "whyZh": "与格代词可直接接在祈使助词 á 后。"
     }
    ],
    "closeReadingZh": [
@@ -917,13 +917,13 @@
     {
      "wrong": "写 ✗ ánin áta carë!（两个都粘）",
      "right": "只粘一个，另一个独立",
-     "whyZh": "原文说 á 几乎不可能接一个以上的代词词尾。"
+     "whyZh": "á 大概不能接一个以上的代词词尾。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "这条是「推出来的」",
-     "bodyZh": "作者明说没有托尔金造的实例（We have no Tolkien-made example to guide us）。所以这里的两种写法是合理外推，不是硬规则——写作时选一种即可。"
+     "bodyZh": "没有托尔金造的实例（We have no Tolkien-made example to guide us）。所以这里的两种写法是合理外推，不是硬规则——写作时选一种即可。"
     }
    ],
    "recapZh": "ánin carë ta! ＝ áta carë nin!；á 只挂一个代词。",
@@ -1292,7 +1292,7 @@
    "sectionId": "ep-vowel",
    "sourceSectionId": "emphatic-pronouns",
    "titleZh": "13 · 为什么是 e-，而「我」是 i-",
-   "leadZh": "其余强调代词都以 e- 起首（elyë、emmë），只有「我」用 i-（inyë）。作者把它归到第一人称与元音 i 的长期关联，以及词根 NI。",
+   "leadZh": "其余强调代词都以 e- 起首（elyë、emmë），只有「我」用 i-（inyë）。这一用法可联系第一人称与元音 i 的长期关联，以及词根 NI。",
    "objectives": [
     "知道 e- 是通例、i- 是例外",
     "知道 emmë 的出处"
@@ -1419,13 +1419,13 @@
     {
      "wrong": "把 emmë 当现代排除式「我们」",
      "right": "现代作 elmë；emmë 转为双数",
-     "whyZh": "原文说 emmë 在词尾改动后 now it denotes a dual。"
+     "whyZh": "词尾修订后，emmë 变成双数形式。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "外推的规矩",
-     "bodyZh": "作者反复标注「可证／外推」。这不是谦虚，而是让读者知道哪些形式能放心用（elyë），哪些是重建（elmë）。"
+     "bodyZh": "区分有文献实证的形式与类推形式。这不是谦虚，而是让读者知道哪些形式能放心用（elyë），哪些是重建（elmë）。"
     }
    ],
    "recapZh": "emmë → elmë（排除式）；emmë 转为双数。",
@@ -1545,7 +1545,7 @@
     {
      "id": "r-ep36",
      "headZh": "另一重建",
-     "bodyZh": "但作者也有理由相信 -t 代表更早的 -k，则长形式或为 -ccë，强调代词便作 eccë。",
+     "bodyZh": "但-t 也可能来自更早的 -k，则长形式或为 -ccë，强调代词便作 eccë。",
      "en": "and then emphatic pronoun would probably be eccë",
      "zh": "强调代词大概作 eccë。"
     },
@@ -1619,7 +1619,7 @@
     {
      "id": "r-ep41",
      "headZh": "第三人称的困境",
-     "bodyZh": "第三人称里，托尔金确定属《魔戒》兼容昆雅的只有短词尾 -s；作者此前推测 -s 或对应更长的 -ryë（更早 -syë、-zyë）。",
+     "bodyZh": "第三人称里，托尔金确定属《魔戒》兼容昆雅的只有短词尾 -s；早期的一种推测是 -s 或对应更长的 -ryë（更早 -syë、-zyë）。",
      "en": "the short ending -s is the only form attested",
      "zh": "-s 是唯一可证的形式。"
     },
@@ -1641,7 +1641,7 @@
    "pitfalls": [
     {
      "wrong": "把 ?eryë 当可用的「他／她」强调式",
-     "right": "它建立在一串推测上，作者自己标了问号",
+     "right": "该形式建立在一系列推测上，问号标示不确定性",
      "whyZh": "原文：when we start extrapolating from extrapolations, the risk ... becomes acute。"
     }
    ],
@@ -1762,7 +1762,7 @@
     {
      "id": "r-ep50",
      "headZh": "结论",
-     "bodyZh": "他显然觉得这一版有点「过度完整」，写作者大概应避免这种系统。",
+     "bodyZh": "他显然觉得这一版有点「过度完整」，书写者大概应避免这种系统。",
      "en": "somewhat over-complete",
      "zh": "有点过度完整。"
     }
@@ -1771,7 +1771,7 @@
     {
      "wrong": "写 ✗ Nai elyë hiruvalyë",
      "right": "Nai elyë hiruva",
-     "whyZh": "原文明确指出 ending is removed from the verb，并把双重标记称作 over-complete。"
+     "whyZh": "使用独立代词后，要去掉动词上原有的主语代词词尾，避免重复标记。"
     }
    ],
    "closeReadingZh": [
@@ -1815,7 +1815,7 @@
     {
      "id": "r-ep52",
      "headZh": "例子",
-     "bodyZh": "把 hiruvalmë「we shall find」拆成两词以强调「我们」，作者猜结果会是 elmë hiruvar，而非 **elmë hiruva。",
+     "bodyZh": "把 hiruvalmë「we shall find」拆成两词以强调「我们」，可推测结果为 elmë hiruvar，而非 **elmë hiruva。",
      "en": "I guess the resulting phrase would be elmë hiruvar",
      "zh": "结果大概是 elmë hiruvar。",
      "exampleZh": "elmë hiruvar"
@@ -1919,7 +1919,7 @@
    "closeReadingZh": [
     {
      "headZh": "本节的问题意识",
-     "bodyZh": "接下来三段给两套方案：一套从所有格词尾派生（elya），一套从与格加 -ya 派生（menya、ninya）。作者最后推荐后者。"
+     "bodyZh": "接下来三段给两套方案：一套从所有格词尾派生（elya），一套从与格加 -ya 派生（menya、ninya）。仿写时优先考虑后者。"
     }
    ],
    "recapZh": "属格／所有格接法不确定；这是本节要填的洞。",
@@ -1988,7 +1988,7 @@
    "pitfalls": [
     {
      "wrong": "把 elya 当已证形式",
-     "right": "它是类推出来的，作者只称 plausible",
+     "right": "它是类推出来的，仍只能说合理可行",
      "whyZh": "原文：it certainly seems plausible to assume，而非「已证实」。"
     }
    ],
@@ -2081,7 +2081,7 @@
    "leadZh": "这套外推并非没有问题：inya 在《词源》里是形容词「female」，erya 又与形容词 erya「single, sole」同形。",
    "objectives": [
     "知道两个撞形",
-    "知道作者仍认为这些形式相当合理"
+    "理解这些形式虽缺直接例证，仍有类推依据"
    ],
    "rules": [
     {
@@ -2107,8 +2107,8 @@
     },
     {
      "id": "r-ep70",
-     "headZh": "作者的自我辩护",
-     "bodyZh": "作者承认有人会觉得这让人怀疑整套外推，但仍认为这些形式「差不多是未直接可证的形式所能达到的合理程度」。",
+     "headZh": "这一解释的依据",
+     "bodyZh": "这些形式有类推依据，仍缺少直接例证。",
      "en": "about as plausible as any forms not directly attested can be",
      "zh": "差不多是未直接可证的形式所能达到的合理程度。"
     }
@@ -2123,7 +2123,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么还要讲这套",
-     "bodyZh": "因为它是历史方案：旧版课程就这样教。作者保留它，是为了让读者读懂旧材料，同时给出更可靠的替代（下一段）。"
+     "bodyZh": "因为它是历史方案：旧版课程就这样教。阅读旧材料时需认得这一形式。实际写作可选用下一段给出的形式。"
     }
    ],
    "recapZh": "inya＝female、erya＝sole；撞形是这套方案的弱点。",
@@ -2154,9 +2154,9 @@
     {
      "id": "r-ep71",
      "headZh": "另一套",
-     "bodyZh": "已出现的还有另一套系统的证据；由于它产生的形式歧义更少，作者推荐写作者采用它。",
+     "bodyZh": "已出现的还有另一套系统的证据；由于它产生的形式歧义更少，建议书写者采用它。",
      "en": "it is certainly the system I would recommend to writers",
-     "zh": "这无疑是作者推荐给写作者的系统。"
+     "zh": "这无疑是建议给书写者的系统。"
     },
     {
      "id": "r-ep72",
@@ -2193,7 +2193,7 @@
     {
      "wrong": "写 ✗ menya luhtar（单数形式配复数名词）",
      "right": "menyë luhtar",
-     "whyZh": "原文说这些代词 in -ya should agree in number like adjectives。"
+     "whyZh": "这些带 -ya 的代词应像形容词一样保持数的一致。"
     }
    ],
    "closeReadingZh": [
@@ -2320,7 +2320,7 @@
     {
      "id": "r-ep83",
      "headZh": "练习范围",
-     "bodyZh": "由于作者初写本课程时这些独立所有格代词还远未被理解（其实几乎无可证例），它们不出现在任何练习里。",
+     "bodyZh": "这些独立所有格代词几乎没有确证，本课练习暂不采用。",
      "en": "they do not appear in any of the exercises",
      "zh": "它们不出现在任何练习里。"
     }
@@ -2335,7 +2335,7 @@
    "closeReadingZh": [
     {
      "headZh": "本节的收束",
-     "bodyZh": "从 elyë（可证）一路推到 lyenya（纯外推），作者的标注越来越谨慎。读这一节，重点不是记形式，而是学会分辨「可证／外推」。"
+     "bodyZh": "elyë 有文献例证，lyenya 则是类推。两者的证据强弱不同。读这一节，重点不是记形式，而是学会分辨「可证／外推」。"
     }
    ],
    "recapZh": "tienya、lenya／lyenya；练习不考。",
@@ -2409,7 +2409,7 @@
    "closeReadingZh": [
     {
      "headZh": "先给「词头」而非词表",
-     "bodyZh": "作者不先列疑问词，而先给 ma- 这个元素。因为昆雅的疑问词材料零碎，抓住词头比背残缺的词表更有用。"
+     "bodyZh": "先辨认 ma-，再看由它构成的疑问词。因为昆雅的疑问词材料零碎，抓住词头比背残缺的词表更有用。"
     }
    ],
    "recapZh": "疑问元素 ma-（如闪语 ma／man）。",
@@ -2440,9 +2440,9 @@
     {
      "id": "r-qw6",
      "headZh": "材料状况",
-     "bodyZh": "我们没有完整的精灵语疑问词表，但已刊材料里有一些。",
+     "bodyZh": "目前没有完整的精灵语疑问词表，但已刊材料里有一些。",
      "en": "We have nothing like a complete list of Elvish interrogative words",
-     "zh": "我们没有完整的精灵语疑问词表。"
+     "zh": "目前没有完整的精灵语疑问词表。"
     },
     {
      "id": "r-qw7",
@@ -2480,7 +2480,7 @@
     {
      "wrong": "把 men 当作 man 的合法变体",
      "right": "那是印本误读",
-     "whyZh": "原文说 there seems to be no grammatical variation that could explain the variant form。"
+     "whyZh": "这一变体似乎不能用语法差异解释。"
     }
    ],
    "closeReadingZh": [
@@ -2508,7 +2508,7 @@
    "sectionId": "qw-mana",
    "sourceSectionId": "question-words",
    "titleZh": "30 · mana「什么」与 manan「为什么」",
-   "leadZh": "「什么」的问题更麻烦：早期材料让 man 兼指 what，后期材料出现 mana。作者倾向认为 mana 就是「what」，句中没有系词。",
+   "leadZh": "「什么」的问题更麻烦：早期材料让 man 兼指 what，后期材料出现 mana。较可能的解释是认为 mana 就是「what」，句中没有系词。",
    "objectives": [
     "知道 mana＝what",
     "知道 manan 是权宜说法"
@@ -2552,13 +2552,13 @@
     {
      "id": "r-qw16",
      "headZh": "两种分析",
-     "bodyZh": "mana 可分析为 ma「what」＋系词 ná「is」（缩作 -na）；但 ma 已知另有至少两个意义，故作者怀疑此说。",
+     "bodyZh": "mana 可分析为 ma「what」＋系词 ná「is」（缩作 -na）；但 ma 已知另有至少两个意义，这一解释仍有疑问。",
      "en": "there is no explicit copula",
      "zh": "没有显式系词。"
     },
     {
      "id": "r-qw17",
-     "headZh": "作者的判断",
+     "headZh": "结论",
      "bodyZh": "更可能 mana 本身就是「what」一词，句中没有显式系词。",
      "en": "mana is simply a word for",
      "zh": "mana 本身就是「什么」一词。"
@@ -2580,14 +2580,14 @@
     },
     {
      "wrong": "把 mana 拆成 ma ＋ na",
-     "right": "作者倾向 mana 是单词「什么」",
-     "whyZh": "原文说 I tend to doubt that Tolkien intended it to mean what? as well（指 ma）。"
+     "right": "mana 较可能是一个独立的疑问词「什么」",
+     "whyZh": "ma 作为「什么」的解释缺少可靠依据。"
     }
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者如何取舍",
-     "bodyZh": "同一意义有 man、mana 两种材料，时代不同。作者的策略是：以晚期材料为准（mana），早期材料只作历史说明。这也是全书的通则。"
+     "headZh": "形式的选用依据",
+     "bodyZh": "同一意义有 man、mana 两种材料，时代不同。本课采用晚期材料中的 mana。早期形式留作历史对照。这也是全书的通则。"
     }
    ],
    "recapZh": "mana＝what；manan＝why（权宜）。",
@@ -2728,7 +2728,7 @@
    "closeReadingZh": [
     {
      "headZh": "一个词头，一套格",
-     "bodyZh": "ma- 能接格词尾，这是本节最有生产力的一点：知道 -nen 得 manen，就能推出 massë、mallo、manna。但记住作者标了 Perhaps。"
+     "bodyZh": "ma- 能接格词尾，这是本节最有生产力的一点：知道 -nen 得 manen，就能推出 massë、mallo、manna。Perhaps 表明这一解释尚属推测。"
     }
    ],
    "recapZh": "manen＝how（ma- ＋ -nen）；massë／mallo／manna 为外推。",
@@ -2858,7 +2858,7 @@
      "headZh": "推断",
      "bodyZh": "此外没有别的提及或例证；既只有英文注解可依，我们便假定 yá 在昆雅里也是后置词。",
      "en": "we may assume that yá is a postposition in Quenya as well",
-     "zh": "我们假定 yá 在昆雅里也是后置词。"
+     "zh": "yá 在昆雅里可暂作后置词理解。"
     },
     {
      "id": "r-pp10",
@@ -2873,13 +2873,13 @@
     {
      "wrong": "把 yá 放在数词前（✗ yá neldë loar）",
      "right": "后置：neldë loar yá",
-     "whyZh": "原文说 yá 假定为后置词，并给出 neldë loar yá 的译法。"
+     "whyZh": "暂把 yá 视为后置词，如 neldë loar yá「三年前」。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "「假定」的分量",
-     "bodyZh": "yá 只有一个词条、一个英文注解。作者明说 assume。所以这是可用的写法，但不是可证的语法。"
+     "bodyZh": "yá 只有一个词条、一个英文注解。 assume。所以这是可用的写法，但不是可证的语法。"
     }
    ],
    "recapZh": "yá＝ago（后置）；neldë loar yá。",
@@ -2970,7 +2970,7 @@
    "closeReadingZh": [
     {
      "headZh": "两条证据互相加强",
-     "bodyZh": "《Namárië》（诗歌）与《Markirya》（诗歌）都用 pella 后置。作者特意用「散文版未改」来排除「诗歌倒装」这个解释——这是本节最有力的一步。"
+     "bodyZh": "《Namárië》（诗歌）与《Markirya》（诗歌）都用 pella 后置。散文版也沿用这一语序，因此不能只把它解释成诗歌倒装。"
     }
    ],
    "recapZh": "pella 后置；Andúnë pella、Elenillor pella。",
@@ -2992,7 +2992,7 @@
    "sectionId": "pp-pella-prep",
    "sourceSectionId": "postpositions",
    "titleZh": "36 · pella 能作介词吗：pell' Ëa 与 han",
-   "leadZh": "旧版说「无法判断」。现在知道托尔金在一份草稿里写过 i ëa pell' Ëa「who is beyond Ëa」，但随即改用 han。作者仍建议 pella 只作后置词。",
+   "leadZh": "旧版说「无法判断」。现在知道托尔金在一份草稿里写过 i ëa pell' Ëa「who is beyond Ëa」，但随即改用 han。宜沿用 pella 的后置词用法。",
    "objectives": [
     "知道 pell' Ëa 这条例外",
     "知道 han 是另一个「beyond」"
@@ -3001,7 +3001,7 @@
     {
      "id": "r-pp18",
      "headZh": "旧版的说法",
-     "bodyZh": "作者在旧版里写：pella 能否像英文 beyond 一样作介词，无法判断。",
+     "bodyZh": "旧版尚无法判断 pella 能否像英文 beyond 一样作介词。",
      "en": "is impossible to say",
      "zh": "无法判断。"
     },
@@ -3037,23 +3037,23 @@
     },
     {
      "id": "r-pp23",
-     "headZh": "作者的建议",
-     "bodyZh": "即便如此，作者仍建议 pella 只作后置词，沿用《Namárië》与《Markirya》的语序。",
+     "headZh": "建议",
+     "bodyZh": "即便如此，宜沿用 pella 的后置词用法，沿用《Namárië》与《Markirya》的语序。",
      "en": "I would use pella as a postposition only",
-     "zh": "我建议 pella 只作后置词。"
+     "zh": "写作时，建议把 pella 用作后置词。"
     }
    ],
    "pitfalls": [
     {
      "wrong": "用 ✗ pella Andúnë",
      "right": "Andúnë pella",
-     "whyZh": "原文明确建议 pella 只作后置词，介词位用 lá 或 han。"
+     "whyZh": "写作时用 pella 作后置词，需要介词时可用 lá 或 han。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "一条「反例」的处理",
-     "bodyZh": "材料里确实有 pell' 前置的例子，作者没有隐瞒，而是说明它为何不算数（实验性、被作者自己改掉）。这种处理方式值得学：不删反例，而是解释它的地位。"
+     "bodyZh": "草稿里有过 pell' 前置的例子，但这一实验用法后来被托尔金改掉。这种处理方式值得学：不删反例，而是解释它的地位。"
     }
    ],
    "recapZh": "pell' Ëa 是实验草稿；han／lá 才是介词位；pella 只作后置词。",
@@ -3292,7 +3292,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么 írë 值得一条长注",
-     "bodyZh": "因为它的英文注解 when 极易误导。作者用整段说明：它是关系副词，不是疑问词。这是本课最实用的一条「防错」。"
+     "bodyZh": "因为它的英文注解 when 极易误导。它只作关系副词用，询问地点要用疑问词。这是本课最实用的一条「防错」。"
     }
    ],
    "recapZh": "otsëa、toltëa、inyë、elyë、elmë、elvë、man、mana、manen、pella、yá、írë。",

@@ -487,7 +487,7 @@
    "closeReadingZh": [
     {
      "headZh": "芬兰语与拉丁语两条线",
-     "bodyZh": "芬兰语给昆雅的是「用词尾而非介词」的格系统；拉丁语给的是格的名称与部分功能分类。后面遇到「向格」「离格」「位格」这些名字时，不必被拉丁术语吓住——作者本人说，记形式与功能比记拉丁名重要。"
+     "bodyZh": "芬兰语给昆雅的是「用词尾而非介词」的格系统；拉丁语给的是格的名称与部分功能分类。学习向格、离格和位格时，先掌握词尾与功能，再记术语。"
     }
    ],
    "recapZh": "本课起进入格系统；名词的屈折远不止单复数。",
@@ -534,7 +534,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么从英语讲起",
-     "bodyZh": "作者用英语词序与介词作对照，是为了让「格」这个概念落地：格不是额外装饰，而是承担英语用词序或介词承担的那份工作。后面每学一个格，都可以问：英语这里用什么手段？"
+     "bodyZh": "昆雅语的格承担英语用词序或介词表达的功能。后面每学一个格，都可以问：英语这里用什么手段？"
     }
    ],
    "recapZh": "格是名词自身的形式，用来标示它在句中的功能。",
@@ -694,7 +694,7 @@
    "closeReadingZh": [
     {
      "headZh": "两种说法，同一事实",
-     "bodyZh": "作者说「主格与宾格形式合一」或「主格接管了宾格功能」结果完全一样。这不是含糊，而是提醒：语法描述可以选择不同的切分方式，只要覆盖同样的事实。"
+     "bodyZh": "「主格与宾格形式合一」或「主格接管了宾格功能」结果完全一样。这不是含糊，而是提醒：语法描述可以选择不同的切分方式，只要覆盖同样的事实。"
     }
    ],
    "recapZh": "主格作主语；书本昆雅另有宾格 ciryá，第三纪已并入主格。",
@@ -729,7 +729,7 @@
     {
      "id": "rule-case-list",
      "headZh": "八格清单",
-     "bodyZh": "属格、所有格、与格、向格、离格、位格、工具格，加上主格共八项（作者说昆雅有九或十个格，因为还有 Plotz 信里那个未命名的格，以及术语上的伸缩）。宾格是流亡者昆雅中唯一丢失的格。",
+     "bodyZh": "属格、所有格、与格、向格、离格、位格、工具格，加上主格共八项（昆雅有九或十个格，因为还有 Plotz 信里那个未命名的格，以及术语上的伸缩）。宾格是流亡者昆雅中唯一丢失的格。",
      "en": "the genitive, the possessive, the dative, the allative, the ablative, the locative, and the instrumental",
      "zh": "属格、所有格、与格、向格、离格、位格、工具格。"
     }
@@ -793,7 +793,7 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "为什么作者说「别管拉丁名」",
+     "headZh": "为什么「别管拉丁名」",
      "bodyZh": "名称只是索引。真正要掌握的是每个格承担哪些功能、词尾怎么加。后面练习里出现 genitive／possessive 的区分时，回到功能而不是名称去判断。"
     }
    ],
@@ -829,7 +829,7 @@
     {
      "id": "rule-plotz",
      "headZh": "Plotz 信：少见的硬证据",
-     "bodyZh": "第 11–16 课逐个讨论各格。正因为有那封 Plotz 信（托尔金寄给 Dick Plotz 的格词尾表），我们讨论昆雅语法时立足点比平时稳。",
+     "bodyZh": "第 11–16 课逐个讨论各格。正因为有那封 Plotz 信（托尔金寄给 Dick Plotz 的格词尾表），讨论昆雅语法时立足点比平时稳。",
      "en": "Precisely because we have the blessed Plotz Letter, we are now on somewhat more solid ground",
      "zh": "正因为有那封可贵的 Plotz 信，我们现在的立足点比平时要稳一些。"
     }
@@ -838,7 +838,7 @@
     {
      "wrong": "以为所有格词尾都同样有据",
      "right": "Plotz 信覆盖的与仅靠推断的，证据等级不同",
-     "whyZh": "作者在每节都会标出「Plotz 信有」还是「推测」。"
+     "whyZh": "各节区分 Plotz 信所载的形式和推测形式。"
     }
    ],
    "closeReadingZh": [
@@ -912,7 +912,7 @@
    "sectionId": "gen-eng-form",
    "sourceSectionId": "the-genitive",
    "titleZh": "09 · 英语属格的形态：'s 与 -s'",
-   "leadZh": "单数加 's（girl's），复数与复数词尾 -s 合并，书写上用撇号提示（girls'）。作者顺带抱怨拼写 genetive。",
+   "leadZh": "单数加 's（girl's），复数与复数词尾 -s 合并，书写上用撇号提示（girls'）。英语术语拼作 genitive。",
    "objectives": [
     "能写出英语属格单复数形式",
     "知道属格拼写不是 genetive"
@@ -991,7 +991,7 @@
    "closeReadingZh": [
     {
      "headZh": "「地点属格」这个提法",
-     "bodyZh": "Britain's finest artists 被作者称为 genitive of location。这条会在本课后面（Calaciryo míri、Menelo eleni）反复出现，也是练习 B、F、I、L 的考点。"
+     "bodyZh": "Britain's finest artists 被称为地点属格（genitive of location）。这条会在本课后面（Calaciryo míri、Menelo eleni）反复出现，也是练习 B、F、I、L 的考点。"
     }
    ],
    "recapZh": "属格表来源或拥有，也表家庭、地点等关系。",
@@ -1226,7 +1226,7 @@
      "headZh": "-u 词干：curuo",
      "bodyZh": "以 -o 结尾但有 -u 特殊词干形式的名词（如 curo、curu-「巧具」），属格大概是 curuo。",
      "en": "we would probably see curuo as the genitive form",
-     "zh": "我们大概会看到 curuo 作为属格形式。",
+     "zh": "大概会看到 curuo 作为属格形式。",
      "exampleZh": "curo → curuo"
     }
    ],
@@ -1413,7 +1413,7 @@
    "closeReadingZh": [
     {
      "headZh": "译法选择的理由",
-     "bodyZh": "作者说 \"Stars' brightest\" 或 \"the Silmarils' History\" 都不是好英语。这不是文体偏好，而是因为昆雅属格覆盖的功能比英语 's 广；用 of 结构才装得下「来源、部分、关于」这些意味。"
+     "bodyZh": " \"Stars' brightest\" 或 \"the Silmarils' History\" 都不是好英语。这不是文体偏好，而是因为昆雅属格覆盖的功能比英语 's 广；用 of 结构才装得下「来源、部分、关于」这些意味。"
     }
    ],
    "recapZh": "Silmarillion＝Silmarilli + -on；Quenta Silmarillion＝精灵宝钻的历史。",
@@ -1435,7 +1435,7 @@
    "sectionId": "gen-dual",
    "sourceSectionId": "the-genitive",
    "titleZh": "19 · 双数属格 -to：ciryato；以及 Alduto／Alduo 的悬案",
-   "leadZh": "双数属格＝-t + -o = -to（ciryato「一对船的」）。但主格双数为 -u 的名词（Aldu）该作 Alduto 还是 Alduo，Plotz 信未答，作者在练习里避开。",
+   "leadZh": "双数属格＝-t + -o = -to（ciryato「一对船的」）。但主格双数为 -u 的名词（Aldu）该作 Alduto 还是 Alduo，Plotz 信未给出答案，本课练习暂不采用这两种形式。",
    "objectives": [
     "能构成 -t 双数的属格",
     "能说明 -u 双数的两种可能"
@@ -1452,7 +1452,7 @@
     {
      "id": "rule-gen-dual-u",
      "headZh": "-u 双数：Alduto 还是 Alduo？",
-     "bodyZh": "主格双数为 -u 的名词（Aldu「两棵树」），属格可能是 Alduto（双重双数标记，如有据的 elenion、aldaron 含双重复数标记），也可能是 Alduo（u 取代 t）。已刊材料无法定论，作者在练习中避开。",
+     "bodyZh": "主格双数为 -u 的名词（Aldu「两棵树」），属格可能是 Alduto（双重双数标记，如有据的 elenion、aldaron 含双重复数标记），也可能是 Alduo（u 取代 t）。已刊材料不足以定论，练习暂不采用这一形式。",
      "en": "should the genitive \"of (the) Two Trees\" be Alduto or Alduo?",
      "zh": "属格「两棵树的」该是 Alduto 还是 Alduo？",
      "exampleZh": "Alduto（?）／Alduo（?）"
@@ -1569,7 +1569,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么这条最要紧",
-     "bodyZh": "学习者最容易把母语的「的」直接映射成 -o。作者用一整节否定这一点，说明后面所有属格用法（来源、部分、关系、关于）都建立在「不是拥有」这个前提上。"
+     "bodyZh": "学习者最容易把母语的「的」直接映射成 -o。昆雅属格可表示来源、部分、关系和所谈论的主题。单纯的拥有关系通常用所有格。"
     }
    ],
    "recapZh": "昆雅属格不表简单拥有；拥有用所有格。",
@@ -1930,7 +1930,7 @@
    "closeReadingZh": [
     {
      "headZh": "nostari 的两种译法",
-     "bodyZh": "Letters:308 作「美之子的父母」，SD:73 更字面作「美者的生者」。两种译法对应两种分析：家庭关系，或施动者与对象的关系。作者说两种都说得通。"
+     "bodyZh": "Letters:308 作「美之子的父母」，SD:73 更字面作「美者的生者」。两种译法对应两种分析：家庭关系，或施动者与对象的关系。两种都说得通。"
     }
    ],
    "recapZh": "属格表家庭关系；Indis i·Ciryamo 说明它不能全归于来源。",
@@ -1985,7 +1985,7 @@
    "closeReadingZh": [
     {
      "headZh": "三种被统治对象",
-     "bodyZh": "人被统治（Sindaron）、区域被统治（Lestanórëo）、物被统治（Million）——同一属格覆盖三者。这正是作者说属格功能「比英语属格窄、但比拥有宽」的具体表现。"
+     "bodyZh": "人被统治（Sindaron）、区域被统治（Lestanórëo）、物被统治（Million）——同一属格覆盖三者。这正是属格功能「比英语属格窄、但比拥有宽」的具体表现。"
     }
    ],
    "recapZh": "属格表统治者与被统治者（人、区域、物）。",
@@ -2025,7 +2025,7 @@
    "pitfalls": [
     {
      "wrong": "把 nyarnen i Eldo 当有据形式引用",
-     "right": "它是类推，原文说 We lack attested examples",
+     "right": "这是类推形式，尚无直接例证",
      "whyZh": "原文明确标注缺例。"
     }
    ],
@@ -2072,7 +2072,7 @@
    "pitfalls": [
     {
      "wrong": "非要在数种解读中挑一个「正确」的",
-     "right": "原文说数种意味可能同时存在",
+     "right": "这几种意义可能同时存在",
      "whyZh": "原文：several or all of these shades of meaning could be involved at the same time。"
     }
    ],
@@ -2251,11 +2251,11 @@
    ],
    "rules": [
     {
-     "id": "rule-gen-pred",
+     "id": "rule-gen-pred-quenya",
      "headZh": "谓语属格：类推",
      "bodyZh": "没有昆雅属格作句子谓语的有据例子，但也没理由怀疑「这环是 Sauron 的」可作 i corma ná Saurondo。Sauron 之名大概有词干 Saurond-（Letters:380）。",
      "en": "We have no attested example of a Quenya genitive form functioning as the predicate of a sentence",
-     "zh": "我们没有昆雅属格作句子谓语的有据例子。",
+     "zh": "昆雅语属格作句子谓语尚无直接例证。",
      "exampleZh": "i corma ná Saurondo"
     }
    ],
@@ -2323,7 +2323,7 @@
    "closeReadingZh": [
     {
      "headZh": "Rúmilo equessi 与 equessi Rúmilo",
-     "bodyZh": "作者说两者都可用于「Rúmil 的言论」——即前置与后置都合法。差别在语感与上下文，不在语法。写作用后置更稳。"
+     "bodyZh": "两者都可用于「Rúmil 的言论」——即前置与后置都合法。差别在语感与上下文，不在语法。写作用后置更稳。"
     }
    ],
    "recapZh": "属格可前置（诗体／誓言）也可后置（常态，同 of 结构）。",
@@ -2365,7 +2365,7 @@
     {
      "wrong": "i alcaro Aman",
      "right": "Amano alcar 或 (i) alcar Amano",
-     "whyZh": "原文说 i alcaro Aman 意为「荣光的 Aman」，恰好反了。"
+     "whyZh": "i alcaro Aman 意为「荣光的 Aman」，恰好反了。"
     }
    ],
    "closeReadingZh": [
@@ -2393,16 +2393,16 @@
    "sectionId": "gen-prep-order",
    "sourceSectionId": "the-genitive",
    "titleZh": "38 · 介词 + 属格：Vardo nu luini tellumar 的怪词序",
-   "leadZh": "散文体 Namárië 有 Vardo nu luini tellumar「Varda 的 under 蓝色穹顶」，介词跟在属格后；但同书也有 ve aldaron rámar（介词 + 属格 + 名词）。作者建议用后者。",
+   "leadZh": "散文体 Namárië 有 Vardo nu luini tellumar「Varda 的 under 蓝色穹顶」，介词跟在属格后；但同书也有 ve aldaron rámar（介词 + 属格 + 名词）。建议用后者。",
    "objectives": [
     "能描述两种介词词序",
-    "知道作者推荐哪一种"
+    "知道建议哪一种"
    ],
    "rules": [
     {
      "id": "rule-prep-order",
      "headZh": "介词与属格的词序",
-     "bodyZh": "Vardo nu luini tellumar 字面「Varda 的 under 蓝色穹顶」，介词在属格之后；而 ve aldaron rámar 是介词 + 属格 + 名词。作者说至少现阶段总用后者，并怀疑前者是笔误或极深奥句法。",
+     "bodyZh": "Vardo nu luini tellumar 字面「Varda 的 under 蓝色穹顶」，介词在属格之后；而 ve aldaron rámar 是介词 + 属格 + 名词。至少现阶段总用后者，并怀疑前者是笔误或极深奥句法。",
      "en": "Tolkien translated this as \"under Varda's blue domes\"",
      "zh": "托尔金把这一句译作 “under Varda's blue domes”。",
      "exampleZh": "ve aldaron rámar（推荐）"
@@ -2418,13 +2418,13 @@
    "closeReadingZh": [
     {
      "headZh": "孤例与推荐用法",
-     "bodyZh": "作者没有否定 Vardo nu luini tellumar 的合法性（它出自托尔金手笔），但明确说写作时用另一种。这是本课反复出现的态度：孤例记录在案，仿写取稳妥。"
+     "bodyZh": "Vardo nu luini tellumar 有托尔金手稿为证，仿写时优先用较常见的词序。这是本课反复出现的态度：孤例记录在案，仿写取稳妥。"
     }
    ],
    "recapZh": "介词短语用「介词 + 属格 + 名词」：ve aldaron rámar。",
    "selfCheckZh": [
     {
-     "qZh": "作者推荐哪种词序？",
+     "qZh": "建议哪种词序？",
      "aZh": "介词 + 属格 + 名词（ve aldaron rámar）。"
     }
    ],
@@ -2472,7 +2472,7 @@
    "closeReadingZh": [
     {
      "headZh": "与英语的异同",
-     "bodyZh": "英语 the Elves' language 里 language 前没有 the，但仍是限定；昆雅同理。作者说体系其实相同，只多一个复杂：昆雅属格可后置，容易让人误以为是 of 结构（因而不是限定）——其实照样限定。"
+     "bodyZh": "英语 the Elves' language 里 language 前没有 the，但仍是限定；昆雅同理。体系其实相同，只多一个复杂：昆雅属格可后置，容易让人误以为是 of 结构（因而不是限定）——其实照样限定。"
     }
    ],
    "recapZh": "属格使名词限定；后置属格前的 i 可选。",
@@ -2495,7 +2495,7 @@
    "sectionId": "gen-article2",
    "sourceSectionId": "the-genitive",
    "titleZh": "40 · 前置属格后能不能加 i",
-   "leadZh": "没有前置属格后接冠词的有据例。Rúmilo equessi 有效；Rúmilo i equessi 则不确定，作者会避开。",
+   "leadZh": "没有前置属格后接冠词的有据例。Rúmilo equessi 有效；Rúmilo i equessi 则不确定，本课练习暂不采用。",
    "objectives": [
     "知道这是无据构造",
     "能给出稳妥写法"
@@ -2504,7 +2504,7 @@
     {
      "id": "rule-gen-article2",
      "headZh": "Rúmilo i equessi：不确定",
-     "bodyZh": "没有前置属格后接冠词的有据例子。Rúmilo equessi「Rúmil 的言论」当然有效，但 Rúmilo i equessi 是否可行无人知道，可能像英语 “Rúmil's the sayings” 一样怪；作者会避开。",
+     "bodyZh": "没有前置属格后接冠词的有据例子。Rúmilo equessi「Rúmil 的言论」当然有效，但 Rúmilo i equessi 是否可行无人知道，可能像英语 “Rúmil's the sayings” 一样怪；本课练习暂不采用。",
      "en": "No attested example of a preceding genitive is followed by an article.",
      "zh": "没有前置属格后接冠词的有据例子。",
      "exampleZh": "Rúmilo equessi（稳妥）"
@@ -2514,7 +2514,7 @@
     {
      "wrong": "写 Rúmilo i equessi",
      "right": "写 Rúmilo equessi",
-     "whyZh": "原文说这是 uncertain and unattested construction。"
+     "whyZh": "这一构形存疑，尚无文献例证。"
     }
    ],
    "closeReadingZh": [

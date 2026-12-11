@@ -215,7 +215,7 @@
    "sectionId": "we-inclusive"
   },
   {
-   "labelZh": "作者的 we",
+   "labelZh": "包含读者的 we",
    "noteZh": "包含读者",
    "sectionId": "we-author"
   },
@@ -479,7 +479,7 @@
   },
   {
    "step": 42,
-   "labelZh": "作者的「我们」",
+   "labelZh": "包含读者的「我们」",
    "sectionId": "we-author"
   },
   {
@@ -676,7 +676,7 @@
     {
      "wrong": "把英语的 to／for 当成「与格介词」",
      "right": "它们是补偿手段；昆雅直接用格词尾",
-     "whyZh": "原文说英语「has no distinct dative case」，to／for 是用来 simulate（模拟）它的。"
+     "whyZh": "英语没有专门的与格形式，通常用 to 或 for 表达相应的功能。"
     }
    ],
    "closeReadingZh": [
@@ -859,7 +859,7 @@
    "closeReadingZh": [
     {
      "headZh": "两句话的差别只在语用",
-     "bodyZh": "i nér antuva i parma Eldan 与 i nér antuva Eldan i parma 命题相同，后者英语可作 the man will give an Elf the book。原文说「谁先谁后也许并不太要紧」——这就是判断依据：差别在强调，不在真假。"
+     "bodyZh": "i nér antuva i parma Eldan 与 i nér antuva Eldan i parma 命题相同，后者英语可作 the man will give an Elf the book。两种语序都可能成立，差别主要在强调的成分。"
     }
    ],
    "recapZh": "ciryan、lassen；名词与格 -n；词序自由。",
@@ -938,10 +938,10 @@
    "sectionId": "dat-i",
    "sourceSectionId": "the-dative-case",
    "titleZh": "08 · tári 的麻烦：tárin 兼单复数？",
-   "leadZh": "与 -iva 一样，-in 加到 -i 结尾或 -i 词干的名词上会撞车。作者倾向认为 tárin 兼作单数与复数。",
+   "leadZh": "与 -iva 一样，-in 加到 -i 结尾或 -i 词干的名词上会撞车。较可能的解释是认为 tárin 兼作单数与复数。",
    "objectives": [
     "知道 tárin 的歧义来源",
-    "知道作者为何怀疑 tárín 不成立"
+    "能说明 tárín 的证据局限"
    ],
    "rules": [
     {
@@ -954,7 +954,7 @@
     {
      "id": "r-dat-i2",
      "headZh": "为何不写 tárín",
-     "bodyZh": "可以设想合并成长 í，得 tárín；但昆雅极少在末位非重读音节有长元音（palantír 是例外），所以作者认为 tárín 不太可能，宁可让 tárin 兼两数、靠上下文判断。",
+     "bodyZh": "可以设想合并成长 í，得 tárín；但昆雅极少在末位非重读音节有长元音（palantír 是例外），所以可理解为 tárín 不太可能，宁可让 tárin 兼两数、靠上下文判断。",
      "en": "Quenya rarely has a long vowel in a final unaccented syllable",
      "zh": "昆雅很少在末位非重读音节里有长元音。"
     }
@@ -969,7 +969,7 @@
    "closeReadingZh": [
     {
      "headZh": "「不确定」也是知识点",
-     "bodyZh": "这一段没有给答案，只给倾向与理由。读原著时要区分「托尔金写的」与「作者推测的」——本课多处如此（Alduen、veruen 亦然）。"
+     "bodyZh": "这一段没有给答案，只给倾向与理由。读原著时要区分「托尔金写的」与「推测的」——本课多处如此（Alduen、veruen 亦然）。"
     }
    ],
    "recapZh": "tárin 兼单复数；tárín 不太可能。",
@@ -1451,7 +1451,7 @@
     },
     {
      "id": "r-dat-du3",
-     "headZh": "作者自己踩刹车",
+     "headZh": "证据到此为止",
      "bodyZh": "原文紧接着说立足点不牢，不会据此造练习。这一句本身就是重要的方法论提示。",
      "en": "I will not construct any exercises based on such hypotheses",
      "zh": "我不会据此造任何练习。"
@@ -1604,7 +1604,7 @@
     {
      "id": "r-ger-i3",
      "headZh": "Martsch 的选择",
-     "bodyZh": "Nancy Martsch 的 Basic Quenya 通篇用 -ië 作不定式词尾——写在那条语料可获见之前。作者说这未必错，因为托尔金确实设想过古精灵语的 -ie 不定式。",
+     "bodyZh": "Nancy Martsch 的 Basic Quenya 通篇用 -ië 作不定式词尾——写在那条语料可获见之前。这未必错，因为托尔金确实设想过古精灵语的 -ie 不定式。",
      "en": "Nancy Martsch uses -ië as the Quenya infinitival ending throughout",
      "zh": "Nancy Martsch 通篇用 -ië 作昆雅不定式词尾。"
     }
@@ -1619,7 +1619,7 @@
    "closeReadingZh": [
     {
      "headZh": "两个传统并存",
-     "bodyZh": "一条线是 polin quetë（词干不定式），一条线是 Martsch 的 -ië。作者的态度是：两条都能找到依据，但 -ië 更宜称 gerund。这就为下一段的术语讨论铺路。"
+     "bodyZh": "一条线是 polin quetë（词干不定式），一条线是 Martsch 的 -ië。证据的限度是：两条都能找到依据，但 -ië 更宜称 gerund。这就为下一段的术语讨论铺路。"
     }
    ],
    "recapZh": "polin quetë；-ië 更宜称 gerund。",
@@ -1747,7 +1747,7 @@
    "sectionId": "ger-subject",
    "sourceSectionId": "the-gerund",
    "titleZh": "23 · 作主语：Hirië harma caruva nér alya",
-   "leadZh": "作者自造三例示范 gerund 作主语，其中两例还带宾语。第三例不带宾语也能成立。",
+   "leadZh": "对照三个构拟例句，观察动名词作主语，其中两例的动名词还带宾语。第三例不带宾语也能成立。",
    "objectives": [
     "能分析三个例句的结构",
     "知道 gerund 作主语时可不带宾语"
@@ -1801,8 +1801,8 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "注意作者标注「自造」",
-     "bodyZh": "原文说 these examples 是作者按规则构造的，语料里并无实证。所以它们是「合理推演」，不是托尔金原句——引用时要分清。"
+     "headZh": "区分构拟与文献例证",
+     "bodyZh": "这些例句是按规则构拟的，没有相同形式的文献实证。所以它们是「合理推演」，不是托尔金原句——引用时要分清。"
     }
    ],
    "recapZh": "gerund 作主语；可带宾语，也可不带。",
@@ -1843,7 +1843,7 @@
     {
      "id": "r-ger-o2",
      "headZh": "可换不定式",
-     "bodyZh": "也可说 melin tirë i aiwi（用不定式代替 gerund）。作者说两者在许多语境大概可互换。",
+     "bodyZh": "也可说 melin tirë i aiwi（用不定式代替 gerund）。两者在许多语境大概可互换。",
      "en": "Gerunds and infinitives may well be interchangeable in many contexts",
      "zh": "gerund 与不定式在许多语境里大概可以互换。"
     }
@@ -1858,7 +1858,7 @@
    "closeReadingZh": [
     {
      "headZh": "何时用哪个",
-     "bodyZh": "作者给的实际建议是：作主语时用 gerund 较稳；作宾语时两者皆可。这条建议在下一段的「术语之争」里会再被确认。"
+     "bodyZh": "作主语时宜用动名词；作宾语时两者皆可。这条建议在下一段的「术语之争」里会再被确认。"
     }
    ],
    "recapZh": "melin tirië i aiwi；也可 melin tirë i aiwi。",
@@ -1880,7 +1880,7 @@
    "sectionId": "ger-term",
    "sourceSectionId": "the-gerund",
    "titleZh": "25 · 术语之争：-ië 到底是不是不定式",
-   "leadZh": "托尔金自己把 -ië 既称 infinitival 又称 gerundial。作者主张：把它主要当 gerund 更稳妥。",
+   "leadZh": "托尔金自己把 -ië 既称 infinitival 又称 gerundial。较稳妥的分析是：把它主要当 gerund 更稳妥。",
    "objectives": [
     "知道托尔金的双重称法",
     "知道 polin quetë 排除了「-ië 是万能不定式」"
@@ -1902,7 +1902,7 @@
     },
     {
      "id": "r-ger-t3",
-     "headZh": "作者的保守建议",
+     "headZh": "较稳妥的用法",
      "bodyZh": "遇到「我想找到宝物」这类，用最简单的不定式 hirë 比 merin hirië 稳妥。",
      "en": "It may be safer to use the simplest infinitive, hirë",
      "zh": "用最简单的不定式 hirë 也许更稳妥。"
@@ -1912,19 +1912,19 @@
     {
      "wrong": "把 merin hirië 当标准译法",
      "right": "用 merin hirë 更稳",
-     "whyZh": "原文建议用最简单的 infinitive hirë，并把 hirië 类比英语 I want finding a treasure 的别扭。"
+     "whyZh": "宜用普通不定式 hirë。使用 hirië 相当于英语的 I want finding a treasure，读起来不自然。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "「不确定」要如实标出",
-     "bodyZh": "这一段通篇是问句，没有断言。作者的做法值得学：把无证据的地方标成疑问，而不是编一个规则填上。"
+     "bodyZh": "这一段通篇是问句，没有断言。本课的做法值得学：把无证据的地方标成疑问，而不是编一个规则填上。"
     }
    ],
    "recapZh": "-ië 主要作 gerund；表「想做」用 hirë。",
    "selfCheckZh": [
     {
-     "qZh": "「我想找到宝物」作者建议怎么写？",
+     "qZh": "「我想找到宝物」建议怎么写？",
      "aZh": "merin hirë（用不定式）。"
     }
    ],
@@ -1940,23 +1940,23 @@
    "sectionId": "ger-choice",
    "sourceSectionId": "the-gerund",
    "titleZh": "26 · 作主语时为何宁用 gerund",
-   "leadZh": "英语里 to err 与 erring 可换；昆雅没有例证，作者的建议是：作主语时用 gerund 更稳。",
+   "leadZh": "英语里 to err 与 erring 可换；昆雅没有例证，作主语时，用动名词更稳妥。",
    "objectives": [
-    "知道作者对主语位置的取舍",
+    "能说明主语位置的证据和推荐用法",
     "知道这条建议只是倾向，不是硬规则"
    ],
    "rules": [
     {
      "id": "r-ger-c1",
      "headZh": "英语可换、昆雅有倾向",
-     "bodyZh": "To err is human, to forgive is divine 与 Erring is human, forgiving is divine 同义。昆雅里作者认为作主语时用 gerund（-ië）更稳妥。",
+     "bodyZh": "To err is human, to forgive is divine 与 Erring is human, forgiving is divine 同义。昆雅里可理解为作主语时用 gerund（-ië）更稳妥。",
      "en": "To err is human, to forgive is divine",
      "zh": "犯错是人之常情，宽恕是神性。"
     },
     {
      "id": "r-ger-c2",
      "headZh": "但没有例证",
-     "bodyZh": "作者紧接着承认：既无实例，就无法有把握地说托尔金会接受什么。这是倾向，不是规则。",
+     "bodyZh": "缺少例证，无法确定哪种写法符合托尔金的用法。这是倾向，不是规则。",
      "en": "it is presently impossible to say with any confidence",
      "zh": "目前无法有把握地说。"
     }
@@ -1964,7 +1964,7 @@
    "pitfalls": [
     {
      "wrong": "把「作主语用 gerund」当硬规则",
-     "right": "只是作者的稳妥倾向，无实证",
+     "right": "这是较稳妥的暂拟，仍无实证",
      "whyZh": "原文：since we have no actual examples, it is presently impossible to say ... what Tolkien would have thought of as acceptable。"
     }
    ],
@@ -1978,7 +1978,7 @@
    "selfCheckZh": [
     {
      "qZh": "「作主语用 gerund」有实证吗？",
-     "aZh": "没有，只是作者的稳妥建议。"
+     "aZh": "没有直接例证，这只是较稳妥的选择。"
     }
    ],
    "bilingual": {
@@ -2002,7 +2002,7 @@
     {
      "id": "r-ger-p1",
      "headZh": "直译可疑",
-     "bodyZh": "把 They have come to see the king 直译作 ?utúlientë cenë i aran，作者「tends to doubt」这结构成立。问号与怀疑都是原文的。",
+     "bodyZh": "把 They have come to see the king 直译作 ?utúlientë cenë i aran，这一构形尚无可靠依据。问号与怀疑都是原文的。",
      "en": "?utúlientë cenë i aran",
      "zh": "（可疑）他们来看到国王。"
     },
@@ -2070,7 +2070,7 @@
    "closeReadingZh": [
     {
      "headZh": "最短的证据，最大的信息量",
-     "bodyZh": "这一句只有十来个词，却同时确立了 gerund 的两种身分。读原著时，这类注释往往比正文更有价值——它是作者自己的语法判断。"
+     "bodyZh": "这一句只有十来个词，却同时确立了 gerund 的两种身分。阅读这些注释时，区分分析判断与文献例证。"
     }
    ],
    "recapZh": "enyalien：与格 ＋ 直接宾语并存。",
@@ -2117,7 +2117,7 @@
     {
      "wrong": "把 enyalien 当纯粹的介词短语",
      "right": "它是一个带与格的 gerund，还能带宾语",
-     "whyZh": "原文强调 gerund 可像名词一样 receive case endings。"
+     "whyZh": "动名词可以像名词一样接格词尾。"
     }
    ],
    "closeReadingZh": [
@@ -2161,7 +2161,7 @@
     {
      "id": "r-ger-r2",
      "headZh": "词序不必照搬",
-     "bodyZh": "若死板照搬《Cirion 的誓言》把 gerund 放句末，就得说 utúlientë i aran cenien。作者说昆雅词序大概相当灵活，不必如此。",
+     "bodyZh": "若死板照搬《Cirion 的誓言》把 gerund 放句末，就得说 utúlientë i aran cenien。昆雅词序大概相当灵活，不必如此。",
      "en": "Quenya word order is in all likelihood quite flexible",
      "zh": "昆雅词序大概相当灵活。"
     }
@@ -2222,7 +2222,7 @@
    "closeReadingZh": [
     {
      "headZh": "为何放到最后",
-     "bodyZh": "作者说「我 saved this problem for the end」，因为这里没有直接例证，只能靠间接推演。把最不确定的放最后，是这类教材的诚实做法。"
+     "bodyZh": "「我 saved this problem for the end」，因为这里没有直接例证，只能靠间接推演。把最不确定的放最后，是这类教材的诚实做法。"
     }
    ],
    "recapZh": "orta- → ortië；nurta- → nurtië。",
@@ -2282,7 +2282,7 @@
    "closeReadingZh": [
     {
      "headZh": "证据分级",
-     "bodyZh": "三条证据强度依次是：orië（昆雅，但未明确指认）＞ ortie（近亲语言）＞ nainië（两可）。作者没有把它们混为一谈，读者也不该。"
+     "bodyZh": "三条证据强度依次是：orië（昆雅，但未明确指认）＞ ortie（近亲语言）＞ nainië（两可）。阅读和仿写时应区分这些形式。"
     }
    ],
    "recapZh": "ortie／orië／nainië 三条旁证。",
@@ -2442,7 +2442,7 @@
     {
      "wrong": "把动词后的 -n 一律当「我」",
      "right": "也可能只是与格 -n；看它附在什么上",
-     "whyZh": "原文在讲代词词尾时特意加括号警告这一点。"
+     "whyZh": "代词词尾时特意加括号警告这一点。"
     }
    ],
    "closeReadingZh": [
@@ -2539,7 +2539,7 @@
     {
      "id": "r-we-m2",
      "headZh": "两套并存",
-     "bodyZh": "于是「我们」忽然不是 -lmë 而是 -mmë。作者不掩饰：这是个「zoo」。",
+     "bodyZh": "于是「我们」忽然不是 -lmë 而是 -mmë。现有材料中的形式较多，尚难归为统一体系。",
      "en": "the pronominal ending for \"we\" is suddenly not -lmë, but rather -mmë",
      "zh": "「我们」的代词词尾忽然不是 -lmë，而是 -mmë。"
     }
@@ -2600,7 +2600,7 @@
    "pitfalls": [
     {
      "wrong": "把 -lwë 与 -lvë 当拼写自由",
-     "right": "作者认为 -lvë 更可信，并统一用 -lvë",
+     "right": "可理解为 -lvë 更可信，并统一用 -lvë",
      "whyZh": "原文：Various explanations have been offered, none entirely convincing. I will use -lvë here。"
     }
    ],
@@ -2787,19 +2787,19 @@
   {
    "sectionId": "we-author",
    "sourceSectionId": "the-pronoun-quot-we-quot",
-   "titleZh": "41 · 作者的「我们」",
-   "leadZh": "本课程作者自称「我们」时把读者包含在内，所以那是包含式；只指自己的「帝王式我们」只能是排除式。",
+   "titleZh": "41 · 包含读者的「我们」",
+   "leadZh": "「我们」同时指说话者和读者时，使用包含式；只指自己的「帝王式我们」只能是排除式。",
    "objectives": [
-    "能判断作者的 we 属哪一类",
+    "能判断包含读者的 we 属哪一类",
     "知道「帝王式我们」必为排除式"
    ],
    "rules": [
     {
      "id": "r-we-a1",
      "headZh": "包含读者的 we",
-     "bodyZh": "作者用「我们」指自己与读者，并在文中直接对读者说话，所以是包含式。",
+     "bodyZh": "「我们」同时指说话者和读者时，使用包含式。",
      "en": "The author tends to include the reader in this \"we\"",
-     "zh": "作者倾向于把读者包含进这个「我们」。"
+     "zh": "这里的「我们」包括读者，属于包含式。"
     },
     {
      "id": "r-we-a2",
@@ -2822,7 +2822,7 @@
      "bodyZh": "这段是全书最像闲聊的地方，但它给出了一条可用的判据：看说话人是否把对方算进来。笑话只是包装。"
     }
    ],
-   "recapZh": "作者的 we ＝ 包含式；帝王式 we ＝ 排除式。",
+   "recapZh": "包含读者的 we ＝ 包含式；帝王式 we ＝ 排除式。",
    "selfCheckZh": [
     {
      "qZh": "「朕」式的 we 属哪类？",
@@ -2872,7 +2872,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么还要讲旧格局",
-     "bodyZh": "因为语料横跨几十年，不标阶段就没法读。作者先把旧格局立清楚，下一段讲修订时才有对照。"
+     "bodyZh": "因为语料横跨几十年，不标阶段就没法读。先认识旧体系，再对照修订后的形式。"
     }
    ],
    "recapZh": "第一版：-lmë 包含、-mmë 排除。",
@@ -2925,7 +2925,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么这条修订算「正典」",
-     "bodyZh": "因为它被写进 LotR 第二版（1966）。作者的理由很实在：读者手上的书就是这个形式，教学必须跟上。"
+     "bodyZh": "因为它被写进 LotR 第二版（1966）。优先掌握现行版本所用的形式。"
     }
    ],
    "recapZh": "omentielmo → omentielvo；-lm- 改为排除式。",
@@ -2993,7 +2993,7 @@
    "sectionId": "we-lw",
    "sourceSectionId": "the-pronoun-quot-we-quot",
    "titleZh": "45 · 遗留问题：为什么是 -lwë",
-   "leadZh": "若包含式含 -lv-，navilwë 里的 -lwë 又怎么解释？各种解释都不完全令人信服，作者统一用 -lvë。",
+   "leadZh": "若包含式含 -lv-，navilwë 里的 -lwë 又怎么解释？各种解释均缺乏充分证据，本课统一用 -lvë。",
    "objectives": [
     "知道 -lwë 是个未解之谜",
     "知道本书的取舍：用 -lvë"
@@ -3002,7 +3002,7 @@
     {
      "id": "r-we-lw3",
      "headZh": "未解之谜",
-     "bodyZh": "各种解释都提过，没有一个完全令人信服。作者的处理是：本书统一用 -lvë。",
+     "bodyZh": "各种解释都提过，没有一个完全令人信服。本课采用的做法是：本书统一用 -lvë。",
      "en": "none entirely convincing",
      "zh": "没有一个完全令人信服。"
     }
@@ -3155,7 +3155,7 @@
    "leadZh": "早期「Qenya」文本里似乎用 -o 表「人」，但把它转成 LotR 式昆雅并不只是改拼写。",
    "objectives": [
     "知道 Kildo kirya ninqe 这条早期语料",
-    "知道作者为何不建议沿用 -o"
+    "理解沿用 -o 的证据局限"
    ],
    "rules": [
     {
@@ -3385,7 +3385,7 @@
    "closeReadingZh": [
     {
      "headZh": "arwa 是「形容词」却像介词",
-     "bodyZh": "它接属格、意义等于 with，看起来就是介词；但原文强调它是形容词，所以要说 arwë 与复数一致。这种「词性」与「句法行为」不一致的地方，正是昆雅细节的考点。"
+     "bodyZh": "它接属格、意义等于 with，看起来就是介词；但它属于形容词，因此 arwë 要与复数名词保持一致。这种「词性」与「句法行为」不一致的地方，正是昆雅细节的考点。"
     }
    ],
    "recapZh": "anta- → ánë；arwa ＋ 属格；arwë 复数。",

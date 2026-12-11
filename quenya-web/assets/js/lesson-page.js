@@ -3,12 +3,8 @@
     return (s || "")
       .trim()
       .toLowerCase()
-      .replace(/\s+/g, "")
-      .replace(/á/g, "a")
-      .replace(/é/g, "e")
-      .replace(/í/g, "i")
-      .replace(/ó/g, "o")
-      .replace(/ú/g, "u");
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
   }
 
   function stressInputMatches(input, answerVowel) {
@@ -17,11 +13,7 @@
     var normIn = normalizeStress(raw);
     var normAns = normalizeStress(answerVowel);
     if (!normAns) return null;
-    if (normIn === normAns) return true;
-    if (normIn.indexOf(normAns) >= 0) return true;
-    // allow two-letter diphthong answers when user typed longer phrase
-    if (normAns.length === 2 && normIn.indexOf(normAns) >= 0) return true;
-    return false;
+    return normIn === normAns;
   }
 
   function setExplainOpen(node, open) {
@@ -142,16 +134,25 @@
   function normTrans(s) {
     return (s || "")
       .toLowerCase()
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .replace(/\([^)]*\)/g, " ")
+      .normalize("NFC")
       .replace(/[\u2018\u2019\u201c\u201d"'`.,;:!?，。！？、；：（）()\[\]\-–—]/g, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
 
+  function foldAccents(s) {
+    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
   function referenceAnswers(keyLine) {
-    var refs = [keyLine.textContent];
+    var key = keyLine.textContent;
+    // keys 原文有时内嵌编者注。只从参考答案移除注释，保留用户输入的全文。
+    var annotations = /\([^()]*\)|\[[^\[\]]*\]/g;
+    var refs = [key, key.replace(annotations, ""), key.replace(annotations, function (note) {
+      // 短括注也可标记可选词或词尾，例如 [the]、(i) 和 (yë)。
+      var optional = note.slice(1, -1);
+      return /^\p{L}{1,3}$/u.test(optional) ? optional : "";
+    })];
     try {
       var alts = JSON.parse(keyLine.getAttribute("data-answer-alt") || "[]");
       if (alts && alts.length) refs = refs.concat(alts);
@@ -187,19 +188,16 @@
         feedback.className = "wb-feedback wb-feedback-warn";
         return;
       }
-      var exact = refs.some(function (r) { return r === mine; });
-      var close = refs.some(function (r) {
-        return mine.length >= 2 && (r.indexOf(mine) >= 0 || mine.indexOf(r) >= 0);
-      });
-      if (exact || close) {
+      if (refs.indexOf(mine) >= 0) {
         tr.classList.add("wb-right");
-        feedback.textContent = exact
-          ? "与 keys 一致（含可接受的替代译文）。"
-          : "与 keys 高度接近，仍请对照下方答案确认拼写。";
+        feedback.textContent = "与 keys 一致（含可接受的替代译文）。";
         feedback.className = "wb-feedback wb-feedback-ok";
+      } else if (refs.some(function (r) { return foldAccents(r) === foldAccents(mine); })) {
+        feedback.textContent = "请对照答案检查元音的变音符号。";
+        feedback.className = "wb-feedback wb-feedback-warn";
       } else {
         tr.classList.add("wb-wrong");
-        feedback.textContent = "与 keys 有出入，请对照下方答案与中文解析修改。";
+        feedback.textContent = "未匹配参考译文，请对照下方答案和解析核对。";
         feedback.className = "wb-feedback wb-feedback-bad";
       }
       toggleAnswerPair(cell, true);

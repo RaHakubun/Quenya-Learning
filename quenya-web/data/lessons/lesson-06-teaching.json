@@ -259,9 +259,9 @@
         {
           "id": "rule-past-e",
           "headZh": "所有过去时都以 -ë 收尾",
-          "bodyZh": "据我们所知，所有过去时动词都以元音 -ë 结尾（之后还可再加别的词尾，如复数 -r）。在许多情况下这个 -ë 是词尾 -në 的一部分，-në 似乎是昆雅最通用的过去时词尾。",
+          "bodyZh": "就现有资料而言，所有过去时动词都以元音 -ë 结尾（之后还可再加别的词尾，如复数 -r）。在许多情况下这个 -ë 是词尾 -në 的一部分，-në 似乎是昆雅最通用的过去时词尾。",
           "en": "As far as we know, all past tense verbs end in the vowel -ë",
-          "zh": "据我们所知，所有过去时动词都以元音 -ë 结尾。",
+          "zh": "就现有资料而言，所有过去时动词都以元音 -ë 结尾。",
           "exampleZh": "ortanë、ulyanë、carnë、villë、mantë"
         },
         {
@@ -419,7 +419,7 @@
       "pitfalls": [
         {
           "wrong": "以为「强／弱」是两条并列的构形规则",
-          "right": "「弱」指加词尾型；「强」大概指鼻音插入型，但作者也不确定",
+          "right": "「弱」指加词尾型；「强」大概指鼻音插入型，但尚无定论",
           "whyZh": "正文：What Tolkien would call a \"strong\" past tense is not quite clear；也许指鼻音插入。"
         }
       ],
@@ -706,18 +706,18 @@
       ],
       "closeReadingZh": [
         {
-          "headZh": "为什么作者要说「这是学术问题」",
-          "bodyZh": "因为对写作者而言，两种解释给出同一个答案：mantë。作者把「换位」当作教学捷径，同时如实交代托尔金可能设想的是更早阶段的真插入。这是本课程的一贯分层：先给可操作的规则，再说明规则背后的历史争议，避免让学习者把教学简化当成史实。"
+          "headZh": "这一问题对实际写作的影响",
+          "bodyZh": "因为对书写者而言，两种解释给出同一个答案：mantë。记忆时可按「换位」理解。托尔金的历史设想可能涉及更早阶段实际发生的插入。这是本课程的一贯分层：先给可操作的规则，再说明规则背后的历史争议，避免让学习者把教学简化当成史实。"
         }
       ],
-      "recapZh": "metathesis 是「换位」；托尔金大概设想真插入。对写作者无差别：结果都是 mantë。",
+      "recapZh": "metathesis 是「换位」；托尔金大概设想真插入。对书写者无差别：结果都是 mantë。",
       "selfCheckZh": [
         {
           "qZh": "「换位」的术语是什么？",
           "aZh": "metathesis。"
         },
         {
-          "qZh": "两种解释对写作者有区别吗？",
+          "qZh": "两种解释对书写者有区别吗？",
           "aZh": "没有；都得 mantë，区别只在语言学史的解释。"
         }
       ],
@@ -794,7 +794,7 @@
           "headZh": "符合系统即不再标注",
           "bodyZh": "上面列出的系统就是昆雅构成过去时的「规则」方式：只要动词符合它，教材在第一次提到该动词时不会明确列出过去时。下面练习中所有过去时都按此系统构成。后面会讨论一些不规则形式，也会浏览某些「替代」构形，但不要求背下这份巡览。",
           "en": "The system set out above is what I shall consider the \"regular\" way of forming the past tense of a verb in Quenya.",
-          "zh": "上面列出的系统，就是我所说的昆雅动词构成过去时的「规则」方式。",
+          "zh": "以上是昆雅动词构成过去时的常规方法。",
           "exampleZh": "练习 A–P 全部按规则系统"
         }
       ],
@@ -828,7 +828,7 @@
           "headZh": "rer- → rendë：看似不规则，其实有来历",
           "bodyZh": "以 -r 结尾的基本动词通常加 -në（carnë、tirnë、turnë）。但 rer-「播种」的过去时是 rendë 而非 **rernë，因为原始词根是 RED。red- 经鼻音插入 + -ë 得 rendë；而昆雅中原有的 d 只在 ld、nd、rd 中保留，元音后通常变 r，所以 red- 变成 rer-，rendë 未受影响。",
           "en": "The past tense of the verb rer- \"sow\" is not **rernë as we might expect, but rendë",
-          "zh": "动词 rer-「播种」的过去时不是我们可能预期的 **rernë，而是 rendë。",
+          "zh": "动词 rer-「播种」的过去时不是预期的 **rernë，而是 rendë。",
           "exampleZh": "car- → carnë；tir- → tirnë；tur- → turnë；rer- → rendë"
         },
         {
@@ -901,7 +901,7 @@
         },
         {
           "qZh": "hyandë、sendë 有传世例证吗？",
-          "aZh": "没有；是作者按词根 SYAD、SED 推出来的，托尔金未提。"
+          "aZh": "没有；按词根 SYAD、SED 类推，托尔金的材料中未见。"
         }
       ],
       "bilingual": {
@@ -1049,7 +1049,7 @@
         {
           "wrong": "断言 mapa- 的过去时只能是 mapanë",
           "right": "mapanë 与 mampë 都可能",
-          "whyZh": "正文：我们无法确定 mapa- 的过去时该是 mapanë 还是 mampë；写作者两者都用过。"
+          "whyZh": "正文：无法确定 mapa- 的过去时该是 mapanë 还是 mampë；书写者两者都用过。"
         }
       ],
       "recapZh": "A 词干可丢词尾：sérë、ónë、ornë、pampë、pantë；mapa- 两可。",
@@ -1094,7 +1094,7 @@
       "exceptions": [
         {
           "titleZh": "另一个 lala-：「否认」",
-          "bodyZh": "《词源》中相似但不同的动词 lala-「否认」（LR:367）从不含 d，所以其过去时完全可能是 lallë（除非是 lalanë，作者倾向后者）。两个 lala- 词源不同，过去时也不同。",
+          "bodyZh": "《词源》中相似但不同的动词 lala-「否认」（LR:367）从不含 d，所以其过去时完全可能是 lallë（除非是 lalanë，后者较可能）。两个 lala- 词源不同，过去时也不同。",
           "sourceEn": "On the other hand, the similar but distinct verb lala- \"deny\" found in the Etymologies (LR:367) never contained a d, so its past tense may well be lallë",
           "anchor": "#unit-_preamble-28"
         }
@@ -1139,7 +1139,7 @@
         {
           "id": "rule-ya-drop",
           "headZh": "整个 -ya 词尾脱落",
-          "bodyZh": "farya-「足够」的过去时是 farnë（《词源》PHAR 条）：整个 -ya 脱落，构形仿佛基本动词 **fer-。ulya- 也有替代过去时 ullë（《词源》ULU 条），而托尔金指出 ulyanë 与 ullë 并不可互换，含义略有不同。作者认为多数 -ya 动词加 -në 时会保留词尾。",
+          "bodyZh": "farya-「足够」的过去时是 farnë（《词源》PHAR 条）：整个 -ya 脱落，构形仿佛基本动词 **fer-。ulya- 也有替代过去时 ullë（《词源》ULU 条），而托尔金指出 ulyanë 与 ullë 并不可互换，含义略有不同。可理解为多数 -ya 动词加 -në 时会保留词尾。",
           "en": "The verb farya- \"to suffice\" is said to have the past tense farnë (Etym, entry PHAR)",
           "zh": "动词 farya-「足够」据说过去时是 farnë（《词源》PHAR 条）。",
           "exampleZh": "farya- → farnë；ulya- → ulyanë / ullë"
@@ -1186,7 +1186,7 @@
           "headZh": "重复词干元音，再作鼻音插入",
           "bodyZh": "lahta- 的过去时不是 **lahtanë，而是 lahantë：动词先被改造为 lahat-（词干元音在第二与第三个辅音之间重复，拆开辅音丛，词尾 -a 脱落），再由 lahat- 经鼻音插入 + -ë 构成过去时。托尔金把这样一个过去时描述为「对这类 -ta 动词而言是规则的」（WJ:366）。",
           "en": "its past tense is not **lahtanë as we might expect: Instead we find lahantë.",
-          "zh": "它的过去时不是我们可能预期的 **lahtanë：我们看到的是 lahantë。",
+          "zh": "它的过去时不是预期的 **lahtanë：我们看到的是 lahantë。",
           "exampleZh": "lahta- → lahat- → lahantë"
         },
         {
@@ -1304,7 +1304,7 @@
           "bodyZh": "《词源》给 orontë 标了一个表示「诗歌或古体」的符号（参 LR:347）。这与第二种解释吻合：复杂构形在口语中被规则形式取代，只在古体或诗歌里残留。考虑到托尔金后来设想昆雅在第三纪已成为仪式语言、不再是任何人的母语，语法简化、复杂构形被类推形式压制，是相当合理的推断。"
         },
         {
-          "headZh": "作者为什么说 auta- 是唯一「必须」的用例",
+          "headZh": "auta- 为什么必须单独掌握",
           "bodyZh": "因为其他曾用特殊构形的动词后来都有了规则形式（orontë → ortanë、atalantë → ataltanë），只有 auta- 的 oantë 没有规则替代 **autanë——除非毫无保留地接受最早的「Qenya」材料。这条判断把「历史重构」与「可写形式」分开：写 auta- 的过去时，你只能写 oantë。"
         }
       ],
@@ -1332,7 +1332,7 @@
       "sectionId": "survey-end",
       "sourceSectionId": "_preamble",
       "titleZh": "19 · 巡览结束：回到规则系统",
-      "leadZh": "以上都是「替代」构形。练习只考规则系统——这一步是作者给读者的收束。",
+      "leadZh": "以上都是「替代」构形。本课练习只采用前述的常规构形。",
       "objectives": [
         "能区分「规则系统」与「替代构形」",
         "知道练习的考查范围"
@@ -1341,7 +1341,7 @@
         {
           "id": "rule-survey-end",
           "headZh": "练习只考规则系统",
-          "bodyZh": "至此结束对各种奇特或不规则过去时构形的巡览。作者明确：下面的练习意在反映规则系统，而非这些替代构形。",
+          "bodyZh": "至此结束对各种奇特或不规则过去时构形的巡览。本课练习采用前述的常规构形。",
           "en": "as I said above, the exercises below are meant to reflect the regular system instead.",
           "zh": "如我上面所说，下面的练习意在反映规则系统。",
           "exampleZh": "练习 A–P 只用 -në / 鼻音插入 / -lë / 拉长 四类规则构形"

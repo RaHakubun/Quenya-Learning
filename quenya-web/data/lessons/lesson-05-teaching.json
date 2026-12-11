@@ -295,7 +295,7 @@
       "recapZh": "介词 nu、连词 ar 只需记词；本课重点转向动词。",
       "selfCheckZh": [
         {
-          "qZh": "为什么作者说介词与连词不必专门讲？",
+          "qZh": "为什么介词与连词不必专门讲？",
           "aZh": "因为它们在昆雅中的表现与英语对应词大体相同，多数情况只需记住词本身。"
         }
       ],
@@ -396,16 +396,16 @@
         {
           "id": "rule-no-info",
           "headZh": "动词材料极少，规则多为推论",
-          "bodyZh": "关于昆雅动词我们没有多少明确信息。Plotz Letter 列出了名词变格，本应随后跟上动词信息，但从未出现。相关著作尚未出版。关于现在时，VT41（2000 年 7 月）出现了一些零星信息；结合语言学推论，可看出托尔金设想系统的主要特征。",
+          "bodyZh": "昆雅动词有据的用法较少。Plotz Letter 列出了名词变格，本应随后跟上动词信息，但从未出现。相关著作尚未出版。关于现在时，VT41（2000 年 7 月）出现了一些零星信息；结合语言学推论，可看出托尔金设想系统的主要特征。",
           "en": "We don't have much explicit information about the Quenya verb.",
-          "zh": "关于昆雅动词，我们没有多少明确信息。",
+          "zh": "昆雅动词有据的用法较少。",
           "exampleZh": "VT41 是现在时信息的主要来源"
         }
       ],
       "closeReadingZh": [
         {
-          "headZh": "为什么作者要花一整段讲「材料没出版」",
-          "bodyZh": "因为这一课的大量结论是推论。作者先把证据状态摆在前面，读者才能正确评估后面每条规则的确定性：哪些有传世例证（síla、quéta、órëa），哪些是外推（calyëa、tultëa、fainëa）。这也是他后面在 NOTE 里接受 Hostetter 批评的前提。"
+          "headZh": "未刊材料对判断的限制",
+          "bodyZh": "因为这一课的大量结论是推论。síla、quéta、órëa 有文献例证。calyëa、tultëa、fainëa 是外推形式。这也是他后面在 NOTE 里接受 Hostetter 批评的前提。"
         }
       ],
       "recapZh": "动词材料稀缺；本课规则多为结合 VT41 的推论，需与「传世例证」区分。",
@@ -829,13 +829,13 @@
       "leadZh": "基本动词的规则无人质疑；A 词干的 -ëa 现在时只有一个例子 órëa，因此被批评为可能是短暂摇摆。",
       "objectives": [
         "能说明 -ëa 现在时为何有争议",
-        "能说出作者给写作者的建议"
+        "能选用证据较充分的形式"
       ],
       "rules": [
         {
           "id": "rule-ea-disputed",
           "headZh": "-ëa 现在时属争议区",
-          "bodyZh": "VT 编辑 Hostetter 批评了部分推论。基本动词拉长元音加 -a 无人质疑；但 A 词干有 -ëa 现在时这一说法有争议——它只依据 órëa 一个例子，而正是 Hostetter 发表了该形式。作者没有改动练习，但建议写作者在了解更多之前可以避开 -ëa 现在时。",
+          "bodyZh": "VT 编辑 Hostetter 批评了部分推论。基本动词拉长元音加 -a 无人质疑；但 A 词干有 -ëa 现在时这一说法有争议——它只依据 órëa 一个例子，而正是 Hostetter 发表了该形式。练习保留现有用例。证据更充分之前，仿写时可避开 -ëa 现在时。",
           "en": "the notion that A-stems have present-tense forms in -ëa has proved controversial",
           "zh": "「A 词干有 -ëa 现在时形式」这一说法被证明有争议。",
           "exampleZh": "唯一依据：órëa（来自 ora-「推动」）"
@@ -844,18 +844,18 @@
       "closeReadingZh": [
         {
           "headZh": "这条 NOTE 为什么重要",
-          "bodyZh": "它把本课规则分成两档：基本动词的现在时（méla、síla、quéta）有多个传世例证；A 词干的 -ëa（órëa、mápëa、lálëa）只有一个例子，且连发表者本人都只是「提议」它属现在时。练习照旧，但作者明说写作者可以避开——这是本课程处理不确定性的标准做法：给规则，也给出规则的置信度。"
+          "bodyZh": "它把本课规则分成两档：基本动词的现在时（méla、síla、quéta）有多个传世例证；A 词干的 -ëa（órëa、mápëa、lálëa）只有一个例子，且连发表者本人都只是「提议」它属现在时。练习照旧，但书写者可以避开——这是本课程处理不确定性的标准做法：给规则，也给出规则的置信度。"
         }
       ],
-      "recapZh": "基本动词现在时可靠；A 词干 -ëa 现在时只有 órëa 一例，属争议区，写作者可避开。",
+      "recapZh": "基本动词现在时可靠；A 词干 -ëa 现在时只有 órëa 一例，属争议区，书写者可避开。",
       "selfCheckZh": [
         {
           "qZh": "为什么 -ëa 现在时被质疑？",
           "aZh": "它只依据 órëa 一个例子，可能只是托尔金构想中的短暂摇摆。"
         },
         {
-          "qZh": "作者因此改动练习了吗？",
-          "aZh": "没有；但建议写作者在了解更多前可以避开 -ëa 现在时。"
+          "qZh": "语序解释变化后，练习采用了不同语序吗？",
+          "aZh": "没有；但建议书写者在了解更多前可以避开 -ëa 现在时。"
         }
       ],
       "bilingual": {
@@ -961,16 +961,16 @@
       "sectionId": "accusative",
       "sourceSectionId": "_preamble",
       "titleZh": "15 · 宾格：书本昆雅有，本课程不用",
-      "leadZh": "Plotz Letter 提到书面昆雅里宾语有专门形式（ciryá、ciryai），但实际文本中从不出现，作者也不用。",
+      "leadZh": "Plotz Letter 提到书面昆雅里宾语有专门形式（ciryá、ciryai），但实际文本中从不出现，练习也不采用。",
       "objectives": [
         "能说明宾格形式的样子",
-        "能说出作者不采用它的两条理由"
+        "能说出练习避开这一形式的两条理由"
       ],
       "rules": [
         {
           "id": "rule-accusative",
           "headZh": "宾格：有记载，但不用",
-          "bodyZh": "Plotz Letter 说「书本昆雅」中名词作宾语有专门形式：以元音结尾的单数名词拉长该元音（cirya → ciryá），用 -r 复数的名词改用 -i（ciryar → ciryai）。但这个宾格不见于任何实际文本（包括《Namárië》与《Markirya》末版），作者在本课程练习与自己的创作中都不用。",
+          "bodyZh": "Plotz Letter 说「书本昆雅」中名词作宾语有专门形式：以元音结尾的单数名词拉长该元音（cirya → ciryá），用 -r 复数的名词改用 -i（ciryar → ciryai）。但这个宾格不见于任何实际文本（包括《Namárië》与《Markirya》末版），本课练习和示例均不采用。",
           "en": "I do not use the distinct accusative in the exercises I have made for this course",
           "zh": "我在为本课程所编的练习中不使用这一独立宾格。",
           "exampleZh": "ciryá（宾格单数）、ciryai（宾格复数）——本课程仍写 cirya(r)"
@@ -980,7 +980,7 @@
         {
           "wrong": "在练习里给宾语加长元音或改 -i",
           "right": "本课程一律写普通形式 cirya / ciryar",
-          "whyZh": "作者明确不用独立宾格；且它不见于任何实际文本，说明使用远非普遍。"
+          "whyZh": "本课不采用独立宾格；且它不见于任何实际文本，说明使用远非普遍。"
         }
       ],
       "recapZh": "宾格 ciryá / ciryai 只见于 Plotz Letter 的描述，实际文本无例；本课程不用。",
@@ -991,7 +991,7 @@
         },
         {
           "qZh": "本课程为什么不用宾格？",
-          "aZh": "它不见于任何实际文本，使用远非普遍；作者在练习与创作中都不用。"
+          "aZh": "它不见于任何实际文本，使用远非普遍；练习和仿写均可避开这一形式。"
         }
       ],
       "bilingual": {
@@ -1023,7 +1023,7 @@
         {
           "id": "rule-nar",
           "headZh": "nar 就是 ná + -r",
-          "bodyZh": "动词复数词尾我们其实已在 nar「是（复）」中见过，它是 ná 的复数。至于 ná 为什么不变成 ?nár，作者说后者可能也有效，但短 a 的 nar 至少较不易与名词 nár「火焰」混淆。",
+          "bodyZh": "动词复数词尾已出现在 nar「是（复）」中，它是 ná 的复数。至于 ná 为什么不变成 ?nár，后者可能也有效，但短 a 的 nar 至少较不易与名词 nár「火焰」混淆。",
           "en": "(One may ask why ná does not turn into ?nár with the long vowel intact.",
           "zh": "（有人会问为什么 ná 不变成保留长元音的 ?nár。",
           "exampleZh": "ná → nar"
@@ -1118,16 +1118,16 @@
       "sectionId": "verb-dual",
       "sourceSectionId": "_preamble",
       "titleZh": "18 · 双数主语：可能另有形式，但本课程避开",
-      "leadZh": "一般假定动词只有一种复数形式；但双数主语（Aldu sílat?）没有例证，作者干脆不在练习里出双数主语。",
+      "leadZh": "一般假定动词只有一种复数形式；但双数主语（Aldu sílat?）没有例证，因此，本课练习暂不考双数主语。",
       "objectives": [
         "能说明双数主语的不确定性",
-        "能说出作者的处理方式"
+        "能说出本课的做法方式"
       ],
       "rules": [
         {
           "id": "rule-verb-dual",
           "headZh": "双数主语：无定论，练习避开",
-          "bodyZh": "一般假定动词只有一种复数形式，-r 通用（主语为常规复数、双数或 -li 形式时都一样）。但没有《魔戒》式昆雅的实际例证，作者不排除存在专门的双数动词形式（词尾 -t，如 Aldu sílat）。由于无法确定，他在练习中避开双数主语。",
+          "bodyZh": "一般假定动词只有一种复数形式，-r 通用（主语为常规复数、双数或 -li 形式时都一样）。但没有《魔戒》式昆雅的实际例证，仍可能存在专门的双数动词形式（词尾 -t，如 Aldu sílat）。由于无法确定，他在练习中避开双数主语。",
           "en": "I will simply avoid dual subjects in the exercises I make for this course.",
           "zh": "所以我在为本课程所编的练习中干脆避开双数主语。",
           "exampleZh": "Aldu sílat? / Aldu sílar?（均无定论）"
@@ -1140,7 +1140,7 @@
           "aZh": "无定论；一般假定用 -r，但也可能是 -t（如 Aldu sílat）。"
         },
         {
-          "qZh": "作者如何处理这一不确定性？",
+          "qZh": "证据不足时，练习采用哪一种形式？",
           "aZh": "在为本课程所编的练习中避开双数主语。"
         }
       ],
@@ -1167,7 +1167,7 @@
           "headZh": "SVO 是常态",
           "bodyZh": "英语一般按主语、动词、宾语排列，昆雅散文中最典型的语序也是如此（lassi lantar、mornië caita）。散文体《Namárië》把诗歌版的 lantar lassi、caita mornië 重组成主语在前，这是「正常语序」的主要依据。诗歌中语序灵活：Auta i lómë!、máryat Elentári ortanë、ilyë tier undulávë lumbulë。",
           "en": "This is our main basis for assuming that this is the normal order, preferred where there are no poetic or dramatic considerations to be made.",
-          "zh": "这是我们假定这才是正常语序、在没有诗歌或戏剧考虑时优先采用的主要依据。",
+          "zh": "因此，普通语境下可优先采用这一语序。诗歌或戏剧语境可能有不同安排。",
           "exampleZh": "lassi lantar（散文）对 lantar lassi（诗歌）"
         },
         {
@@ -1267,9 +1267,9 @@
         {
           "id": "rule-superlative",
           "headZh": "最高级 = an- + 形容词",
-          "bodyZh": "托尔金解释《魔戒》中的 ancalima 为 calima 加要素 an-，后者是「最高级或强调前缀」。因此许多写作者把 an- 当作英语 -est 的等价物，如 anvanya「最美的」。但必须理解 ancalima 仍是 an- 用于此义的唯一传世例证。",
+          "bodyZh": "托尔金解释《魔戒》中的 ancalima 为 calima 加要素 an-，后者是「最高级或强调前缀」。因此许多书写者把 an- 当作英语 -est 的等价物，如 anvanya「最美的」。但必须理解 ancalima 仍是 an- 用于此义的唯一传世例证。",
           "en": "many writers have used the prefix an- as the equivalent of the English ending -est, to construct the superlative form of adjectives",
-          "zh": "许多写作者把前缀 an- 当作英语词尾 -est 的等价物来构成形容词最高级。",
+          "zh": "许多书写者把前缀 an- 当作英语词尾 -est 的等价物来构成形容词最高级。",
           "exampleZh": "calima → ancalima；vanya → anvanya"
         },
         {
@@ -1442,7 +1442,7 @@
         "能复述动词数一致与 an- 最高级"
       ],
       "summaryEn": "Summary of Lesson Five: Two major categories of Quenya verbs are the primary verbs, that represent a primitive root with no additions, and the A-stems, that have added an ending including the vowel a to the original root (sometimes -a alone, but more commonly some longer ending like -ya or -ta). The primary verbs form their present tense by lengthening the stem-vowel and adding -a, e.g. síla \"is shining\" from sil- \"to shine\". The A-stems form their present tense by somewhat the same rule, but when the ending -a is added to such a stem (already ending in -a), what would be -aa is changed to -ëa. In our one attested example of what may be the present tense of an A-stem, órëa from ora- \"to impel\", the stem-vowel has been lengthened. However, as far as we understand Quenya phonology, a long vowel cannot normally occur in front of a consonant cluster, and most A-stems do have a consonant cluster following the stem-vowel (e.g. lanta- \"to fall\", hilya- \"to follow\"). Presumably such verbs would form their present tense in -ëa, but the stem-vowel would remain short. Only the (relatively few) A-stems that do not have a consonant cluster following the stem-vowel can lengthen it in the present tense. (NOTE: Some consider all present-tense forms in -ëa speculative, and students should understand that given the scarcity of source material, new publications may significantly alter the picture. The use of such forms in the exercises below should be considered tentative reconstruction or extrapolation, not necessarily \"Tolkien fact\".) – A verb agrees with its subject in number, receiving the ending -r if the subject is plural: elen síla \"a star is shining\", eleni sílar \"stars are shining\".\n\nA superlative form of adjectives can be derived by adding the prefix an-, as in ancalima \"brightest\" from calima \"bright\". We must, however, assume that the n of this prefix is in many cases assimilated to the first consonant of the adjective, or consonant clusters that Quenya phonology does not allow would arise. For instance, an- + lauca \"warm\" may produce allauca for \"warmest\" (*anlauca being an impossible word).",
-      "summaryZh": "第五课小结：昆雅动词的两大类别是基本动词与 A 词干。基本动词代表未加成分的原始词根；A 词干则在原词根上加了含元音 a 的词尾（有时只是 -a，但更常见是 -ya 或 -ta 这样的更长词尾）。基本动词通过拉长词干元音并加 -a 构成现在时，如由 sil-「照耀」得 síla「正在照耀」。A 词干大致按同一规则构成现在时，但当词尾 -a 加到这种（已以 -a 结尾的）词干上时，本应是 -aa 的形式变为 -ëa。在我们唯一可能是 A 词干现在时的传世例证 órëa（来自 ora-「推动」）中，词干元音被拉长了。然而，就我们对昆雅音系的了解，长元音通常不能出现在辅音丛之前，而多数 A 词干在词干元音之后确有辅音丛（如 lanta-「落」、hilya-「跟随」）。这类动词大概以 -ëa 构成现在时，但词干元音保持短。只有（相对少数）词干元音之后没有辅音丛的 A 词干才能在现在时中拉长它。（NOTE：有人认为所有 -ëa 现在时形式都属推测，学生应理解：鉴于原始材料稀少，新出版物可能显著改变这幅图景。下面练习中使用这类形式应视为试探性的重构或外推，未必是「托尔金事实」。）——动词与其主语数一致：主语复数时取词尾 -r：elen síla「一颗星正在照耀」，eleni sílar「群星正在照耀」。\n\n形容词的最高级可通过加前缀 an- 派生，如由 calima「明亮的」得 ancalima「最明亮的」。然而我们必须假定这个前缀的 n 在许多情况下会同化于形容词的第一个辅音，否则会产生昆雅音系不允许的辅音丛。例如 an- + lauca「暖的」可能产生 allauca「最暖的」（*anlauca 是不可能存在的词）。",
+      "summaryZh": "第五课小结：昆雅动词的两大类别是基本动词与 A 词干。基本动词代表未加成分的原始词根；A 词干则在原词根上加了含元音 a 的词尾（有时只是 -a，但更常见是 -ya 或 -ta 这样的更长词尾）。基本动词通过拉长词干元音并加 -a 构成现在时，如由 sil-「照耀」得 síla「正在照耀」。A 词干大致按同一规则构成现在时，但当词尾 -a 加到这种（已以 -a 结尾的）词干上时，本应是 -aa 的形式变为 -ëa。在唯一可能是 A 词干现在时的传世例证 órëa（来自 ora-「推动」）中，词干元音被拉长了。然而，就我们对昆雅音系的了解，长元音通常不能出现在辅音丛之前，而多数 A 词干在词干元音之后确有辅音丛（如 lanta-「落」、hilya-「跟随」）。这类动词大概以 -ëa 构成现在时，但词干元音保持短。只有（相对少数）词干元音之后没有辅音丛的 A 词干才能在现在时中拉长它。（NOTE：有人认为所有 -ëa 现在时形式都属推测，学生应理解：鉴于原始材料稀少，新出版物可能显著改变这幅图景。下面练习中使用这类形式应视为试探性的重构或外推，未必是「托尔金事实」。）——动词与其主语数一致：主语复数时取词尾 -r：elen síla「一颗星正在照耀」，eleni sílar「群星正在照耀」。\n\n形容词的最高级可通过加前缀 an- 派生，如由 calima「明亮的」得 ancalima「最明亮的」。然而必须假定这个前缀的 n 在许多情况下会同化于形容词的第一个辅音，否则会产生昆雅音系不允许的辅音丛。例如 an- + lauca「暖的」可能产生 allauca「最暖的」（*anlauca 是不可能存在的词）。",
       "formulaZh": [
         "两类动词：基本动词（词根直用）／A 词干（词根 + -ya / -ta / -na / -a）。",
         "基本动词现在时：拉长词干元音 + -a（méla、síla、quéta）。",

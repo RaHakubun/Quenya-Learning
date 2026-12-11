@@ -276,7 +276,40 @@ def export_sections_en(n: int, lesson: dict) -> dict[str, str]:
     return {sid: strip_html_to_text(html) for sid, html in secs.items()}
 
 
-def ensure_lesson(n: int, keys: dict) -> None:
+def read_lesson_source(path: Path) -> dict:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise ValueError(f"{path}: {exc}") from exc
+    if not isinstance(data, dict):
+        raise ValueError(f"{path}: 应为 JSON 对象")
+    return data
+
+
+def validate_lesson_sources(max_lesson: int) -> set[int]:
+    refined = set()
+    for n in range(1, max_lesson + 1):
+        paths = {
+            kind: LESSONS / f"lesson-{n:02d}-{kind}.json"
+            for kind in ("teaching", "pedagogy", "exercises", "section-zh", "units-zh", "glossary")
+        }
+        sources = {kind: read_lesson_source(path) for kind, path in paths.items() if path.exists()}
+        teaching = sources.get("teaching", {})
+        version = teaching.get("schemaVersion", 1)
+        if type(version) is not int or version < 1:
+            raise ValueError(f"{paths['teaching']}: schemaVersion 应为正整数")
+        if n > 1 and ("units-zh" in sources or "glossary" in sources) and version < 2:
+            raise ValueError(f"{paths['teaching']}: 有人工教学数据的课次需要 schemaVersion >= 2")
+        if "teaching" in sources:
+            modules = teaching.get("modules")
+            if not isinstance(modules, list) or not modules or any(not isinstance(m, dict) for m in modules):
+                raise ValueError(f"{paths['teaching']}: modules 应为非空对象数组")
+        if version >= 2:
+            refined.add(n)
+    return refined
+
+
+def ensure_lesson(n: int, keys: dict, hand_crafted: bool) -> None:
     if n == 1:
         return
     lesson_path = LESSONS / f"lesson-{n:02d}.json"
@@ -291,15 +324,6 @@ def ensure_lesson(n: int, keys: dict) -> None:
     # 人工精讲课（schemaVersion >= 2）教学层由维护者撰写，构建不得覆盖；
     # 仅 units-en / 导出文件仍从 RTF 重新生成，保证英文原文不失真。
     teach_path = LESSONS / f"lesson-{n:02d}-teaching.json"
-    hand_crafted = False
-    if teach_path.exists():
-        try:
-            hand_crafted = int(
-                json.loads(teach_path.read_text(encoding="utf-8")).get("schemaVersion", 1)
-            ) >= 2
-        except (ValueError, TypeError, json.JSONDecodeError):
-            hand_crafted = False
-
     if not hand_crafted:
         teaching = auto_teaching(n, lesson, ped)
         teach_path.write_text(
@@ -341,12 +365,16 @@ def ensure_lesson(n: int, keys: dict) -> None:
             sec_zh_path.write_text(json.dumps(sec_zh, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def ensure_all(max_lesson: int, keys: dict) -> None:
+def ensure_all(max_lesson: int, keys: dict, refined: set[int]) -> None:
     for n in range(2, max_lesson + 1):
-        ensure_lesson(n, keys)
+        ensure_lesson(n, keys, n in refined)
 
 
 if __name__ == "__main__":
     keys = json.loads((OUT / "keys.json").read_text(encoding="utf-8"))
-    ensure_all(20, keys)
+    try:
+        refined = validate_lesson_sources(20)
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
+    ensure_all(20, keys, refined)
     print("Generated assets for lessons 2–20")

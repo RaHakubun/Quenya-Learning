@@ -459,7 +459,7 @@
   },
   {
    "step": 37,
-   "labelZh": "双数说：作者的第一版解释",
+   "labelZh": "双数说：初版解释",
    "sectionId": "pos-carpenter"
   },
   {
@@ -479,7 +479,7 @@
   },
   {
    "step": 41,
-   "labelZh": "Welden 的正典之争与作者的取舍",
+   "labelZh": "Welden 的正典之争与本课的做法",
    "sectionId": "pos-welden"
   },
   {
@@ -613,7 +613,7 @@
     {
      "id": "r-all-w2",
      "headZh": "自由度不同",
-     "bodyZh": "昆雅 -nna 可加在任何名词上；英语 -wards 不能。作者调侃：若哪天「Columbus went Americawards」被接受，英语就有了活的向格。",
+     "bodyZh": "昆雅 -nna 可加在任何名词上；英语 -wards 不能。假如英语用「Columbus went Americawards」来表示方向，-wards 就相当于一个能产的向格词尾。",
      "en": "the English ending \"-wards\" cannot be freely applied to any noun",
      "zh": "英语的 -wards 不能像昆雅词尾那样自由加在任何名词上。"
     }
@@ -734,7 +734,7 @@
    "closeReadingZh": [
     {
      "headZh": "telmello 的笔误",
-     "bodyZh": "原文指出 LR 所载《词源》引作 telmello telmanna 是笔误，据 TAL 条目应为 talmanna。这类校勘说明：读旧材料要交叉核对同源条目。"
+     "bodyZh": "LR 所载《词源》中的 telmello telmanna 有笔误，据 TAL 条目应为 talmanna。这类校勘说明：读旧材料要交叉核对同源条目。"
     }
    ],
    "recapZh": "离格 -llo；telmello talmanna。",
@@ -757,10 +757,10 @@
    "sectionId": "abl-plural",
    "sourceSectionId": "the-allative-and-ablative-cases",
    "titleZh": "05 · 复数离格：-llor 还是 -llon",
-   "leadZh": "语料给 -llor（elenillor、raxellor），Plotz 信给 -llon。作者取 -llon，但承认 -llor 有效。",
+   "leadZh": "语料给 -llor（elenillor、raxellor），Plotz 信给 -llon。本课练习采用 -llon，-llor 也有例证。",
    "objectives": [
     "知道 -llor 与 -llon 两种复数离格",
-    "知道作者为何取 -llon"
+    "知道 -llon 的文献依据"
    ],
    "rules": [
     {
@@ -773,7 +773,7 @@
     {
      "id": "r-abl-p2",
      "headZh": "-llon 的依据",
-     "bodyZh": "Plotz 信说复数离格用 -llon，其中的 -n 就是复数属格 -on 里的复数标记 -n。作者取 -llon，因为 Plotz 信是最好的晚期资料。",
+     "bodyZh": "Plotz 信说复数离格用 -llon，其中的 -n 就是复数属格 -on 里的复数标记 -n。本课采用 Plotz 信记录的 -llon。",
      "en": "the plural ablative is to have the ending in -llon",
      "zh": "复数离格的词尾是 -llon。"
     },
@@ -788,17 +788,17 @@
    "pitfalls": [
     {
      "wrong": "认为 -llor 是错的",
-     "right": "-llor 有效，只是作者偏好 -llon",
+     "right": "-llor 有效，只是本课优先采用 -llon",
      "whyZh": "原文：-llor must be considered a valid alternative。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "取舍要有理由",
-     "bodyZh": "作者没有和稀泥，而是给出理由：Plotz 信是格系统最好的晚期来源。这种「择一而标明依据」的做法，比列出两个形式不解释更有用。"
+     "bodyZh": "Plotz 信是了解晚期格系统的主要依据。这种「择一而标明依据」的做法，比列出两个形式不解释更有用。"
     }
    ],
-   "recapZh": "复数离格 -llon（作者取）／-llor（有效）。",
+   "recapZh": "复数离格 -llon（本课采用）／-llor（有效）。",
    "selfCheckZh": [
     {
      "qZh": "「from stars」语料作？",
@@ -834,9 +834,9 @@
     {
      "id": "r-all-d2",
      "headZh": "-u 双数存疑",
-     "bodyZh": "Aldu 的向格该作 Aldunta 还是 Aldunna？离格该作 Aldulto 还是 Aldullo？作者倾向前者不用、后者更可能，但缺例证。",
+     "bodyZh": "Aldu 的向格该作 Aldunta 还是 Aldunna？离格该作 Aldulto 还是 Aldullo？可暂避开前一种形式。后一种较可能，但仍缺例证。",
      "en": "Aldunna, Aldullo",
-     "zh": "（作者倾向的）Aldunna、Aldullo。"
+     "zh": "可暂用 Aldunna、Aldullo。"
     }
    ],
    "pitfalls": [
@@ -1160,7 +1160,7 @@
    "closeReadingZh": [
     {
      "headZh": "证据强度的区分",
-     "bodyZh": "作者把 Elendilenna 当确证，把 Eärello 当存疑——因为后者的名词本身可能以 -ë 结尾。这种分级判断是本课反复出现的方法。"
+     "bodyZh": "Elendilenna 有确证。Eärello 仍有疑问，因为名词本身可能以 -ë 结尾。这种分级判断是本课反复出现的方法。"
     }
    ],
    "recapZh": "辅音后插 -e-：Elendilenna。",
@@ -1266,7 +1266,7 @@
    "closeReadingZh": [
     {
      "headZh": "两条路，一条更常见",
-     "bodyZh": "插元音与缩合都能消掉非法辅音丛。作者在方位词那里说缩合「似乎是常态」——说明选择取决于词类，不是自由变体。"
+     "bodyZh": "插元音与缩合都能消掉非法辅音丛。方位词通常会缩合，因此形式的选择与词类有关。"
     }
    ],
    "recapZh": "缩合：Mindonnar、Elenna、Menello。",
@@ -1319,7 +1319,7 @@
    "closeReadingZh": [
     {
      "headZh": "方位词是特例还是通则",
-     "bodyZh": "作者说这对四个方位词「相当规律」，即近乎通则。但它与 Menello 的缩合是同一种机制，只是发生得更彻底（整个 -n 消失）。"
+     "bodyZh": "这对四个方位词「相当规律」，即近乎通则。但它与 Menello 的缩合是同一种机制，只是发生得更彻底（整个 -n 消失）。"
     }
    ],
    "recapZh": "Rómenna、Rómello：方位词末 -n 脱落。",
@@ -1426,8 +1426,8 @@
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者明说这是构造",
-     "bodyZh": "原文说托尔金没给含 equë 的实际句子，例句是按他提供的信息构造的。引用时该说明这一点。"
+     "headZh": "这是构造",
+     "bodyZh": "托尔金没有给出含 equë 的完整例句。以下例句按相关说明构拟。引用时该说明这一点。"
     }
    ],
    "recapZh": "equë ＋ 主语 ＋ 引语。",
@@ -1717,7 +1717,7 @@
    "closeReadingZh": [
     {
      "headZh": "托尔金的「规则」与我们的规则不同",
-     "bodyZh": "作者说「按本课程规则不规则」，托尔金却说「regular forms」——因为托尔金的规则是历史音变规则，不是共时类推规则。这个差别值得记住。"
+     "bodyZh": "「按本课程规则不规则」，托尔金却说「regular forms」——因为托尔金的规则是历史音变规则，不是共时类推规则。这个差别值得记住。"
     }
    ],
    "recapZh": "auta- 的过去时不是 autanë；anwë 属古语。",
@@ -1989,7 +1989,7 @@
    "closeReadingZh": [
     {
      "headZh": "两种真，选一个用",
-     "bodyZh": "旧构想与后期说法都能自圆其说，作者选后期，理由是《精灵宝钻》的地位。这是「证据权重」的又一次应用。"
+     "bodyZh": "旧构想与后期说法都能自圆其说，本课采用《精灵宝钻》所体现的后期用法。这是「证据权重」的又一次应用。"
     }
    ],
    "recapZh": "avánier 旧说属 vanya-；本书取 auta-。",
@@ -2143,7 +2143,7 @@
     {
      "wrong": "以为 coalva 与 coalma 同义可换",
      "right": "一为包含、一为排除",
-     "whyZh": "原文说两者英译相同，但对应 -lvë（包含）与 -lmë（排除）。"
+     "whyZh": "两种形式英译相同，昆雅语则分别用 -lvë（包含）与 -lmë（排除）。"
     }
    ],
    "closeReadingZh": [
@@ -2200,14 +2200,14 @@
    "pitfalls": [
     {
      "wrong": "在正式写作里随意用 -nta",
-     "right": "它未证；作者只推荐给写作者",
+     "right": "它未证；仅作为仿写时的建议",
      "whyZh": "原文：I won't construct any exercises involving the unattested ending -nta。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "同形不是问题",
-     "bodyZh": "作者判断同形可接受，理由是语境足够。这与上一课 tárin 兼单复数的思路一致：昆雅容许一定的形式重合。"
+     "bodyZh": "语境通常足以区分词义，因而两个形式可以同形。这与上一课 tárin 兼单复数的思路一致：昆雅容许一定的形式重合。"
     }
    ],
    "recapZh": "-nta「他们的」（未证，可推荐）。",
@@ -2426,7 +2426,7 @@
    "closeReadingZh": [
     {
      "headZh": "反序也存在",
-     "bodyZh": "原文说托尔金身后刊布的文本里也有 tiennalya 这样的反序。但本课程统一用正序，因为它在语料里更一致。"
+     "bodyZh": "托尔金身后刊布的文本中也见到 tiennalya 这类词尾排列。但本课程统一用正序，因为它在语料里更一致。"
     }
    ],
    "recapZh": "先代词词尾，后格词尾：tielyanna。",
@@ -2479,7 +2479,7 @@
    "closeReadingZh": [
     {
      "headZh": "为什么这句是本课的终点",
-     "bodyZh": "它同时用到向格（lúmenna）、所有格代词词尾（-lva）与属格（-o）。作者说「到本课我们终于给出了全部语法」——这句话本身就是检验。"
+     "bodyZh": "它同时用到向格（lúmenna）、所有格代词词尾（-lva）与属格（-o）。「到本课我们终于给出了全部语法」——这句话本身就是检验。"
     }
    ],
    "recapZh": "omentië + -lva + -o → omentielvo。",
@@ -2526,13 +2526,13 @@
     {
      "wrong": "以为 omentielmo 只是拼写错误",
      "right": "它涉及包含／排除的重新划分",
-     "whyZh": "下一段起作者逐条比较三种解释。"
+     "whyZh": "接下来比较这三种解释。"
     }
    ],
    "closeReadingZh": [
     {
      "headZh": "一个词，三种解释",
-     "bodyZh": "接下来作者并列 Carpenter（双数说）、Plotz（包含／排除说）、VT43（系统重构说）。读这一段要像读考据文章，注意谁说了什么。"
+     "bodyZh": "对照 Carpenter 的双数说、Plotz 的包含与排除说，以及 VT43 所述的系统重构。读这一段要像读考据文章，注意谁说了什么。"
     }
    ],
    "recapZh": "第一版 omentielmo；修订版 omentielvo。",
@@ -2554,8 +2554,8 @@
   {
    "sectionId": "pos-carpenter",
    "sourceSectionId": "possessive-pronominal-endings",
-   "titleZh": "37 · 双数说：作者的第一版解释",
-   "leadZh": "作者曾据 Carpenter 的注推测：Frodo 该用双数「我们的」却用了复数。但此说难自圆其说。",
+   "titleZh": "37 · 双数说：初版解释",
+   "leadZh": "根据 Carpenter 的注，曾有一种推测：Frodo 该用双数「我们的」却用了复数。但此说难自圆其说。",
    "objectives": [
     "知道双数说的内容",
     "知道它为何站不住"
@@ -2564,7 +2564,7 @@
     {
      "id": "r-po-c1",
      "headZh": "双数说",
-     "bodyZh": "作者第一版解释：Frodo 对 Gildor 说话，只涉及两人，本该用双数「我们的」，却错用复数。",
+     "bodyZh": "初版解释：Frodo 对 Gildor 说话，只涉及两人，本该用双数「我们的」，却错用复数。",
      "en": "ought to have used a dual \"our\"",
      "zh": "本该用双数「我们的」。"
     },
@@ -2579,17 +2579,17 @@
    "pitfalls": [
     {
      "wrong": "把双数说当定论",
-     "right": "作者自己指出它难自圆其说",
+     "right": "这种解释难以涵盖全部例证",
      "whyZh": "原文：this would not seem to be a particularly glaring mistake。"
     }
    ],
    "closeReadingZh": [
     {
-     "headZh": "作者公开修正自己",
-     "bodyZh": "原文说「在本课程第一版里，我这样解释」，然后指出问题。这种自我修正的写法，本身就是读学术文本的好示范。"
+     "headZh": "新证据与解释修订",
+     "bodyZh": "第一版提出过这一分析，但它存在下述问题。这种自我修正的写法，本身就是读学术文本的好示范。"
     }
    ],
-   "recapZh": "双数说：作者旧解，已难成立。",
+   "recapZh": "双数说是早期解释，现有证据已难以支持。",
    "selfCheckZh": [
     {
      "qZh": "双数说的问题在哪？",
@@ -2617,7 +2617,7 @@
     {
      "id": "r-po-pl1",
      "headZh": "改错",
-     "bodyZh": "Plotz 以为 omentielvo 是错误，说服 Ballantine 去「改正」，结果产生 omentilmo，据他所知毫无意义。",
+     "bodyZh": "Plotz 以为 omentielvo 是错误，说服 Ballantine 去「改正」，结果产生 omentilmo，就现有资料而言毫无意义。",
      "en": "omentilmo",
      "zh": "（讹形）无意义。"
     },
@@ -2639,7 +2639,7 @@
    "closeReadingZh": [
     {
      "headZh": "一段难得的自白",
-     "bodyZh": "这段引文是当事人认错，价值极高：它同时说明了讹形的来源与正确形式。作者全文照引，不加删削。"
+     "bodyZh": "这段引文是当事人认错，价值极高：它同时说明了讹形的来源与正确形式。这里保留完整引文。"
     }
    ],
    "recapZh": "omentilmo 是讹形；ommentielvo 正确。",
@@ -2693,7 +2693,7 @@
    "closeReadingZh": [
     {
      "headZh": "证据链的缺口",
-     "bodyZh": "Plotz 说源自托尔金来信，但信不存。作者如实标出这个缺口，而不是把它当作已证事实。"
+     "bodyZh": "Plotz 说源自托尔金来信，但信不存。这一用法缺少例证，暂不能当作已证事实。"
     }
    ],
    "recapZh": "ommentielvo＝包含式；ommentielmo＝排除式。",
@@ -2738,7 +2738,7 @@
     {
      "id": "r-po-vt3",
      "headZh": "Christopher 的感叹",
-     "bodyZh": "作者引 Christopher Tolkien 在 SD:440 的话：他父亲无休止的修订「often frustrating to those who study these languages」。",
+     "bodyZh": "见 Christopher Tolkien 在 SD:440 对托尔金反复修订的评论：「often frustrating to those who study these languages」。",
      "en": "often frustrating to those who study these languages",
      "zh": "常令研究这些语言的人沮丧。"
     }
@@ -2774,11 +2774,11 @@
   {
    "sectionId": "pos-welden",
    "sourceSectionId": "possessive-pronominal-endings",
-   "titleZh": "41 · Welden 的正典之争与作者的取舍",
-   "leadZh": "Welden 认为 Plotz 的叙述是正典，Carpenter 的不是。作者举反例说明书信也未必终局，但最终采用 VT43＋Plotz 的系统。",
+   "titleZh": "41 · Welden 的正典之争与本课的做法",
+   "leadZh": "Welden 认为 Plotz 的叙述是正典，Carpenter 的不是。书信中的形式也可能后来被修订。本课采用 VT43 与 Plotz 信相结合的系统。",
    "objectives": [
     "知道 Welden 的论证",
-    "知道作者为何仍可能不采书信说法"
+    "理解书信资料为何未必能代表最终设定"
    ],
    "rules": [
     {
@@ -2790,7 +2790,7 @@
     },
     {
      "id": "r-po-w2",
-     "headZh": "作者的反例",
+     "headZh": "反例",
      "bodyZh": "1958 年托尔金写信说众维拉没有自己的语言，但一年后的《Quendi and Eldar》却引了许多维拉语的词。可见书信说法也可能被后来自我推翻。",
      "en": "the Valar had no language of their own, not needing one",
      "zh": "众维拉没有自己的语言，也不需要。"
@@ -2813,7 +2813,7 @@
    "closeReadingZh": [
     {
      "headZh": "正典不是一条线",
-     "bodyZh": "这一段展示学术判断的实况：正典性、时间先后、文本性质三者互相牵制。作者给出取舍，也给出取舍的代价。"
+     "bodyZh": "这一段展示学术判断的实况：正典性、时间先后、文本性质三者互相牵制。对照两种分析及各自的证据限度。"
     }
    ],
    "recapZh": "采 VT43＋Plotz：-lva／-lma／-mma。",

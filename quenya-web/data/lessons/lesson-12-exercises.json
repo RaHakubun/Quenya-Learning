@@ -19,12 +19,13 @@
   },
   {
    "labelZh": "属格 -o（来源／部分／关于）",
-   "ruleRef": "rule-gen-o",
+   "ruleRef": "rule-poss-vs-gen",
    "noteZh": "A（Eldaron）、G（i mólion）、H（i vendëo）、I（i nero）、J（i seldoron）、P（Eldaron）"
   },
   {
-   "labelZh": "属格复数 -on",
+   "labelZh": "第 11 课：属格复数 -on",
    "ruleRef": "rule-gen-plural",
+   "ruleLesson": 11,
    "noteZh": "A（Eldaron）、G（mólion）、H（orontion）、J（seldoron）、P（Eldaron）"
   },
   {
@@ -283,7 +284,8 @@
      "lantanë 是 lanta- 的过去时；mornië「黑暗」。"
     ],
     "ruleRef": "rule-gen-location",
-    "ruleLabelZh": "回到规则：属格（属性／地点）",
+    "ruleLesson": 11,
+    "ruleLabelZh": "第 11 课规则：地点属格",
     "answerKey": "I minquë ohtari úmer polë varya (i) sérë i osto [or, i osto sérë], an alta mornië lantanë.",
     "answerKeyZh": "那十一个战士无法保护城市的和平，因为一片巨大的黑暗降临了。",
     "answerAlt": [
