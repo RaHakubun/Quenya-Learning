@@ -2,64 +2,78 @@
  "kind": "translation",
  "introZh": "请先在作答框中写出译文，再点「核对」比对答案；也可直接「显示答案」。",
  "part1": {
-  "titleZh": "练习一 · 译成中文（或你使用的语言）",
-  "hintZh": "昆雅 → 目标语；对照词汇表与正文例句。",
+  "titleZh": "练习一 · 译成中文或英语",
+  "hintZh": "核对只匹配收录的参考译文。其他表达请结合原著答案和中文解析自查。",
   "items": [
    {
     "id": "A",
     "prompt": "Elyë Nauco, lá Elda.",
     "glossZh": "",
     "answerKey": "You [or, emphatic you] are a Dwarf, not an Elf. (Elyë Nauco: the copula \"are\" is left out and understood. Evidently nalyë Nauco would have been a possible alternative.)",
-    "answerZh": "keys：You [or, emphatic you] are a Dwarf, not an Elf. (Elyë Nauco: the copula \"are\" is left out and understood. Evidently nalyë Nauco would have been a possible alternative.)"
+    "answerKeyZh": "你是矮人，不是精灵。",
+    "answerAlt": ["你是一个矮人，不是一个精灵。", "你是矮人而不是精灵。"],
+    "answerZh": "elyë 强调「你」。这句话省略了系词，lá 否定后面的身份。"
    },
    {
     "id": "B",
     "prompt": "Cennen sa i nero ranco né rácina.",
     "glossZh": "",
     "answerKey": "I saw that the man's arm was broken.",
-    "answerZh": "keys：I saw that the man's arm was broken."
+    "answerKeyZh": "我看见那个男人的手臂断了。",
+    "answerAlt": ["我看到那人的胳膊断了。"],
+    "answerZh": "sa 引出所见的内容。né 是过去时系词，rácina 表示已折断。"
    },
    {
     "id": "C",
     "prompt": "I aran né taura, mal i tári né saila lá i aran.",
     "glossZh": "",
     "answerKey": "The king was mighty, but the queen was wiser than the king.",
-    "answerZh": "keys：The king was mighty, but the queen was wiser than the king."
+    "answerKeyZh": "国王很强大，但王后比国王更明智。",
+    "answerAlt": ["国王很强大，但王后比国王更聪明。"],
+    "answerZh": "两处 né 表示过去的状态，saila lá 引出智慧上的比较。"
    },
    {
     "id": "D",
     "prompt": "Ma sintelyë sa nu i coa ëa nurtaina harma?",
     "glossZh": "",
     "answerKey": "Did you know that under the house [there] is a hidden treasure?",
-    "answerZh": "keys：Did you know that under the house [there] is a hidden treasure?"
+    "answerKeyZh": "你知道房子下面藏着宝物吗？",
+    "answerAlt": ["你知道房子下面有隐藏的宝藏吗？"],
+    "answerZh": "ma 引出一般疑问句，sa 后的 ëa 表示存在。"
    },
    {
     "id": "E",
     "prompt": "Ma lertan lelya nómë sinallo?",
     "glossZh": "",
     "answerKey": "May I leave [literally, go from] this place?",
-    "answerZh": "keys：May I leave [literally, go from] this place?"
+    "answerKeyZh": "我可以离开这里吗？",
+    "answerAlt": ["我能离开这个地方吗？"],
+    "answerZh": "lertan 表示是否获准，nómë sinallo 字面意思是「从这个地方」。"
    },
    {
     "id": "F",
     "prompt": "Áva sucë, an ëa sangwa yulmalyassë!",
     "glossZh": "",
     "answerKey": "Don't drink, for [there] is poison in your cup!",
-    "answerZh": "keys：Don't drink, for [there] is poison in your cup!"
+    "answerKeyZh": "别喝，你的杯子里有毒！",
+    "answerAlt": ["不要喝，因为你的杯子里有毒！", "别喝，因为你的杯子里有毒药！"],
+    "answerZh": "Áva 表示禁止，ëa 表示存在，yulmalyassë 表示在你的杯中。"
    },
    {
     "id": "G",
     "prompt": "Ma engelyë sinomë i quainëa auressë írë tullentë?",
     "glossZh": "",
     "answerKey": "Were you here on the tenth day when they came?",
-    "answerZh": "keys：Were you here on the tenth day when they came?"
+    "answerKeyZh": "第十天他们来的时候，你在这里吗？",
+    "answerZh": "ma 放在句首提问，engelyë 表示你当时在场，írë 引出时间从句。"
    },
    {
     "id": "H",
     "prompt": "Istalmë sa ëa nulda sambë coa sinassë, mal lá ihírielmes, ar tenna hirilmes úvalmë ista mana ëa i sambessë.",
     "glossZh": "",
     "answerKey": "We (excl.) know that [there] is a secret room in this house, but we have not found it, and until we find it we shall not know what is in the room.",
-    "answerZh": "keys：We (excl.) know that [there] is a secret room in this house, but we have not found it, and until we find it we shall not know what is in the room."
+    "answerKeyZh": "我们知道这所房子里有一间密室，但还没找到它。在找到之前，我们不会知道里面有什么。",
+    "answerZh": "ëa 表存在，ihírielmes 中的 -s 回指密室，tenna 表示直到。"
    }
   ]
  },
@@ -73,56 +87,56 @@
     "glossZh": "",
     "answerKey": "\"I was rich\" can be translated in several ways. The \"safest\" solution would perhaps be to leave out the copula and use an independent pronoun (ni or inyë) for \"I\": Ni alya or inyë alya. Of course, this may just as well mean \"I am rich\", since there is no tense-marker. If we want to include one, we must use the not entirely well-attested form né \"was\". Adding the ending -n or -nyë for \"I\" might result in a form something like nen(yë); if so, \"I was rich\" could be rendered nen alya or nenye alya.",
     "answerAlt": ["Ni alya", "Inyë alya", "Nen alya", "Nenye alya"],
-    "answerZh": "keys：\"I was rich\" can be translated in several ways. The \"safest\" solution would perhaps be to leave out the copula and use an independent pronoun (ni or inyë) for \"I\": Ni alya or inyë alya. Of course, this may just as well mean \"I am rich\", since there is no tense-marker. If we want to include one, we must use the not entirely well-attested form né \"was\". Adding the ending -n or -nyë for \"I\" might result in a form something like nen(yë); if so, \"I was rich\" could be rendered nen alya or nenye alya."
+    "answerZh": "原著允许用独立代词 ni 或 inyë 省略系词，但这样不显时态。带过去时的 nen、nenye 是推测形式。"
    },
    {
     "id": "J",
     "prompt": "The king said: \"You may not go to the place whence [yallo] you have come\", but I know that I will go thither [tanna].",
     "glossZh": "",
     "answerKey": "I aran quentë [or perhaps equë]: \"Lá lertal(yë) lelya i nómenna yallo utúliel(yë)\", mal istan(yë) sa lelyuvan(yë) tanna. (Alternative translation of \"you may not go\": umil(yë) lerta lelya.)",
-    "answerZh": "keys：I aran quentë [or perhaps equë]: \"Lá lertal(yë) lelya i nómenna yallo utúliel(yë)\", mal istan(yë) sa lelyuvan(yë) tanna. (Alternative translation of \"you may not go\": umil(yë) lerta lelya.)"
+    "answerZh": "lá lertal 表示不获准。yallo 表示从哪里来，tanna 表示去那里。"
    },
    {
     "id": "K",
     "prompt": "I can [= know how to] read, but I cannot read in the darkness.",
     "glossZh": "",
     "answerKey": "Istan(yë) cenda, mal lá polin(yë) cenda i morniessë. (Alternative translation of \"I cannot read\": umin(yë) polë cenda. Notice the difference between ista- \"can\" = \"know how to\" and pol- \"can\" = \"be physically able to\": The speaker knows how to read, but is unable to read in the dark.)",
-    "answerZh": "keys：Istan(yë) cenda, mal lá polin(yë) cenda i morniessë. (Alternative translation of \"I cannot read\": umin(yë) polë cenda. Notice the difference between ista- \"can\" = \"know how to\" and pol- \"can\" = \"be physically able to\": The speaker knows how to read, but is unable to read in the dark.)"
+    "answerZh": "前者是掌握技能，用 ista-。后者受环境限制，用 lá 加 pol-。"
    },
    {
     "id": "L",
     "prompt": "We (incl.) know that Elves exist.",
     "glossZh": "",
     "answerKey": "Istalvë sa Eldar ëar.",
-    "answerZh": "keys：Istalvë sa Eldar ëar."
+    "answerZh": "istalvë 包括听者。表示存在的 ëa 要和复数 Eldar 一致。"
    },
    {
     "id": "M",
     "prompt": "Did they dwell [mar-] here until the ninth year when the warriors came?",
     "glossZh": "",
     "answerKey": "Ma marnentë sinomë tenna i nertëa loa írë i ohtari tuller?",
-    "answerZh": "keys：Ma marnentë sinomë tenna i nertëa loa írë i ohtari tuller?"
+    "answerZh": "ma 引出疑问，tenna 表示一直到，írë 引出战士到来的时间。"
    },
    {
     "id": "N",
     "prompt": "We (excl.) know that the men could speak the Elven-tongue [Eldalambë], but not the Dwarf-tongue [Naucolambë].",
     "glossZh": "",
     "answerKey": "Istalmë sa i neri sinter quetë i Eldalambë, mal lá i Naucolambë.",
-    "answerZh": "keys：Istalmë sa i neri sinter quetë i Eldalambë, mal lá i Naucolambë."
+    "answerZh": "istalmë 排除听者，sinter 表示过去掌握的技能。后半句省去重复的动词。"
    },
    {
     "id": "O",
     "prompt": "The women said that you have seen the great worm [ango] that was in the mountain.",
     "glossZh": "",
     "answerKey": "I nissi quenter sa ecéniel(yë) i alta ango i engë i orontessë.",
-    "answerZh": "keys：I nissi quenter sa ecéniel(yë) i alta ango i engë i orontessë."
+    "answerZh": "sa 引出转述，ecéniel 表示已经看见，engë 表示过去存在。"
    },
    {
     "id": "P",
     "prompt": "On the tenth day the Sun was bright.",
     "glossZh": "",
     "answerKey": "I quainëa auressë Anar né calima.",
-    "answerZh": "keys：I quainëa auressë Anar né calima."
+    "answerZh": "i quainëa auressë 用位格标明时间，né 把太阳和描述亮度的形容词连接起来。"
    }
   ]
  },

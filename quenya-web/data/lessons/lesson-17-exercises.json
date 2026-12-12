@@ -2,64 +2,73 @@
  "kind": "translation",
  "introZh": "请先在作答框中写出译文，再点「核对」比对答案；也可直接「显示答案」。",
  "part1": {
-  "titleZh": "练习一 · 译成中文（或你使用的语言）",
-  "hintZh": "昆雅 → 目标语；对照词汇表与正文例句。",
+  "titleZh": "练习一 · 译成中文或英语",
+  "hintZh": "核对只匹配收录的参考译文。其他表达请结合原著答案和中文解析自查。",
   "items": [
    {
     "id": "A",
     "prompt": "Engwë sina ná i macil hirna Calandil Hallanen.",
     "glossZh": "",
     "answerKey": "This thing is the sword found by Calandil [the] Tall. (Calandil Hallanen \"by C. [the] Tall\": notice how the case ending for instrumental is added to the last word of the phrase.)",
-    "answerZh": "keys：This thing is the sword found by Calandil [the] Tall. (Calandil Hallanen \"by C. [the] Tall\": notice how the case ending for instrumental is added to the last word of the phrase.)"
+    "answerKeyZh": "这件东西就是高个子 Calandil 找到的那把剑。",
+    "answerZh": "sina 放在 engwë 后面。工具格词尾只加在称号 Halla 上。"
    },
    {
     "id": "B",
     "prompt": "Ilyë lamni avánier nórë sinallo.",
     "glossZh": "",
     "answerKey": "All animals have disappeared from this land (nórë sinallo = \"from this land\"; again notice how the case ending, here for ablative, is added to the last word – the demonstrative sina \"this\". However, nórello sina would perhaps be equally possible.)",
-    "answerZh": "keys：All animals have disappeared from this land (nórë sinallo = \"from this land\"; again notice how the case ending, here for ablative, is added to the last word – the demonstrative sina \"this\". However, nórello sina would perhaps be equally possible.)"
+    "answerKeyZh": "所有动物都已从这片土地上消失了。",
+    "answerZh": "nórë sinallo 中，离格词尾加在最后的指示词上。"
    },
    {
     "id": "C",
     "prompt": "Ango harnanë forya rancurya, ar eques: \"Nai ilyë angwi firuvar!\"",
     "glossZh": "",
     "answerKey": "A snake wounded his/her right arm, and (s)he said: \"Wish that all snakes will [or, would] die!\" (Rancurya = \"his [or, her] arm\"; notice how ranco \"arm\" appears in the form rancu- before endings, since it is a U-stem. Possibly, the dual \"pair of arms\" would also have the form rancu, but if that form were intended here, we would also see the extra dual marker -t following the ending -rya. Cf. máryat = \"her (pair of) hands\" in Namárië.)",
-    "answerZh": "keys：A snake wounded his/her right arm, and (s)he said: \"Wish that all snakes will [or, would] die!\" (Rancurya = \"his [or, her] arm\"; notice how ranco \"arm\" appears in the form rancu- before endings, since it is a U-stem. Possibly, the dual \"pair of arms\" would also have the form rancu, but if that form were intended here, we would also see the extra dual marker -t following the ending -rya. Cf. máryat = \"her (pair of) hands\" in Namárië.)"
+    "answerKeyZh": "一条蛇咬伤了他的右臂，他说：「愿所有的蛇都死去！」",
+    "answerAlt": ["一条蛇咬伤了她的右臂，她说：「愿所有的蛇都死去！」"],
+    "answerZh": "ango 的复数是 angwi。nai 后的 firuvar 与复数主语一致。"
    },
    {
     "id": "D",
     "prompt": "Lómë yanassë hirnentë Nauco tana ambo entassë.",
     "glossZh": "",
     "answerKey": "That night, they found that Dwarf on the hill over there [literally: on yonder hill]. (Lómë yanassë = \"in that night\", but English would simply say \"that night\" in such a context. Yana may signify \"that\" of something that existed formerly or in the past, and since the reference is to a night in the past, this word is appropriate here – if we have reconstructed Tolkien's intentions correctly! Cf. also hrívë yanassë \"in/during that winter\" in exercise H below. Nauco tana: \"that Dwarf\", the word tana \"that\" simply focusing on individual identity. Ambo entassë: \"on yonder hill, on the hill over there\": the word enta apparently means \"that\" with emphasis on spatial position.)",
-    "answerZh": "keys：That night, they found that Dwarf on the hill over there [literally: on yonder hill]. (Lómë yanassë = \"in that night\", but English would simply say \"that night\" in such a context. Yana may signify \"that\" of something that existed formerly or in the past, and since the reference is to a night in the past, this word is appropriate here – if we have reconstructed Tolkien's intentions correctly! Cf. also hrívë yanassë \"in/during that winter\" in exercise H below. Nauco tana: \"that Dwarf\", the word tana \"that\" simply focusing on individual identity. Ambo entassë: \"on yonder hill, on the hill over there\": the word enta apparently means \"that\" with emphasis on spatial position.)"
+    "answerKeyZh": "那天夜里，他们在远处的山丘上找到了那个矮人。",
+    "answerZh": "yana 指过去的时间，tana 指特定对象，enta 指空间上较远的事物。"
    },
    {
     "id": "E",
     "prompt": "I hallë ciryar oantier Formenna; ciryar tanë úvar tulë i nórennar Hyarmeno.",
     "glossZh": "",
     "answerKey": "The tall ships have passed away north(wards); those ships will not come to the lands of (the) South. (Ciryar tanë \"those ships\": we surmise that tana \"that\" can have the plural form tanë \"those\", the demonstrative behaving like an adjective.)",
-    "answerZh": "keys：The tall ships have passed away north(wards); those ships will not come to the lands of (the) South. (Ciryar tanë \"those ships\": we surmise that tana \"that\" can have the plural form tanë \"those\", the demonstrative behaving like an adjective.)"
+    "answerKeyZh": "那些高大的船已向北远去，那些船不会来到南方的土地。",
+    "answerZh": "Formenna 表示向北，tanë 与复数 ciryar 一致，úvar 表示将来不会。"
    },
    {
     "id": "F",
     "prompt": "I cantëa auressë tári yana firnë anguo sangwanen.",
     "glossZh": "",
     "answerKey": "On the fourth day, that queen died by [/from] the poison of a snake. (Tári yana: \"that queen\" of a queen who is dead, yana being used of something that is past – but \"that queen\" could probably also be tári tana, merely focusing on personal identity.)",
-    "answerZh": "keys：On the fourth day, that queen died by [/from] the poison of a snake. (Tári yana: \"that queen\" of a queen who is dead, yana being used of something that is past – but \"that queen\" could probably also be tári tana, merely focusing on personal identity.)"
+    "answerKeyZh": "第四天，那位女王死于蛇毒。",
+    "answerZh": "anguo 是 ango 的属格，sangwanen 用工具格表示死因。"
    },
    {
     "id": "G",
     "prompt": "I poldë ranqui i nerion Formello polir mapa i ehti ohtari mahtalallon.",
     "glossZh": "",
     "answerKey": "The strong arms of the men from (the) North can seize the spears from fighting warriors. (Ohtari mahtalallon \"from fighting warriors\": notice how the word ohtari \"warriors\" receives only the simplest plural ending, normally associated with the nominative case, but the plural ablative ending -llon added to the participle mahtala \"fighting\" indicates that the whole phrase is in the ablative case. – The word order mahtala ohtarillon would be equally possible: Here the ablative ending is added to the noun \"warriors\", since it is now the last word of the phrase.)",
-    "answerZh": "keys：The strong arms of the men from (the) North can seize the spears from fighting warriors. (Ohtari mahtalallon \"from fighting warriors\": notice how the word ohtari \"warriors\" receives only the simplest plural ending, normally associated with the nominative case, but the plural ablative ending -llon added to the participle mahtala \"fighting\" indicates that the whole phrase is in the ablative case. – The word order mahtala ohtarillon would be equally possible: Here the ablative ending is added to the noun \"warriors\", since it is now the last word of the phrase.)"
+    "answerKeyZh": "北方男人强壮的手臂能从战斗中的战士手里夺走长矛。",
+    "answerZh": "ranqui 是 ranco 的复数。mahtalallon 在词组末尾承担复数离格。"
    },
    {
     "id": "H",
     "prompt": "Hrívë yanassë marnentë i cantëa coassë mallë tano.",
     "glossZh": "",
     "answerKey": "That winter, they lived (/dwelt) in the fourth house of that road (/street). (Hrívë yanassë: locative \"during/in that winter\"; cf. Exercise D above. Mallë tano \"of that road\", genitive of mallë tana \"that road\" – the genitive ending -o displacing a final -a as usual.)",
-    "answerZh": "keys：That winter, they lived (/dwelt) in the fourth house of that road (/street). (Hrívë yanassë: locative \"during/in that winter\"; cf. Exercise D above. Mallë tano \"of that road\", genitive of mallë tana \"that road\" – the genitive ending -o displacing a final -a as usual.)"
+    "answerKeyZh": "那年冬天，他们住在那条街的第四所房子里。",
+    "answerZh": "yanassë 表示时间，coassë 表示地点，mallë tano 用属格修饰房子。"
    }
   ]
  },
@@ -72,56 +81,56 @@
     "prompt": "Watch that Dwarf, and don't watch this Elf!",
     "glossZh": "",
     "answerKey": "Á tirë Nauco tana, ar áva tirë Elda sina! (Alternatively Nauco enta = \"yonder Dwarf\" = \"that Dwarf over there\".)",
-    "answerZh": "keys：Á tirë Nauco tana, ar áva tirë Elda sina! (Alternatively Nauco enta = \"yonder Dwarf\" = \"that Dwarf over there\".)"
+    "answerZh": "Á 和 Áva 分别表示肯定、否定命令。tana 和 sina 放在名词后。"
    },
    {
     "id": "J",
     "prompt": "A land without snakes is a good land, for many Men [Atani] have died by (instrumental) snake-poison.",
     "glossZh": "",
     "answerKey": "Nórë ú angwion ná mára nórë, an rimbë Atani ifírier angusangwanen. (Ú angwion \"without snakes\": as the student hopefully remembers, the preposition ú \"without\" governs the genitive case. Angusangwanen \"by snake-poison\": notice how the U-stem noun ango \"snake\" appears as angu- in a compound.)",
-    "answerZh": "keys：Nórë ú angwion ná mára nórë, an rimbë Atani ifírier angusangwanen. (Ú angwion \"without snakes\": as the student hopefully remembers, the preposition ú \"without\" governs the genitive case. Angusangwanen \"by snake-poison\": notice how the U-stem noun ango \"snake\" appears as angu- in a compound.)"
+    "answerZh": "ú 后接属格 angwion，angusangwanen 用工具格表示死因。"
    },
    {
     "id": "K",
     "prompt": "During (locative) the fourth night I saw a terrifying warrior on that road, and I raised my arms (dual).",
     "glossZh": "",
     "answerKey": "I cantëa lómissë cennen(yë) ruhtala ohtar mallë tanassë, ar ortanen(yë) rancunyat. (Alternatively mallë entassë = \"on yonder road\", \"on that road [over there]\". Rancuryat \"my arms\" is here unmistakably dual, because of the dual ending -t following the pronominal ending -nya \"my\". Compare/contrast Exercise C above.)",
-    "answerZh": "keys：I cantëa lómissë cennen(yë) ruhtala ohtar mallë tanassë, ar ortanen(yë) rancunyat. (Alternatively mallë entassë = \"on yonder road\", \"on that road [over there]\". Rancuryat \"my arms\" is here unmistakably dual, because of the dual ending -t following the pronominal ending -nya \"my\". Compare/contrast Exercise C above.)"
+    "answerZh": "lómissë 用夜晚的词干 lómi-，rancunyat 在领属词尾后标双数。"
    },
    {
     "id": "L",
     "prompt": "Wish that [= nai] the strong son of Calandil the Tall will come to this land, for he will protect these cities in which we (inclusive) dwell!",
     "glossZh": "",
     "answerKey": "Nai Calandil Hallo polda yondo [or, ...i polda yondo Calandil Hallo] tuluva nórë sinanna, an varyuvas ostor sinë yassen marilvë! (As in Exercise A above, the case ending is added to the last word of the phrase Calandil Halla \"Calandil [the] Tall\", and as in the attested example Elendil Vorondo \"of Elendil the Faithful [Elendil Voronda]\", the genitive ending displaces a final -a.)",
-    "answerZh": "keys：Nai Calandil Hallo polda yondo [or, ...i polda yondo Calandil Hallo] tuluva nórë sinanna, an varyuvas ostor sinë yassen marilvë! (As in Exercise A above, the case ending is added to the last word of the phrase Calandil Halla \"Calandil [the] Tall\", and as in the attested example Elendil Vorondo \"of Elendil the Faithful [Elendil Voronda]\", the genitive ending displaces a final -a.)"
+    "answerZh": "Hallo 在称号末尾标属格，sinanna 表方向，复数位格 yassen 指在这些城市中。"
    },
    {
     "id": "M",
     "prompt": "That tower (or, yonder tower) is the fourth tower made by Elves in this land.",
     "glossZh": "",
     "answerKey": "Mindon enta ná i cantëa mindon carna Eldainen nórë sinassë.",
-    "answerZh": "keys：Mindon enta ná i cantëa mindon carna Eldainen nórë sinassë."
+    "answerZh": "enta 指远处，cantëa 表示第四，carna 与单数 mindon 一致。"
    },
    {
     "id": "N",
     "prompt": "Those books are gone [vanwë the pl. of vanwa]; they have disappeared from your room.",
     "glossZh": "",
     "answerKey": "Parmar tanë nar vanwë; avánientë sambelyallo.",
-    "answerZh": "keys：Parmar tanë nar vanwë; avánientë sambelyallo."
+    "answerZh": "tanë 和 vanwë 都与 parmar 一致，sambelyallo 表示从你的房间。"
    },
    {
     "id": "O",
     "prompt": "On that day you shall see your son.",
     "glossZh": "",
     "answerKey": "Aurë entassë cenuval(yë) yondolya. (Alternatively aurë tanassë, but enta can refer to something that lies in the future, and as is evident from the phrase \"shall see\", the reference is here to a future day.)",
-    "answerZh": "keys：Aurë entassë cenuval(yë) yondolya. (Alternatively aurë tanassë, but enta can refer to something that lies in the future, and as is evident from the phrase \"shall see\", the reference is here to a future day.)"
+    "answerZh": "本课用 enta 指未来的那一天，位格词尾接在指示词上。"
    },
    {
     "id": "P",
     "prompt": "On that day they came from that [/yonder] mountain and went to this house.",
     "glossZh": "",
     "answerKey": "Aurë yanassë tullentë oron entallo ar lender coa sinanna. (Alternatively aurë tanassë again, but yana can refer to something that lies in the past, and as is evident from the past tense verb \"came\", the reference is here to a day in the past. – In some texts, Tolkien uses túlë rather than tullë as the past tense \"came\" [LR:47, SD:246], but tullë is attested elsewhere and fits the general patterns better. Cf. some forms discussed earlier: villë \"flew\", ullë \"poured\".) Insofar as the system of adding case endings to the \"last declinable word\" is not necessarily obligatory, the endings could probably be added to the relevant nouns as well, e.g. mallessë tana (or, enta) rather than mallë tanassë (or, entassë) for \"on that road\" in Exercise K.",
-    "answerZh": "keys：Aurë yanassë tullentë oron entallo ar lender coa sinanna. (Alternatively aurë tanassë again, but yana can refer to something that lies in the past, and as is evident from the past tense verb \"came\", the reference is here to a day in the past. – In some texts, Tolkien uses túlë rather than tullë as the past tense \"came\" [LR:47, SD:246], but tullë is attested elsewhere and fits the general patterns better. Cf. some forms discussed earlier: villë \"flew\", ullë \"poured\".) Insofar as the system of adding case endings to the \"last declinable word\" is not necessarily obligatory, the endings could probably be added to the relevant nouns as well, e.g. mallessë tana (or, enta) rather than mallë tanassë (or, entassë) for \"on that road\" in Exercise K."
+    "answerZh": "yanassë 回指过去，entallo 表示从远处离开，sinanna 表示来到这里。"
    }
   ]
  },

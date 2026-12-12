@@ -12,6 +12,13 @@ OUT = WEB / "data"
 LESSONS = OUT / "lessons"
 EXPORT = LESSONS / "_export"
 
+# keys.rtf 第 1 课 A–J 的下划线位置，纯文本转换会丢失重音标记。
+STRESS_KEYS = [
+    ("", "A", "lcar"), ("", "A", "lcarë"), ("Alcar", "i", "nqua"),
+    ("C", "a", "lima"), ("Or", "o", "nti"), ("Ún", "ó", "timë"),
+    ("Env", "i", "nyatar"), ("Ul", "u", "ndë"), ("Eär", "ui", "lë"), ("Erc", "a", "ssë"),
+]
+
 PEDAGOGY_ZH = {
     1: {"title": "昆雅语音与重音", "goal": "掌握元音、辅音、重音规则，能按附录 E 朗读昆雅文本。", "mindmap": ["音位学", "元音长短", "辅音与连缀", "重音与音节", "吠声 H / hl·hr"]},
     2: {"title": "名词、复数与定冠词", "goal": "理解名词复数 -i/-r、定冠词 i 及无冠词语义。", "mindmap": ["名词", "复数", "定冠词 i", "词序", "练习词汇"]},

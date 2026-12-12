@@ -2,64 +2,75 @@
  "kind": "translation",
  "introZh": "请先在作答框中写出译文，再点「核对」比对答案；也可直接「显示答案」。",
  "part1": {
-  "titleZh": "练习一 · 译成中文（或你使用的语言）",
-  "hintZh": "昆雅 → 目标语；对照词汇表与正文例句。",
+  "titleZh": "练习一 · 译成中文或英语",
+  "hintZh": "核对只匹配收录的参考译文。其他表达请结合原著答案和中文解析自查。",
   "items": [
    {
     "id": "A",
     "prompt": "Utúlies Rómello ninquë rocconen.",
     "glossZh": "",
     "answerKey": "(S)he has come from the East on a white horse. (Of course, the instrumental form in -nen does not really mean \"on\" but implies \"by means of\" – the horse being identified as the means of travel. It is not entirely obvious how rocconen is best translated in English, so the precise wording of the translation is unimportant as long as the student clearly grasps the meaning of the instrumental form itself. One might well translate: \"...riding a white horse\", though no element actually meaning \"riding\" is present.)",
-    "answerZh": "keys：(S)he has come from the East on a white horse. (Of course, the instrumental form in -nen does not really mean \"on\" but implies \"by means of\" – the horse being identified as the means of travel. It is not entirely obvious how rocconen is best translated in English, so the precise wording of the translation is unimportant as long as the student clearly grasps the meaning of the instrumental form itself. One might well translate: \"...riding a white horse\", though no element actually meaning \"riding\" is present.)"
+    "answerKeyZh": "他骑着一匹白马从东方来了。",
+    "answerAlt": ["她骑着一匹白马从东方来了。"],
+    "answerZh": "Rómello 用离格表示出发地，rocconen 用工具格表示交通方式。"
    },
    {
     "id": "B",
     "prompt": "I nér harnanë i rá ehtenen, ar eques: \"Áva matë yondonya!\"",
     "glossZh": "",
     "answerKey": "The man wounded the lion with a spear, and he said: \"Don't eat my son!\"",
-    "answerZh": "keys：The man wounded the lion with a spear, and he said: \"Don't eat my son!\""
+    "answerKeyZh": "男人用矛刺伤了狮子，说：「别吃我的儿子！」",
+    "answerZh": "ehtenen 表示用矛，Áva 后接动词原形 matë 构成禁止命令。"
    },
    {
     "id": "C",
     "prompt": "Quentelmë i Eldanna: \"Nilmelva ná envinyanta annalyanen!\"",
     "glossZh": "",
     "answerKey": "We (excl.) said to the Elf: \"Our (incl.) friendship is renewed by your gift!\"",
-    "answerZh": "keys：We (excl.) said to the Elf: \"Our (incl.) friendship is renewed by your gift!\""
+    "answerKeyZh": "我们对精灵说：「你的礼物让我们的友谊重获新生！」",
+    "answerZh": "quentelmë 的主语不含听者，nilmelva 中的「我们」却包括这位精灵。"
    },
    {
     "id": "D",
     "prompt": "I nelya auressë quentes i vendenna: \"Á carë ya merilyë!\"",
     "glossZh": "",
     "answerKey": "On the third day (s)he said to the maiden: \"Do what you want!\" (...ya merilyë = \"[that] which you want\".)",
-    "answerZh": "keys：On the third day (s)he said to the maiden: \"Do what you want!\" (...ya merilyë = \"[that] which you want\".)"
+    "answerKeyZh": "第三天，他对少女说：「做你想做的事吧！」",
+    "answerAlt": ["第三天，她对少女说：「做你想做的事吧！」"],
+    "answerZh": "vendenna 表示说话对象，ya merilyë 整体作 carë 的宾语。"
    },
    {
     "id": "E",
     "prompt": "Quen umë polë hirë harma nurtaina Naucoinen, an Nauco melë núravë i malta ya haryas.",
     "glossZh": "",
     "answerKey": "One cannot find a treasure hidden by Dwarves, for a Dwarf loves deeply the gold that he possesses.",
-    "answerZh": "keys：One cannot find a treasure hidden by Dwarves, for a Dwarf loves deeply the gold that he possesses."
+    "answerKeyZh": "人们找不到矮人藏起来的宝物，因为矮人深爱自己拥有的黄金。",
+    "answerZh": "quen 泛指人，Naucoinen 用工具格标出藏起宝物的人。"
    },
    {
     "id": "F",
     "prompt": "I nér ná harna rassenten i lamno; nai úvas firë!",
     "glossZh": "",
     "answerKey": "The man is wounded by [the] horns (dual) of the animal; wish that he will not die! (literally: \"be it that he will not die!\" Possible, but rather less probable interpretation: \"...that it will not die!\" – referring to the animal! If the ending -s is to cover both \"he\", \"she\" and \"it\", one can't always be quite certain where the sympathies of the speaker really lie...)",
-    "answerZh": "keys：The man is wounded by [the] horns (dual) of the animal; wish that he will not die! (literally: \"be it that he will not die!\" Possible, but rather less probable interpretation: \"...that it will not die!\" – referring to the animal! If the ending -s is to cover both \"he\", \"she\" and \"it\", one can't always be quite certain where the sympathies of the speaker really lie...)"
+    "answerKeyZh": "那人被野兽的双角刺伤了，愿他不要死去！",
+    "answerZh": "rassenten 是双数工具格。nai 与否定将来时 úvas 连用，表达愿望。"
    },
    {
     "id": "G",
     "prompt": "Lindëas alassenen.",
     "glossZh": "",
     "answerKey": "(S)he is singing with joy (/because of joy).",
-    "answerZh": "keys：(S)he is singing with joy (/because of joy)."
+    "answerKeyZh": "他正高兴地唱歌。",
+    "answerAlt": ["她正高兴地唱歌。", "他在欢快地歌唱。", "她在欢快地歌唱。"],
+    "answerZh": "lindëas 表示正在唱歌，alassenen 用工具格说明原因或心情。"
    },
    {
     "id": "H",
     "prompt": "Á lelya i ostonna ar á quetë i taura tárinna: \"Nai varyuvalyë nórelva i úmië ohtarillon!\"",
     "glossZh": "",
     "answerKey": "Go to the city and say to the mighty queen: \"May you protect our (incl.) land from the evil warriors!\" (Nai varyuvalyë nórelva... = literally \"be it that you will protect our land...\") NOTE ON EHTË \"SPEAR\": In exercise B, I used ehtenen as the instrumental form of this noun. In the Etymologies, Tolkien first derived this word from EKTE, but according to a note by the editor, a variant reading EKTI was also introduced. If we accept this latter version, so that Quenya ehtë \"spear\" is to be derived from primitive Elvish ekti, the Quenya word should probably have the stem-form ehti- so that the instrumental form would be ehtinen rather than ehtenen. But the plural instrumental form should probably be ehtínen (as in Exercise K below) no matter which \"etymology\" we prefer, since ehtínen could represent both ehti+inen (two short i's merging into one long í) and ehte+inen (ei regularly becoming long í).",
-    "answerZh": "keys：Go to the city and say to the mighty queen: \"May you protect our (incl.) land from the evil warriors!\" (Nai varyuvalyë nórelva... = literally \"be it that you will protect our land...\") NOTE ON EHTË \"SPEAR\": In exercise B, I used ehtenen as the instrumental form of this noun. In the Etymologies, Tolkien first derived this word from EKTE, but according to a note by the editor, a variant reading EKTI was also introduced. If we accept this latter version, so that Quenya ehtë \"spear\" is to be derived from primitive Elvish ekti, the Quenya word should probably have the stem-form ehti- so that the instrumental form would be ehtinen rather than ehtenen. But the plural instrumental form should probably be ehtínen (as in Exercise K below) no matter which \"etymology\" we prefer, since ehtínen could represent both ehti+inen (two short i's merging into one long í) and ehte+inen (ei regularly becoming long í)."
+    "answerKeyZh": "去城里对强大的女王说：「愿你保护我们的土地，使它免遭邪恶战士的侵害！」",
+    "answerZh": "两个 Á 引出命令，nai 引出祝愿。ohtarillon 用复数离格指出威胁来源。"
    }
   ]
  },
@@ -72,56 +83,56 @@
     "prompt": "He said to the Dwarf: \"Break the cup with a hammer!\"",
     "glossZh": "",
     "answerKey": "Eques [or, quentes] i Nauconna: \"Á racë i yulma nambanen!\"",
-    "answerZh": "keys：Eques [or, quentes] i Nauconna: \"Á racë i yulma nambanen!\""
+    "answerZh": "Á racë 表达命令，nambanen 是 namba 的工具格。"
    },
    {
     "id": "J",
     "prompt": "By ship I went away [past tense of auta-] to a remote land in the East.",
     "glossZh": "",
     "answerKey": "Ciryanen oanten(yë) haira nórenna Rómessë.",
-    "answerZh": "keys：Ciryanen oanten(yë) haira nórenna Rómessë."
+    "answerZh": "Ciryanen 说明出行方式，oanten 是带第一人称词尾的过去式。"
    },
    {
     "id": "K",
     "prompt": "The city is protected by great walls, and warriors who fight with spears cannot break the walls.",
     "glossZh": "",
     "answerKey": "I osto ná varyaina altë rambainen, ar ohtari i mahtar ehtínen umir polë racë i rambar.",
-    "answerZh": "keys：I osto ná varyaina altë rambainen, ar ohtari i mahtar ehtínen umir polë racë i rambar."
+    "answerZh": "rambainen 和 ehtínen 都是复数工具格，分别说明防护手段和作战工具。"
    },
    {
     "id": "L",
     "prompt": "Calandil said to his wounded son: \"Don't die!\"",
     "glossZh": "",
     "answerKey": "Equë Calandil harna yondoryanna: \"Áva firë!\" (Alternatively: Calandil quentë harna yondoryanna... As discussed in the lesson, it may be that the passive participle of harna- \"to wound\" is simply harna rather than ?harnaina, since the verbal stem already contains the element -na which is closely related to the longer ending -ina.)",
-    "answerZh": "keys：Equë Calandil harna yondoryanna: \"Áva firë!\" (Alternatively: Calandil quentë harna yondoryanna... As discussed in the lesson, it may be that the passive participle of harna- \"to wound\" is simply harna rather than ?harnaina, since the verbal stem already contains the element -na which is closely related to the longer ending -ina.)"
+    "answerZh": "equë 可放在专名前引语，禁止命令用 Áva 加 firë。"
    },
    {
     "id": "M",
     "prompt": "May your queen find the sanctuary hallowed by the Elves!",
     "glossZh": "",
     "answerKey": "Nai tárilya hiruva i yána airinta (i) Eldainen!",
-    "answerZh": "keys：Nai tárilya hiruva i yána airinta (i) Eldainen!"
+    "answerZh": "nai 配将来时 hiruva。airinta 修饰圣所，Eldainen 说明施事者。"
    },
    {
     "id": "N",
     "prompt": "The king and the queen went to my house and renewed our (excl.) friendship with great gifts.",
     "glossZh": "",
     "answerKey": "I aran ar i tári lender coanyanna ar envinyatáner nilmelma altë annainen.",
-    "answerZh": "keys：I aran ar i tári lender coanyanna ar envinyatáner nilmelma altë annainen."
+    "answerZh": "并列主语要求复数动词 lender 和 envinyatáner，annainen 表示用礼物。"
    },
    {
     "id": "O",
     "prompt": "She seizes the boy with her hands (dual), and she says: \"Don't go to the river!\"",
     "glossZh": "",
     "answerKey": "Mapas i seldo máryanten, ar eques [or, quetis]: \"Áva lelya i sírenna!\"",
-    "answerZh": "keys：Mapas i seldo máryanten, ar eques [or, quetis]: \"Áva lelya i sírenna!\""
+    "answerZh": "máryanten 把领属词尾和双数工具格结合起来。sírenna 表示方向。"
    },
    {
     "id": "P",
     "prompt": "The woman who lives (/dwells) in the third house in the street said to the Elf: \"Watch the men who are coming from the sanctuary that you see on the hill, the ones who go to the east.\"",
     "glossZh": "",
     "answerKey": "I nís i marë i nelya coassë i mallessë quentë i Eldanna: \"Á tirë i neri i túlar i yánallo ya cenil(yë) i ambossë, i lelyar Rómenna.\"",
-    "answerZh": "keys：I nís i marë i nelya coassë i mallessë quentë i Eldanna: \"Á tirë i neri i túlar i yánallo ya cenil(yë) i ambossë, i lelyar Rómenna.\""
+    "answerZh": "先找主句 quentë，再用 i 引出修饰人的从句。yánallo 表示从圣所出来。"
    }
   ]
  },

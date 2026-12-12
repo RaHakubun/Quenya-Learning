@@ -418,6 +418,8 @@ def build_lessons():
 
 
 def build_keys():
+    from generate_lesson_assets import STRESS_KEYS
+
     text_full = rtf_to_text(ROOT / "keys.rtf")
     m = re.search(r"(?m)^LESSON\s+ONE\s*$", text_full)
     preface = text_full[: m.start()].strip() if m else ""
@@ -436,9 +438,17 @@ def build_keys():
         start = match.end()
         end = matches[i + 1].start() if i + 1 < len(matches) else len(text_full)
         body = text_full[start:end].strip()
+        key_html = blocks_to_html(text_to_paragraphs(body))
+        if num == 1:
+            for label, (before, vowel, after) in zip("ABCDEFGHIJ", STRESS_KEYS, strict=True):
+                plain = f"{label}. {before}{vowel}{after}"
+                marked = f"{label}. {before}<strong><u>{vowel}</u></strong>{after}"
+                if plain not in key_html:
+                    raise SystemExit(f"keys.rtf 第 1 课 {label} 题单词已改变，请核对重音标记")
+                key_html = key_html.replace(plain, marked, 1)
         keys[str(num)] = {
             "number": num,
-            "html": blocks_to_html(text_to_paragraphs(body)),
+            "html": key_html,
         }
     keys["_preface"] = {
         "number": 0,
@@ -931,6 +941,8 @@ def render_translation_workbook(ex: dict, key_html: str, lesson_n: int) -> str:
                 f'<a class="wb-rule-link" href="{exercise_rule_href(it)}">{_esc(rule_label)} →</a>'
                 if rule_ref else ""
             )
+            if lesson_n >= 15 and key_zh:
+                answer_zh = f"参考译文：{it['answerKeyZh']}\n{answer_zh}"
             zh_html = (
                 f'<p class="wb-answer wb-answer-zh">{_rich(answer_zh)}</p>' if answer_zh else ""
             )
@@ -1658,7 +1670,7 @@ def build_meta():
 
 def main():
     from generate_lesson_assets import ensure_all, validate_lesson_sources
-    from verify import verify_pages
+    from verify import verify_pages, verify_units
 
     if shutil.which("textutil") is None:
         raise SystemExit("重建需使用 macOS 的 textutil 转换 RTF。")
@@ -1671,6 +1683,7 @@ def main():
     build_keys()
     keys_data = json.loads((OUT / "keys.json").read_text(encoding="utf-8"))
     ensure_all(RELEASED_LESSON_MAX, keys_data, refined)
+    verify_units(ROOT)
     build_vocab()
     build_appendix()
     build_meta()

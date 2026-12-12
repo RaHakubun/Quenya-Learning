@@ -135,7 +135,8 @@
     return (s || "")
       .toLowerCase()
       .normalize("NFC")
-      .replace(/[\u2018\u2019\u201c\u201d"'`.,;:!?，。！？、；：（）()\[\]\-–—]/g, " ")
+      .replace(/[\u2018\u2019\u201c\u201d"'`.,;:!?，。！？、；：「」『』（）()\[\]\-–—]/g, " ")
+      .replace(/([一-龥])\s+(?=[一-龥])/g, "$1")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -190,7 +191,7 @@
       }
       if (refs.indexOf(mine) >= 0) {
         tr.classList.add("wb-right");
-        feedback.textContent = "与 keys 一致（含可接受的替代译文）。";
+        feedback.textContent = "与参考答案或收录的替代译文一致。";
         feedback.className = "wb-feedback wb-feedback-ok";
       } else if (refs.some(function (r) { return foldAccents(r) === foldAccents(mine); })) {
         feedback.textContent = "请对照答案检查元音的变音符号。";

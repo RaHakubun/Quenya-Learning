@@ -7,12 +7,12 @@
     "hintZh": "在「你的标注」中写下承受重音的元音或双元音（如 a、ë、ui），点「核对」；需要规则说明时点「显示解析」。",
     "items": [
       {"id": "A", "word": "Alcar", "glossZh": "荣耀", "glossEn": "glory", "answerVowel": "a", "answerSyllable": "双音节词：重音在第一音节（短 a）"},
-      {"id": "B", "word": "Alcarë", "glossZh": "荣耀（较长形式）", "glossEn": "longer variant", "answerVowel": "ë", "answerSyllable": "倒数第二音节为长 ë，重音在 ë"},
-      {"id": "C", "word": "Alcarinqua", "glossZh": "辉煌的", "glossEn": "glorious", "answerVowel": "i", "answerSyllable": "倒数第二音节不满足「长音节」条件，重音在倒数第三音节 rin（元音 i）"},
+      {"id": "B", "word": "Alcarë", "glossZh": "荣耀（较长形式）", "glossEn": "longer variant", "answerVowel": "a", "answerSyllable": "Al-ca-rë 的倒数第二音节 ca 短，重音落在开头的 Al。末尾 ë 的两点表示要发音，不表示长音。"},
+      {"id": "C", "word": "Alcarinqua", "glossZh": "辉煌的", "glossEn": "glorious", "answerVowel": "i", "answerSyllable": "倒数第二音节的 i 后接 nqu，属于重音节，重读 i。"},
       {"id": "D", "word": "Calima", "glossZh": "明亮的", "glossEn": "bright", "answerVowel": "a", "answerSyllable": "倒数第二音节 li 为短音节，重音在倒数第三音节 ca（元音 a）"},
       {"id": "E", "word": "Oronti", "glossZh": "群山", "glossEn": "mountains", "answerVowel": "o", "answerSyllable": "倒数第二音节 ron 含辅音群 nt，为长音节，重音在 o"},
       {"id": "F", "word": "Únótimë", "glossZh": "不可数的", "glossEn": "uncountable", "answerVowel": "ó", "answerSyllable": "倒数第二音节含长 ó，重音在 ó"},
-      {"id": "G", "word": "Envinyatar", "glossZh": "更新者", "glossEn": "renewer", "answerVowel": "a", "answerSyllable": "倒数第二音节 ya 后为辅音群 t，为长音节，重音在 ya 的 a"},
+      {"id": "G", "word": "Envinyatar", "glossZh": "更新者", "glossEn": "renewer", "answerVowel": "i", "answerSyllable": "倒数第二音节 ya 的短 a 后只有一个辅音 t，重音前移到倒数第三音节的 i。"},
       {"id": "H", "word": "Ulundë", "glossZh": "洪水", "glossEn": "flood", "answerVowel": "u", "answerSyllable": "倒数第二音节 lun 含辅音群 nd，为长音节，重音在 u"},
       {"id": "I", "word": "Eäruilë", "glossZh": "海藻", "glossEn": "seaweed", "answerVowel": "ui", "answerSyllable": "倒数第二音节含双元音 ui，为长音节，重音在 ui"},
       {"id": "J", "word": "Ercassë", "glossZh": "冬青", "glossEn": "holly", "answerVowel": "a", "answerSyllable": "倒数第二音节 cass 含叠字 ss，为长音节，重音在 a"}
