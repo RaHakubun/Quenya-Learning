@@ -2,64 +2,75 @@
  "kind": "translation",
  "introZh": "请先在作答框中写出译文，再点「核对」比对答案；也可直接「显示答案」。",
  "part1": {
-  "titleZh": "练习一 · 译成中文（或你使用的语言）",
-  "hintZh": "昆雅 → 目标语；对照词汇表与正文例句。",
+  "titleZh": "练习一 · 译成中文或英语",
+  "hintZh": "核对只匹配收录的参考译文。其他表达请结合原著答案和中文解析自查。",
   "items": [
    {
     "id": "A",
     "prompt": "Man marnë i coassë cainen loar yá, írë inyë lá marnë tassë?",
     "glossZh": "",
     "answerKey": "Who lived [or, \"dwelt\"] in the house ten years ago, when I did not live in it?",
-    "answerZh": "keys：Who lived [or, \"dwelt\"] in the house ten years ago, when I did not live in it?"
+    "answerKeyZh": "十年前我不住在那里的时候，谁住在那所房子里？",
+    "answerZh": "man 询问人，cainen loar yá 表示十年前，inyë 强调我。"
    },
    {
     "id": "B",
     "prompt": "Mana elvë polir carë?",
     "glossZh": "",
     "answerKey": "What can we [inclusive] do?",
-    "answerZh": "keys：What can we [inclusive] do?"
+    "answerKeyZh": "我们能做什么？",
+    "answerAlt": ["咱们能做什么？"],
+    "answerZh": "mana 问事情，elvë 是包括听者在内的强调代词。"
    },
    {
     "id": "C",
     "prompt": "Áta antat nin, ar ávata nurtat nillo!",
     "glossZh": "",
     "answerKey": "Give it to me, and don't hide it from me! (The ending -t in antat, nurtat indicates that only one person is addressed.)",
-    "answerZh": "keys：Give it to me, and don't hide it from me! (The ending -t in antat, nurtat indicates that only one person is addressed.)"
+    "answerKeyZh": "把它给我，不要把它藏起来不让我看见！",
+    "answerZh": "Áta 和 ávata 中的 ta 指物，antat 和 nurtat 的 -t 表示命令一个人。"
    },
    {
     "id": "D",
     "prompt": "Man elyë cennë i otsëa auressë?",
     "glossZh": "",
     "answerKey": "Who did you see on the seventh day?",
-    "answerZh": "keys：Who did you see on the seventh day?"
+    "answerKeyZh": "第七天你看见了谁？",
+    "answerAlt": ["你在第七天看见了谁？"],
+    "answerZh": "man 作宾语，elyë 强调主语「你」，i otsëa auressë 标明时间。"
    },
    {
     "id": "E",
     "prompt": "Antuvantë ilyë i annar inyen ar lá elyen!",
     "glossZh": "",
     "answerKey": "They will give all the gifts to me and not to you!",
-    "answerZh": "keys：They will give all the gifts to me and not to you!"
+    "answerKeyZh": "他们会把所有礼物都给我，不给你！",
+    "answerZh": "inyen 和 elyen 是强调代词的与格，形成对照。"
    },
    {
     "id": "F",
     "prompt": "Mana i neri hirner i nóressë i oronti pella?",
     "glossZh": "",
     "answerKey": "What did the men find in the land beyond the mountains?",
-    "answerZh": "keys：What did the men find in the land beyond the mountains?"
+    "answerKeyZh": "那些男人在群山彼方的土地上发现了什么？",
+    "answerZh": "mana 作 hirner 的宾语。pella 放在 i oronti 后面，表示越过群山。"
    },
    {
     "id": "G",
     "prompt": "Manen elyë poluva orta i alta ondo írë inyë úmë polë caritas?",
     "glossZh": "",
     "answerKey": "How will you be able to lift the great stone when I could not do it?",
-    "answerZh": "keys：How will you be able to lift the great stone when I could not do it?"
+    "answerKeyZh": "我都举不起那块大石头，你又怎么能举起来呢？",
+    "answerZh": "manen 询问方式。elyë 与 inyë 对照，caritas 中的 -s 指举石头这件事。"
    },
    {
     "id": "H",
     "prompt": "Sellelma marë coa entassë; elmë marir i toltëa coassë mallë sinassë. Á tulil ar á cenil coalma!",
     "glossZh": "",
     "answerKey": "Our sister lives in that (yonder) house; we live in the eighth house in this street. Come and see our house! (Á tulil ar á cenil = \"come and see\"; the ending -l indicates that several people are being addressed.)",
-    "answerZh": "keys：Our sister lives in that (yonder) house; we live in the eighth house in this street. Come and see our house! (Á tulil ar á cenil = \"come and see\"; the ending -l indicates that several people are being addressed.)"
+    "answerKeyZh": "我们的姐妹住在远处那所房子里，我们住在这条街的第八所房子里。来看看我们的家吧！",
+    "answerAlt": ["我们的姐姐住在远处那所房子里，我们住在这条街的第八所房子里。来看看我们的家吧！"],
+    "answerZh": "elmë 排除听者，tulil 和 cenil 的 -l 表示命令面向多人。"
    }
   ]
  },
@@ -72,56 +83,56 @@
     "prompt": "Who has done that [ta]?",
     "glossZh": "",
     "answerKey": "Man acárië ta?",
-    "answerZh": "keys：Man acárië ta?"
+    "answerZh": "man 询问主语，acárië 用完成时，ta 作宾语。"
    },
    {
     "id": "J",
     "prompt": "What did you find in the seventh room when you went there [or, \"thither\" = tanna]?",
     "glossZh": "",
     "answerKey": "Mana elyë hirnë i otsëa sambessë írë lendel(yë) tanna?",
-    "answerZh": "keys：Mana elyë hirnë i otsëa sambessë írë lendel(yë) tanna?"
+    "answerZh": "mana 问宾语，elyë 强调动作执行者，sambessë 表示在房间里。"
    },
    {
     "id": "K",
     "prompt": "When you have come, I want to leave [auta].",
     "glossZh": "",
     "answerKey": "Írë elyë utúlië, inyë merë auta! (If elyë can function as a plural pronoun and it is interpreted as a plural \"you\" here, the verb should perhaps also be plural: elyë utúlier.)",
-    "answerZh": "keys：Írë elyë utúlië, inyë merë auta! (If elyë can function as a plural pronoun and it is interpreted as a plural \"you\" here, the verb should perhaps also be plural: elyë utúlier.)"
+    "answerZh": "írë 引出时间从句。用 elyë 和 inyë 对照你和我。"
    },
    {
     "id": "L",
     "prompt": "Give us the wine! (an order explicitly addressed to several persons).",
     "glossZh": "",
     "answerKey": "Ámen antal i limpë!",
-    "answerZh": "keys：Ámen antal i limpë!"
+    "answerZh": "与格 men 接在命令词 Á 后，antal 的 -l 标明命令面向多人。"
    },
    {
     "id": "M",
     "prompt": "Give the wine to us and not [lá] to the warriors! (\"Us\" is exclusive here. \"To\" = dative, not allative. This order is explicitly addressed to one person only.)",
     "glossZh": "",
     "answerKey": "Á antat i limpë elmen ar lá i ohtarin!",
-    "answerZh": "keys：Á antat i limpë elmen ar lá i ohtarin!"
+    "answerZh": "antat 的 -t 表示单数命令，elmen 与 i ohtarin 对照两组接受者。"
    },
    {
     "id": "N",
     "prompt": "The seventh warrior has come from beyond the great mountains.",
     "glossZh": "",
     "answerKey": "I otsëa ohtar utúlië i altë orontillon (or, -llor) pella.",
-    "answerZh": "keys：I otsëa ohtar utúlië i altë orontillon (or, -llor) pella."
+    "answerZh": "utúlië 用完成时，orontillon 用复数离格，pella 表示另一边。"
    },
    {
     "id": "O",
     "prompt": "Beyond [or, behind] the eighth door [or, \"gate\", ando] you found a great treasure; we [exclusive] who came after you [apa le] did not find a thing!",
     "glossZh": "",
     "answerKey": "I toltëa ando pella elyë hirnë alta harma; elmë i tuller apa le úmer hirë [or, lá hirner] engwë! (Alternatively elyë hirner if the pronoun is taken as plural; cf. Exercise K above. Notice that the \"who\" of the relative sentence \"we who came\" is translated by means of the relative pronoun i: The word man denotes a different kind of \"who\", used in actual questions.)",
-    "answerZh": "keys：I toltëa ando pella elyë hirnë alta harma; elmë i tuller apa le úmer hirë [or, lá hirner] engwë! (Alternatively elyë hirner if the pronoun is taken as plural; cf. Exercise K above. Notice that the \"who\" of the relative sentence \"we who came\" is translated by means of the relative pronoun i: The word man denotes a different kind of \"who\", used in actual questions.)"
+    "answerZh": "pella 表示在门后，elmë i tuller 指跟在你后面的我们。"
    },
    {
     "id": "P",
     "prompt": "How did the evil Dwarves find them seven days ago?",
     "glossZh": "",
     "answerKey": "Manen i úmië Naucor hirner te [or, te-hirner] otso auri yá?",
-    "answerZh": "keys：Manen i úmië Naucor hirner te [or, te-hirner] otso auri yá?"
+    "answerZh": "manen 问方式，te 指他们，otso auri yá 表示七天前。"
    }
   ]
  },

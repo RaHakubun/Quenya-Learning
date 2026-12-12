@@ -2,64 +2,77 @@
  "kind": "translation",
  "introZh": "请先在作答框中写出译文，再点「核对」比对答案；也可直接「显示答案」。",
  "part1": {
-  "titleZh": "练习一 · 译成中文（或你使用的语言）",
-  "hintZh": "昆雅 → 目标语；对照词汇表与正文例句。",
+  "titleZh": "练习一 · 译成中文或英语",
+  "hintZh": "核对只匹配收录的参考译文。其他表达请结合原著答案和中文解析自查。",
   "items": [
    {
     "id": "A",
     "prompt": "Utúlientë cenien me, lá cenien tye.",
     "glossZh": "",
     "answerKey": "They have come to see us, not to see thee.",
-    "answerZh": "keys：They have come to see us, not to see thee."
+    "answerKeyZh": "他们是来看我们的，不是来看你的。",
+    "answerAlt": ["他们来看我们，不是来看你。"],
+    "answerZh": "两处 cenien 都表示目的。me 和 tye 分别是「我们」和单数亲称「你」。"
    },
    {
     "id": "B",
     "prompt": "Nai óluva len Eldaron!",
     "glossZh": "",
     "answerKey": "May you dream about Elves! (Wish that you will dream about Elves!)",
-    "answerZh": "keys：May you dream about Elves! (Wish that you will dream about Elves!)"
+    "answerKeyZh": "愿你梦见精灵！",
+    "answerAlt": ["愿你们梦见精灵！"],
+    "answerZh": "óluva 是将来时，len 用与格标出做梦者，Eldaron 用属格标出梦的内容。"
    },
    {
     "id": "C",
     "prompt": "Neldë neri lelyuvar tanna, ar i Naucor tiruvar te, an i neri haryar harma i ná alta lá malta.",
     "glossZh": "",
     "answerKey": "Three men will go thither, and the Dwarves will watch them, for the men possess a treasure that is greater than [lit. \"great beyond\"] gold.",
-    "answerZh": "keys：Three men will go thither, and the Dwarves will watch them, for the men possess a treasure that is greater than [lit. \"great beyond\"] gold."
+    "answerKeyZh": "三个人将去那里，矮人会监视他们，因为他们拥有比黄金更珍贵的宝物。",
+    "answerZh": "te 回指三个人，alta lá malta 用 lá 引出比较对象。"
    },
    {
     "id": "D",
     "prompt": "I enquëa auressë ornë tien tulë ninna.",
     "glossZh": "",
     "answerKey": "On the sixth day they felt moved to come to me. [Lit. \"...(it) impelled for them to come to me.\"]",
-    "answerZh": "keys：On the sixth day they felt moved to come to me. [Lit. \"...(it) impelled for them to come to me.\"]"
+    "answerKeyZh": "第六天，他们心生来我这里的念头。",
+    "answerZh": "ornë 是无人称用法，tien 指产生念头的人，ninna 指向我这里。"
    },
    {
     "id": "E",
     "prompt": "I enquëa aran i nórëo ná saila lá atarerya i lempëa aran.",
     "glossZh": "",
     "answerKey": "The sixth king of the land is wiser than [\"wise beyond\"] his father the fifth king.",
-    "answerZh": "keys：The sixth king of the land is wiser than [\"wise beyond\"] his father the fifth king."
+    "answerKeyZh": "这个国家的第六位国王比他的父亲第五位国王更明智。",
+    "answerZh": "saila lá 表示比某人更明智。i lempëa aran 解释父亲的身份。"
    },
    {
     "id": "F",
     "prompt": "Palunes coarya, cárala ta i analta coa i mallëo.",
     "glossZh": "",
     "answerKey": "(S)he expanded his/her house, making it [or, that] the biggest house of the street.",
-    "answerZh": "keys：(S)he expanded his/her house, making it [or, that] the biggest house of the street."
+    "answerKeyZh": "他扩建了自己的房子，使它成为街上最大的房子。",
+    "answerAlt": ["她扩建了自己的房子，使它成为街上最大的房子。"],
+    "answerZh": "cárala 是主动分词，ta 回指房子，analta 表示最大。"
    },
    {
     "id": "G",
     "prompt": "Carnelyes tien; lá carnelyes men.",
     "glossZh": "",
     "answerKey": "You did it for them; you did not do it for us. (Alternatively, \"you made it for them; you did not make it for us\": Car- covers both \"do\" and \"make\".)",
-    "answerZh": "keys：You did it for them; you did not do it for us. (Alternatively, \"you made it for them; you did not make it for us\": Car- covers both \"do\" and \"make\".)"
+    "answerKeyZh": "你是为他们做这件事的，不是为我们做的。",
+    "answerAlt": ["你为他们做了这件事，没有为我们做。"],
+    "answerZh": "tien 和 men 都是与格，指出受益者。第二个分句用 lá 否定。"
    },
    {
     "id": "H",
     "prompt": "Cennelmë le i cilyassë nu me, an lantanelyë mir ta.",
     "glossZh": "",
     "answerKey": "We saw you in the gorge under us, for you fell into it.",
-    "answerZh": "keys：We saw you in the gorge under us, for you fell into it."
+    "answerKeyZh": "我们看见你在我们下方的峡谷里，因为你掉进去了。",
+    "answerAlt": ["我们看见你们在我们下方的峡谷里，因为你们掉进去了。"],
+    "answerZh": "nu me 表示在我们下方，mir ta 表示进入峡谷。"
    }
   ]
  },
@@ -72,56 +85,56 @@
     "prompt": "My right arm is stronger than my left arm.",
     "glossZh": "",
     "answerKey": "Forya rancunya ná polda lá hyarya rancunya.",
-    "answerZh": "keys：Forya rancunya ná polda lá hyarya rancunya."
+    "answerZh": "forya 和 hyarya 分别表示右和左，polda lá 用原级表达比较。"
    },
    {
     "id": "J",
     "prompt": "Summon them to [allative] me!",
     "glossZh": "",
     "answerKey": "Á tulta te ninna!",
-    "answerZh": "keys：Á tulta te ninna!"
+    "answerZh": "te 是宾语，ninna 用向格表示到我这里。"
    },
    {
     "id": "K",
     "prompt": "The bogies are watching me, for I fear them [Quenya: \"fear from them\", ablative].",
     "glossZh": "",
     "answerKey": "I urqui tírar nye, an rucin(yë) tiello.",
-    "answerZh": "keys：I urqui tírar nye, an rucin(yë) tiello."
+    "answerZh": "前半句的 nye 作宾语。ruc- 所害怕的对象用离格 tiello。"
    },
    {
     "id": "L",
     "prompt": "We [exclusive] will not come to see thee in the night.",
     "glossZh": "",
     "answerKey": "Lá tuluvalmë cenien tye i lómissë.",
-    "answerZh": "keys：Lá tuluvalmë cenien tye i lómissë."
+    "answerZh": "tuluvalmë 的词尾排除听者，cenien 表目的，tye 指亲称单数的你。"
    },
    {
     "id": "M",
     "prompt": "The boy will not dream about [genitive] bogies.",
     "glossZh": "",
     "answerKey": "Lá óluva i seldon urquion.",
-    "answerZh": "keys：Lá óluva i seldon urquion."
+    "answerZh": "无人称动词 óluva 搭配与格 i seldon，梦的内容用属格 urquion。"
    },
    {
     "id": "N",
     "prompt": "The two women said: \"Your king did not want to give us [dual dative] the things taken [or, \"seized\" – mapainë, pl.] from us [dual ablative] by his warriors.\"",
     "glossZh": "",
     "answerKey": "I atta nissi quenter: \"Aranelya lá mernë anta ment i engwi mapainë melto ohtariryainen.\"",
-    "answerZh": "keys：I atta nissi quenter: \"Aranelya lá mernë anta ment i engwi mapainë melto ohtariryainen.\""
+    "answerZh": "ment 表示给我们两人，melto 表示从我们两人那里。mapainë 与 engwi 一致。"
    },
    {
     "id": "O",
     "prompt": "The man expanding his house is doing that [or, it] (in order) to make many rooms for [dative] all his things.",
     "glossZh": "",
     "answerKey": "I nér pálula coarya cára ta carien rimbë sambi ilyë engweryain.",
-    "answerZh": "keys：I nér pálula coarya cára ta carien rimbë sambi ilyë engweryain."
+    "answerZh": "pálula 修饰男人，carien 表目的，engweryain 用复数与格表示用途。"
    },
    {
     "id": "P",
     "prompt": "The sixth day will be [nauva] better than the fifth day, and we [exclusive] will not feel moved to leave [auta]. [\"Better than\" = \"good beyond\"!]",
     "glossZh": "",
     "answerKey": "I enquëa aurë nauva mára lá i lempëa aurë, ar lá oruva men auta. Other word-orders would apparently also be possible, such as prefixing some independent pronouns to verbs: K) nye-tírar rather than tírar nye, L) tye-cenien rather than cenien tye, N) ment-anta rather than anta ment, O) ta-cára rather than cára ta, P) men-oruva rather than oruva men.",
-    "answerZh": "keys：I enquëa aurë nauva mára lá i lempëa aurë, ar lá oruva men auta. Other word-orders would apparently also be possible, such as prefixing some independent pronouns to verbs: K) nye-tírar rather than tírar nye, L) tye-cenien rather than cenien tye, N) ment-anta rather than anta ment, O) ta-cára rather than cára ta, P) men-oruva rather than oruva men."
+    "answerZh": "用 nauva 表示将来，mára lá 表示更好。无人称 oruva 搭配与格 men。"
    }
   ]
  },

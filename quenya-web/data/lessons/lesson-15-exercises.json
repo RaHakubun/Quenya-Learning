@@ -2,64 +2,78 @@
  "kind": "translation",
  "introZh": "请先在作答框中写出译文，再点「核对」比对答案；也可直接「显示答案」。",
  "part1": {
-  "titleZh": "练习一 · 译成中文（或你使用的语言）",
-  "hintZh": "昆雅 → 目标语；对照词汇表与正文例句。",
+  "titleZh": "练习一 · 译成中文或英语",
+  "hintZh": "核对只匹配收录的参考译文。其他表达请结合原著答案和中文解析自查。",
   "items": [
    {
     "id": "A",
     "prompt": "Tuluvas i tatya auressë.",
     "glossZh": "",
     "answerKey": "(S)he [or, it] will come on the second day.",
-    "answerZh": "keys：(S)he [or, it] will come on the second day."
+    "answerKeyZh": "他会在第二天来。",
+    "answerAlt": ["她会在第二天来。", "它会在第二天来。", "他将在第二天来。", "她将在第二天来。"],
+    "answerZh": "tuluva 是将来时，-s 也可指她或它。auressë 用位格表示时间。"
    },
    {
     "id": "B",
     "prompt": "I hrívessë rimbë aiwi autar marien Hyarmessë; apa i hrívë autantë Hyarmello ar tulir nórelvanna. [Here, Hyarmessë could also be Hyarmendë.]",
     "glossZh": "",
     "answerKey": "In the winter[,] many birds go away to dwell in [the] South; after the winter they go away from [the] South [or, leave the South] and come to our (incl.) land.",
-    "answerZh": "keys：In the winter[,] many birds go away to dwell in [the] South; after the winter they go away from [the] South [or, leave the South] and come to our (incl.) land."
+    "answerKeyZh": "冬天，许多鸟飞往南方居住。冬天过后，它们离开南方，来到我们的土地。",
+    "answerZh": "Hyarmessë 表示在南方，Hyarmello 表示从南方离开，nórelvanna 的 -nna 表示目的地。"
    },
    {
     "id": "C",
     "prompt": "Hiritarya malta i orontissen ánë alassë lieryan, an hiritaryas carnë lierya alya.",
     "glossZh": "",
     "answerKey": "His/her finding gold in the mountains gave joy to his/her people, for his/her finding it made his/her people rich.",
-    "answerZh": "keys：His/her finding gold in the mountains gave joy to his/her people, for his/her finding it made his/her people rich."
+    "answerKeyZh": "他在山中发现金子，给他的族人带来了喜悦，因为这让他们富裕起来。",
+    "answerAlt": ["她在山中发现金子，给她的族人带来了喜悦，因为这让他们富裕起来。"],
+    "answerZh": "hiritarya 是带领属词尾的动名词，hiritaryas 末尾的 -s 指前面的金子。"
    },
    {
     "id": "D",
     "prompt": "Tatya hrívessë ya marnes i coassë hirnes harma nu i talan.",
     "glossZh": "",
     "answerKey": "In [the] second winter that (s)he lived in the house[,] (s)he found a treasure under the floor.",
-    "answerZh": "keys：In [the] second winter that (s)he lived in the house[,] (s)he found a treasure under the floor."
+    "answerKeyZh": "他住在那所房子的第二个冬天，在地板下发现了一件宝物。",
+    "answerAlt": ["她住在那所房子的第二个冬天，在地板下发现了一件宝物。"],
+    "answerZh": "ya 引出修饰「第二个冬天」的关系从句，hirnes 才是主句动词。"
    },
    {
     "id": "E",
     "prompt": "Quetis lambelva, an maris nórelvassë.",
     "glossZh": "",
     "answerKey": "(S)he speaks our tongue, for (s)he dwells (/lives) in our (incl.) land.",
-    "answerZh": "keys：(S)he speaks our tongue, for (s)he dwells (/lives) in our (incl.) land."
+    "answerKeyZh": "他说我们的语言，因为他住在我们的土地上。",
+    "answerAlt": ["她说我们的语言，因为她住在我们的土地上。"],
+    "answerZh": "lambelva 和 nórelvassë 中的「我们」都包括听者。"
    },
    {
     "id": "F",
     "prompt": "Eques: \"Cennen macil i ohtaro hyarya massë.\"",
     "glossZh": "",
     "answerKey": "(S)he says/said: \"I saw a sword in the warrior's left hand.\" (Notice the shortening of the long vowel of má before a consonant cluster: locative massë.)",
-    "answerZh": "keys：(S)he says/said: \"I saw a sword in the warrior's left hand.\" (Notice the shortening of the long vowel of má before a consonant cluster: locative massë.)"
+    "answerKeyZh": "他说：「我在战士的左手中看见了一把剑。」",
+    "answerAlt": ["她说：「我在战士的左手中看见了一把剑。」"],
+    "answerZh": "eques 可指现在或过去。má 接位格词尾后元音缩短，写作 massë。"
    },
    {
     "id": "G",
     "prompt": "I nér i hirnë i harma nurtuva i engwi yar ihíries samberyatsë.",
     "glossZh": "",
     "answerKey": "The man who found the treasure will hide the things which he has found in his two-room apartment (...if we continue to translate dual forms of sambë \"room\" as \"two-room apartment\", that is. Notice that the second i of the Quenya sentence is the relative pronoun \"who\", not the article \"the\". The relative pronoun ya \"which\" here appears in the form yar, a plural ending being attached, because it refers back to the plural word \"things\": We assume that ya is inflected as a noun in -a. This yar should not be confused with the attested form yar \"to whom\", which is not plural but has the old allative ending -r [as in mir \"into\"] attached.)",
-    "answerZh": "keys：The man who found the treasure will hide the things which he has found in his two-room apartment (...if we continue to translate dual forms of sambë \"room\" as \"two-room apartment\", that is. Notice that the second i of the Quenya sentence is the relative pronoun \"who\", not the article \"the\". The relative pronoun ya \"which\" here appears in the form yar, a plural ending being attached, because it refers back to the plural word \"things\": We assume that ya is inflected as a noun in -a. This yar should not be confused with the attested form yar \"to whom\", which is not plural but has the old allative ending -r [as in mir \"into\"] attached.)"
+    "answerKeyZh": "找到宝物的男人会把他找到的东西藏在自己的两居室里。",
+    "answerZh": "第二个 i 指人，yar 回指复数 engwi。samberyatsë 表示在他的两个房间里。"
    },
    {
     "id": "H",
     "prompt": "I ambossë cenis i veru yat itíries coaryallo, ar yant ánes annarya.",
     "glossZh": "",
     "answerKey": "On the hill[,] (s)he sees the couple whom (s)he has watched from his/her house, and to whom (s)he gave his/her gift. (We assume that the relative pronoun ya would appear with dual endings when referring to a dual word: yat, dative yant.)",
-    "answerZh": "keys：On the hill[,] (s)he sees the couple whom (s)he has watched from his/her house, and to whom (s)he gave his/her gift. (We assume that the relative pronoun ya would appear with dual endings when referring to a dual word: yat, dative yant.)"
+    "answerKeyZh": "他在山丘上看见了那对夫妇。他曾从家里观察他们，还送给他们一份礼物。",
+    "answerAlt": ["她在山丘上看见了那对夫妇。她曾从家里观察他们，还送给他们一份礼物。"],
+    "answerZh": "yat 和 yant 都指那对夫妇。后者用双数与格表示礼物的接受者。"
    }
   ]
  },
@@ -72,56 +86,56 @@
     "prompt": "She saw a couple in the street.",
     "glossZh": "",
     "answerKey": "Cennes veru i mallessë.",
-    "answerZh": "keys：Cennes veru i mallessë."
+    "answerZh": "veru 本身指一对夫妇，mallessë 用位格表示在街上。"
    },
    {
     "id": "J",
     "prompt": "I found the woman who lives in the house between the rivers, and I watched her lips (dual) and her hands (dual); in her left hand I saw a book.",
     "glossZh": "",
     "answerKey": "Hirnen(yë) i nís i marë i coassë imbë i síri, ar tirnen(yë) péryat ar máryat; hyarya máryassë cennen(yë) parma. (Notice that the second i of this sentence functions as a relative pronoun \"who\", not as an article. Cf. exercise G above: i nér i... \"the man who...\")",
-    "answerZh": "keys：Hirnen(yë) i nís i marë i coassë imbë i síri, ar tirnen(yë) péryat ar máryat; hyarya máryassë cennen(yë) parma. (Notice that the second i of this sentence functions as a relative pronoun \"who\", not as an article. Cf. exercise G above: i nér i... \"the man who...\")"
+    "answerZh": "i marë 引出关系从句。péryat 和 máryat 都在领属词尾后加双数标记。"
    },
    {
     "id": "K",
     "prompt": "I saw his cup in his hands (dual), the cup from which he poured wine into his mouth.",
     "glossZh": "",
     "answerKey": "Cennen(yë) yulmarya máryatsë, i yulma yallo ulyanes limpë mir antorya (or, antoryanna, using a simple allative instead of the preposition mir).",
-    "answerZh": "keys：Cennen(yë) yulmarya máryatsë, i yulma yallo ulyanes limpë mir antorya (or, antoryanna, using a simple allative instead of the preposition mir)."
+    "answerZh": "máryatsë 指在他的双手中，yallo 回指倒酒的杯子，表示「从中」。"
    },
    {
     "id": "L",
     "prompt": "The ones who dwell in the towers to which the man is going are warriors.",
     "glossZh": "",
     "answerKey": "I marir i mindonissen yannar lelyëa [or, lelya] i nér nar ohtari. (Notice the word order: the verb immediately follows yannar \"to which\", just like it immediately follows yassen \"in which\" in our attested example in Namárië. But it may well be that ...yannar i nér lelyëa/lelya would be equally possible.)",
-    "answerZh": "keys：I marir i mindonissen yannar lelyëa [or, lelya] i nér nar ohtari. (Notice the word order: the verb immediately follows yannar \"to which\", just like it immediately follows yassen \"in which\" in our attested example in Namárië. But it may well be that ...yannar i nér lelyëa/lelya would be equally possible.)"
+    "answerZh": "句首 I marir 指住在塔里的人，yannar 指向多座塔，主句谓语是 nar。"
    },
    {
     "id": "M",
     "prompt": "His drinking the wine was not a good idea, for what he did after his drinking it was not wise.",
     "glossZh": "",
     "answerKey": "Sucitarya i limpë úmë mára noa, an ya carnes apa sucitaryas úmë saila. (Maybe the initial sucitarya could just as well be sucierya – the pronominal ending being attached to the gerund of suc- \"to drink\".)",
-    "answerZh": "keys：Sucitarya i limpë úmë mára noa, an ya carnes apa sucitaryas úmë saila. (Maybe the initial sucitarya could just as well be sucierya – the pronominal ending being attached to the gerund of suc- \"to drink\".)"
+    "answerZh": "sucitarya 表示他喝酒这件事，再加 -s 就能指他喝下它。"
    },
    {
     "id": "N",
     "prompt": "After we (excl.) went away [pa.t. of auta-] from our (excl.) land in the South, we have seen many Dwarves on the roads.",
     "glossZh": "",
     "answerKey": "Apa oantelmë nórelmallo (i) Hyarmessë, ecénielmë rimbë Naucor i mallessen.",
-    "answerZh": "keys：Apa oantelmë nórelmallo (i) Hyarmessë, ecénielmë rimbë Naucor i mallessen."
+    "answerZh": "oantelmë 的 -lmë 排除听者。nórelmallo 表示从我们的土地离开。"
    },
    {
     "id": "O",
     "prompt": "The towers on the hills are great; the one who owns [harya = possesses] the greatest tower, from which one [quen] can see the Elven-land [Eldanórë], is the richest man in the city.",
     "glossZh": "",
     "answerKey": "I mindoni i ambossen nar altë; i harya i analta mindon, yallo polë quen cenë i Eldanórë, ná i analya nér i ostossë. (...yallo polë quen cenë, literally \"from which can one see\": I assume that in a phrase like polë cenë \"can see\", with a finite verb followed by an infinitive, it is only the finite verb that is relocated to immediately follow a relative pronoun like yallo. But we lack attested examples, of course; perhaps it should be yallo polë cenë quen with the subject following the entire verb phrase. And for all I know, yallo quen polë cenë with an \"English\" word order may also be permissible.)",
-    "answerZh": "keys：I mindoni i ambossen nar altë; i harya i analta mindon, yallo polë quen cenë i Eldanórë, ná i analya nér i ostossë. (...yallo polë quen cenë, literally \"from which can one see\": I assume that in a phrase like polë cenë \"can see\", with a finite verb followed by an infinitive, it is only the finite verb that is relocated to immediately follow a relative pronoun like yallo. But we lack attested examples, of course; perhaps it should be yallo polë cenë quen with the subject following the entire verb phrase. And for all I know, yallo quen polë cenë with an \"English\" word order may also be permissible.)"
+    "answerZh": "analta 和 analya 都是最高级。yallo 引出从塔上能看到什么。"
    },
    {
     "id": "P",
     "prompt": "A people whose king is wise will dwell in peace in a good land which they will love deeply.",
     "glossZh": "",
     "answerKey": "Lië yo aran ná saila maruva séressë mára nóressë ya meluvantë núravë. (If ya can really be inflected in the same way as a noun in -a, as suggested by the example yassen, the genitive \"whose\" would in the singular be yo – the group -ao being simplified to -o as usual.)",
-    "answerZh": "keys：Lië yo aran ná saila maruva séressë mára nóressë ya meluvantë núravë. (If ya can really be inflected in the same way as a noun in -a, as suggested by the example yassen, the genitive \"whose\" would in the singular be yo – the group -ao being simplified to -o as usual.)"
+    "answerZh": "依本课的拟构，yo 用属格引出该民族的国王，ya 则回指土地。"
    }
   ]
  },
